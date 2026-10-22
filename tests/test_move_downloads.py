@@ -42,8 +42,55 @@ class MoveDownloadsTests(unittest.TestCase):
             part.mkdir(parents=True, exist_ok=True)
             (part / "note.md").write_text("## Existing notes\n", encoding="utf-8")
         self.state_path = self.root / ".download-progress.json"
+        (self.root / ".gitignore").write_text(
+            "/downloads/\n"
+            "/.download-progress.json\n"
+            "/.download-progress.lock\n"
+            "/.download-progress-*.tmp\n",
+            encoding="utf-8",
+        )
+        # Isolate these repos from the user's identity, signing, and hooks config.
+        self.git_environment = os.environ.copy()
+        for name in (
+            "GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_COMMON_DIR",
+            "GIT_AUTHOR_NAME", "GIT_AUTHOR_EMAIL", "GIT_COMMITTER_NAME",
+            "GIT_COMMITTER_EMAIL", "EMAIL", "GIT_CONFIG_PARAMETERS",
+            "GIT_CONFIG_COUNT",
+        ):
+            self.git_environment.pop(name, None)
+        self.git_environment["GIT_CONFIG_GLOBAL"] = os.devnull
+        self.git_environment["GIT_CONFIG_NOSYSTEM"] = "1"
+        self.git("init", "--quiet")
+        self.git("config", "user.name", "Course Mover Test")
+        self.git("config", "user.email", "course-mover-test@example.invalid")
+        self.git("config", "commit.gpgsign", "false")
+        self.git("config", "core.hooksPath", ".git/hooks")
+        self.git("add", "--all")
+        self.git("commit", "--quiet", "-m", "Test fixture")
+
+    def git(self, *arguments, success=True):
+        result = subprocess.run(
+            ["git", "-C", str(self.root), *arguments],
+            cwd=self.sandbox,
+            text=True,
+            capture_output=True,
+            timeout=10,
+            env=self.git_environment,
+        )
+        if success:
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return result
+
+    def head(self):
+        return self.git("rev-parse", "HEAD").stdout.strip()
+
+    def committed_paths(self):
+        return set(self.git("ls-tree", "-r", "--name-only", "HEAD").stdout.splitlines())
 
     def run_mover(self, *arguments, success=True, env=None):
+        environment = self.git_environment.copy()
+        if env is not None:
+            environment.update(env)
         result = subprocess.run(
             [str(self.root / "move-downloads.sh"), *arguments],
             # Deliberately run outside the repository, which also has spaces.
@@ -51,7 +98,7 @@ class MoveDownloadsTests(unittest.TestCase):
             text=True,
             capture_output=True,
             timeout=10,
-            env=env,
+            env=environment,
         )
         if success is True:
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -252,6 +299,8 @@ class MoveDownloadsTests(unittest.TestCase):
         launcher = self.root / self.parts[1] / "move-downloads.sh"
         launcher.write_bytes(b"existing launcher\n")
         self.write_download("move-downloads.sh", b"downloaded script\n")
+        before_head = self.head()
+        before_index = self.git("diff", "--cached", "--binary").stdout
 
         self.run_mover(success=False)
 
@@ -261,20 +310,25 @@ class MoveDownloadsTests(unittest.TestCase):
             b"downloaded script\n",
         )
         self.assertEqual(self.state_path.read_bytes(), previous_state)
+        self.assertEqual(self.head(), before_head)
+        self.assertEqual(self.git("diff", "--cached", "--binary").stdout, before_index)
 
     def test_last_part_finishes_persistently_without_wrapping(self):
         self.save_cursor(2)
         self.write_download("last.mp4")
         self.run_mover()
         self.assert_cursor(3)
-        completed_state = self.state_path.read_bytes()
         source = self.write_download("after-course.mp4")
 
-        self.run_mover(success=None)
+        self.run_mover()
+        completed_state = self.state_path.read_bytes()
+        completed_head = self.head()
+        self.run_mover()
         self.run_mover("--status")
         self.run_mover("--preview")
 
         self.assertEqual(self.state_path.read_bytes(), completed_state)
+        self.assertEqual(self.head(), completed_head)
         self.assertTrue(source.is_file())
         self.assertFalse((self.root / self.parts[0] / source.name).exists())
 
@@ -340,7 +394,6 @@ class MoveDownloadsTests(unittest.TestCase):
 
     def test_move_failure_does_not_advance_cursor(self):
         self.save_cursor(1)
-        previous_state = self.state_path.read_bytes()
         source = self.write_download()
         # Inject a failed move command without depending on OS permissions.
         fake_bin = self.sandbox / "fake-bin"
@@ -355,7 +408,7 @@ class MoveDownloadsTests(unittest.TestCase):
 
         self.assertTrue(source.is_file())
         self.assertFalse((self.root / self.parts[1] / source.name).exists())
-        self.assertEqual(self.state_path.read_bytes(), previous_state)
+        self.assert_cursor(1)
 
     def test_concurrent_run_is_rejected_without_mutation(self):
         self.save_cursor(1)
@@ -387,6 +440,334 @@ class MoveDownloadsTests(unittest.TestCase):
         self.assertTrue((self.root / self.parts[0] / source.name).is_file())
         self.assertFalse((outside_part / source.name).exists())
         self.assert_cursor(1)
+
+    def test_first_run_has_no_finished_part_to_commit(self):
+        note = self.root / self.parts[0] / "note.md"
+        note.write_text("## 001 Introduction\nMy notes\n", encoding="utf-8")
+        self.git("add", str(note.relative_to(self.root)))
+        before_head = self.head()
+        before_index = self.git("diff", "--cached", "--binary").stdout
+        source = self.write_download()
+
+        self.run_mover()
+
+        self.assertEqual(self.head(), before_head)
+        self.assertEqual(self.git("diff", "--cached", "--binary").stdout, before_index)
+        self.assertTrue((self.root / self.parts[0] / source.name).is_file())
+        self.assert_cursor(1)
+
+    def test_commits_whole_repo_with_finished_title_before_moving_next_resources(self):
+        self.save_cursor(1)
+        title = "001 Hands-On: Java / What's Next?"
+        finished_note = self.root / self.parts[0] / "note.md"
+        finished_note.write_text(f"Introductory text\n\n## {title}\nNotes\n", encoding="utf-8")
+        staged = self.root / "staged.txt"
+        staged.write_text("initial stage\n", encoding="utf-8")
+        self.git("add", staged.name)
+        staged.write_text("later working tree contents\n", encoding="utf-8")
+        untracked = self.root / "another directory" / "new file.txt"
+        untracked.parent.mkdir()
+        untracked.write_text("another part of the repo\n", encoding="utf-8")
+        deleted_note = self.root / self.parts[2] / "note.md"
+        deleted_note.unlink()
+        source = self.write_download("next lesson.pdf", b"incoming file")
+        destination = self.root / self.parts[1] / source.name
+        marker = self.sandbox / "hook confirmed ordering"
+        hook = self.root / ".git" / "hooks" / "pre-commit"
+        hook.write_text(
+            "#!/usr/bin/env python3\n"
+            "from pathlib import Path\n"
+            "import subprocess\n"
+            f"assert Path({str(source)!r}).is_file()\n"
+            f"assert not Path({str(destination)!r}).exists()\n"
+            "paths = subprocess.check_output(['git', 'diff', '--cached', "
+            "'--name-only', '-z']).decode().split('\\0')\n"
+            "assert not any(path.startswith('downloads/') for path in paths)\n"
+            f"Path({str(marker)!r}).write_text('passed')\n",
+            encoding="utf-8",
+        )
+        hook.chmod(0o755)
+
+        self.run_mover()
+
+        self.assertEqual(self.git("log", "-1", "--format=%s").stdout.strip(), title)
+        self.assertEqual(marker.read_text(encoding="utf-8"), "passed")
+        committed = self.committed_paths()
+        self.assertIn("staged.txt", committed)
+        self.assertIn(untracked.relative_to(self.root).as_posix(), committed)
+        self.assertNotIn(deleted_note.relative_to(self.root).as_posix(), committed)
+        self.assertFalse(any(path.startswith("downloads/") for path in committed))
+        self.assertNotIn(destination.relative_to(self.root).as_posix(), committed)
+        self.assertFalse(any(path.startswith(".download-progress") for path in committed))
+        self.assertEqual(
+            self.git("show", "HEAD:staged.txt").stdout,
+            "later working tree contents\n",
+        )
+        self.assertEqual(destination.read_bytes(), b"incoming file")
+        self.assertFalse(source.exists())
+        self.assert_cursor(2)
+
+    def test_cross_section_transition_commits_previous_section_last_part(self):
+        self.save_cursor(2)
+        (self.root / self.parts[1] / "note.md").write_text(
+            "## 002 Finishing Section One\n", encoding="utf-8"
+        )
+        (self.root / self.parts[2] / "note.md").write_text(
+            "## 001 Starting Section Two\n", encoding="utf-8"
+        )
+        source = self.write_download()
+
+        self.run_mover()
+
+        self.assertEqual(
+            self.git("log", "-1", "--format=%s").stdout.strip(),
+            "002 Finishing Section One",
+        )
+        self.assertTrue((self.root / self.parts[2] / source.name).is_file())
+        self.assert_cursor(3)
+
+    def test_clean_repo_still_gets_completion_commit_and_advances(self):
+        self.save_cursor(1)
+        before = self.head()
+
+        self.run_mover()
+
+        self.assertNotEqual(self.head(), before)
+        self.assertEqual(self.git("log", "-1", "--format=%s").stdout.strip(), "Existing notes")
+        self.assertEqual(self.git("diff", f"{before}..HEAD", "--name-only").stdout, "")
+        self.assert_cursor(2)
+
+    def test_missing_note_title_falls_back_to_readable_finished_folder_name(self):
+        self.save_cursor(1)
+        (self.root / self.parts[0] / "note.md").write_text(
+            "Some notes without a level-two title\n", encoding="utf-8"
+        )
+
+        self.run_mover()
+
+        subject = self.git("log", "-1", "--format=%s").stdout.strip()
+        self.assertEqual(subject.lower(), "001 introduction")
+        self.assert_cursor(2)
+
+    def test_failed_commit_hook_keeps_download_and_progress(self):
+        self.save_cursor(1)
+        previous_state = self.state_path.read_bytes()
+        before = self.head()
+        source = self.write_download()
+        hook = self.root / ".git" / "hooks" / "pre-commit"
+        hook.write_text("#!/bin/sh\necho 'test rejected commit' >&2\nexit 42\n", encoding="utf-8")
+        hook.chmod(0o755)
+
+        result = self.run_mover(success=False)
+
+        self.assertIn("test rejected commit", result.stderr)
+        self.assertEqual(self.head(), before)
+        self.assertEqual(self.state_path.read_bytes(), previous_state)
+        self.assertTrue(source.is_file())
+        self.assertFalse((self.root / self.parts[1] / source.name).exists())
+
+    def test_missing_git_identity_keeps_download_and_progress(self):
+        self.save_cursor(1)
+        self.git("config", "--unset", "user.name")
+        self.git("config", "--unset", "user.email")
+        self.git("config", "user.useConfigOnly", "true")
+        previous_state = self.state_path.read_bytes()
+        before = self.head()
+        source = self.write_download()
+
+        self.run_mover(success=False)
+
+        self.assertEqual(self.head(), before)
+        self.assertEqual(self.state_path.read_bytes(), previous_state)
+        self.assertTrue(source.is_file())
+        self.assertFalse((self.root / self.parts[1] / source.name).exists())
+
+    def test_final_part_commits_once_without_moving_or_wrapping(self):
+        self.save_cursor(len(self.parts))
+        title = "001 Final Part: Ready!"
+        (self.root / self.parts[-1] / "note.md").write_text(
+            f"## {title}\nFinished notes\n", encoding="utf-8"
+        )
+        source = self.write_download("after-course.pdf")
+        before = self.head()
+
+        self.run_mover()
+
+        finalized_head = self.head()
+        self.assertNotEqual(finalized_head, before)
+        self.assertEqual(self.git("log", "-1", "--format=%s").stdout.strip(), title)
+        self.assertTrue(source.is_file())
+        self.assert_cursor(len(self.parts))
+        self.run_mover()
+        self.assertEqual(self.head(), finalized_head)
+        self.assertTrue(source.is_file())
+        self.assertFalse((self.root / self.parts[0] / source.name).exists())
+
+    def test_status_preview_set_and_reset_never_stage_or_commit(self):
+        note = self.root / self.parts[0] / "note.md"
+        note.write_text("## Unstaged note\n", encoding="utf-8")
+        staged = self.root / "staged.txt"
+        staged.write_text("staged contents\n", encoding="utf-8")
+        self.git("add", staged.name)
+        source = self.write_download()
+        for arguments in (("--status",), ("--preview",), ("--set", "2", "1"), ("--reset",)):
+            with self.subTest(arguments=arguments):
+                self.save_cursor(1)
+                before_head = self.head()
+                before_index = self.git("diff", "--cached", "--binary").stdout
+                before_status = self.git("status", "--porcelain=v1").stdout
+
+                self.run_mover(*arguments)
+
+                self.assertEqual(self.head(), before_head)
+                self.assertEqual(self.git("diff", "--cached", "--binary").stdout, before_index)
+                self.assertEqual(self.git("status", "--porcelain=v1").stdout, before_status)
+                self.assertTrue(source.is_file())
+
+    def test_retry_after_failed_move_does_not_duplicate_completion_commit(self):
+        self.save_cursor(1)
+        source = self.write_download()
+        fake_bin = self.sandbox / "retry-fake-bin"
+        fake_bin.mkdir()
+        fake_mv = fake_bin / "mv"
+        fake_mv.write_text("#!/bin/sh\nexit 17\n", encoding="utf-8")
+        fake_mv.chmod(0o755)
+        environment = {"PATH": str(fake_bin) + os.pathsep + os.environ["PATH"]}
+        before = self.head()
+
+        self.run_mover(success=False, env=environment)
+
+        committed_head = self.head()
+        self.assertNotEqual(committed_head, before)
+        self.assert_cursor(1)
+        self.assertTrue(source.is_file())
+        self.run_mover()
+        self.assertEqual(self.head(), committed_head)
+        self.assertTrue((self.root / self.parts[1] / source.name).is_file())
+        self.assert_cursor(2)
+
+    def test_partial_move_retry_keeps_next_part_files_out_of_finished_part_commit(self):
+        self.save_cursor(1)
+        first = self.write_download("a-first.pdf", b"first resource")
+        second = self.write_download("b-second.pdf", b"second resource")
+        destination = self.root / self.parts[1]
+        fake_bin = self.sandbox / "partial-move-bin"
+        fake_bin.mkdir()
+        first_move_marker = self.sandbox / "first move succeeded"
+        real_mv = shutil.which("mv")
+        self.assertIsNotNone(real_mv)
+        fake_mv = fake_bin / "mv"
+        fake_mv.write_text(
+            "#!/usr/bin/env python3\n"
+            "import os\n"
+            "from pathlib import Path\n"
+            "import sys\n"
+            f"marker = Path({str(first_move_marker)!r})\n"
+            "if marker.exists():\n"
+            "    print('simulated second move failure', file=sys.stderr)\n"
+            "    sys.exit(17)\n"
+            "marker.write_text('first move attempted')\n"
+            f"os.execv({real_mv!r}, [{real_mv!r}, *sys.argv[1:]])\n",
+            encoding="utf-8",
+        )
+        fake_mv.chmod(0o755)
+        environment = {"PATH": str(fake_bin) + os.pathsep + os.environ["PATH"]}
+        before_head = self.head()
+
+        result = self.run_mover(success=False, env=environment)
+
+        self.assertIn("simulated second move failure", result.stderr)
+        committed_head = self.head()
+        self.assertNotEqual(committed_head, before_head)
+        self.assertFalse(first.exists())
+        self.assertEqual((destination / first.name).read_bytes(), b"first resource")
+        self.assertTrue(second.is_file())
+        self.assertFalse((destination / second.name).exists())
+        self.assert_cursor(1)
+        note = self.root / self.parts[0] / "note.md"
+        note.write_text("## Existing notes\nWritten after the failed move\n", encoding="utf-8")
+        new_file = self.root / "created-after-failure.txt"
+        new_file.write_text("New work after the completion commit\n", encoding="utf-8")
+
+        self.run_mover()
+
+        self.assertEqual(self.head(), committed_head)
+        self.assertEqual(self.git("diff", "--cached", "--name-only").stdout, "")
+        committed = self.committed_paths()
+        self.assertNotIn((self.parts[1] / first.name).as_posix(), committed)
+        self.assertNotIn((self.parts[1] / second.name).as_posix(), committed)
+        self.assertNotIn(new_file.name, committed)
+        self.assertEqual(
+            self.git("show", f"HEAD:{self.parts[0].as_posix()}/note.md").stdout,
+            "## Existing notes\n",
+        )
+        self.assertIn("Written after the failed move", note.read_text(encoding="utf-8"))
+        self.assertEqual((destination / first.name).read_bytes(), b"first resource")
+        self.assertEqual((destination / second.name).read_bytes(), b"second resource")
+        self.assertFalse(second.exists())
+        self.assert_cursor(2)
+
+    def test_missing_git_repo_prevents_moving_or_advancing(self):
+        self.save_cursor(1)
+        before_state = self.state_path.read_bytes()
+        source = self.write_download()
+        shutil.rmtree(self.root / ".git")
+
+        self.run_mover(success=False)
+
+        self.assertTrue(source.is_file())
+        self.assertEqual(self.state_path.read_bytes(), before_state)
+        self.assertFalse((self.root / self.parts[1] / source.name).exists())
+
+    def test_force_staged_or_tracked_downloads_are_rejected_before_staging_repo(self):
+        self.save_cursor(1)
+        before_state = self.state_path.read_bytes()
+        source = self.write_download()
+        self.git("add", "--force", "--", "downloads/lecture.mp4")
+        for tracked in (False, True):
+            with self.subTest(tracked=tracked):
+                if tracked:
+                    self.git("commit", "--quiet", "-m", "Legacy tracked download fixture")
+                before_head = self.head()
+                before_index = self.git("diff", "--cached", "--binary").stdout
+
+                result = self.run_mover(success=False)
+
+                self.assertIn("already tracked or staged", result.stderr)
+                self.assertEqual(self.head(), before_head)
+                self.assertEqual(self.git("diff", "--cached", "--binary").stdout, before_index)
+                self.assertEqual(self.state_path.read_bytes(), before_state)
+                self.assertTrue(source.is_file())
+                self.assertFalse((self.root / self.parts[1] / source.name).exists())
+
+    def test_course_folder_inside_parent_git_repo_is_rejected(self):
+        self.save_cursor(1)
+        before_state = self.state_path.read_bytes()
+        source = self.write_download()
+        shutil.rmtree(self.root / ".git")
+        subprocess.run(
+            ["git", "-C", str(self.sandbox), "init", "--quiet"],
+            check=True,
+            capture_output=True,
+            env=self.git_environment,
+            timeout=10,
+        )
+        self.git("config", "user.name", "Parent Fixture")
+        self.git("config", "user.email", "parent-fixture@example.invalid")
+        self.git("config", "commit.gpgsign", "false")
+        self.git("add", "--all")
+        self.git("commit", "--quiet", "-m", "Parent repository fixture")
+        before_head = self.head()
+        note = self.root / self.parts[0] / "note.md"
+        note.write_text("## Must not commit into parent\n", encoding="utf-8")
+
+        result = self.run_mover(success=False)
+
+        self.assertIn("repository root", result.stderr)
+        self.assertEqual(self.head(), before_head)
+        self.assertEqual(self.git("diff", "--cached", "--name-only").stdout, "")
+        self.assertEqual(self.state_path.read_bytes(), before_state)
+        self.assertTrue(source.is_file())
 
 
 if __name__ == "__main__":

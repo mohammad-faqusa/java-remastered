@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Move one download batch to the saved next part, then advance the cursor."""
+"""Commit the finished part, move downloads to the next part, and advance."""
 
 import argparse
 import fcntl
@@ -52,12 +52,14 @@ def load_position(parts):
                          'Use --set SECTION PART or --reset to choose a destination.') from error
 
 
-def save_position(parts, position):
+def save_position(parts, position, completion=None):
     state = {
         'version': 1,
         'next_index': position,
         'next_part': str(parts[position].relative_to(ROOT)) if position < len(parts) else None,
     }
+    if completion is not None:
+        state['completion'] = completion
     temporary = None
     try:
         with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=ROOT,
@@ -74,9 +76,13 @@ def save_position(parts, position):
             temporary.unlink(missing_ok=True)
 
 
-def show_position(parts, position):
+def show_position(parts, position, completion=None):
     if position == len(parts):
-        print(f'Course complete: all {len(parts)} parts processed. Use --set or --reset to revisit a part.')
+        if isinstance(completion, dict) and completion.get('part') == str(parts[-1].relative_to(ROOT)):
+            print(f'Course complete: all {len(parts)} parts processed. Use --set or --reset to revisit a part.')
+        else:
+            print(f'All {len(parts)} parts have received their resources. Run again after finishing '
+                  'the final part to record its completion commit.')
     else:
         print(f'Next part (counter {position + 1:03d}, {position + 1} of {len(parts)}):')
         print(parts[position].relative_to(ROOT))
@@ -112,13 +118,17 @@ def download_batch():
     return files, skipped
 
 
-def move_batch(files, destination):
+def check_conflicts(files, destination):
     # Preflight the entire batch so a known collision cannot cause a partial move.
     conflicts = [path.name for path in files if os.path.lexists(destination / path.name)]
     if conflicts:
         names = ', '.join(repr(name) for name in conflicts)
         raise ValueError(f'Destination files already exist: {names}. '
                          'Nothing moved; counter unchanged. Resolve these files and run again.')
+
+
+def move_batch(files, destination):
+    check_conflicts(files, destination)
     for source in files:
         target = destination / source.name
         result = subprocess.run(['mv', '--no-clobber', '--no-target-directory', '--',
@@ -128,6 +138,57 @@ def move_batch(files, destination):
             raise ValueError(f'Could not move {source.name!r}: {detail}. '
                              'Counter unchanged; earlier files may already be in this part.')
         print(f'Moved: {source.name!r}')
+
+
+def part_title(part):
+    note = part / 'note.md'
+    if note.is_file():
+        for line in note.read_text(encoding='utf-8').splitlines():
+            heading = re.fullmatch(r'##\s+(.+?)\s*', line)
+            if heading:
+                return heading[1]
+    return part.name.replace('-', ' ')
+
+
+def git_command(*arguments, allowed_codes=(0,)):
+    result = subprocess.run(['git', '-C', str(ROOT), *arguments],
+                            capture_output=True, text=True)
+    if result.returncode not in allowed_codes:
+        detail = result.stderr.strip() or result.stdout.strip() or f'exit code {result.returncode}'
+        raise ValueError(f'Git {arguments[0]} failed: {detail}. '
+                         'Downloads and counter were not advanced; staged changes were preserved.')
+    return result
+
+
+def commit_finished_part(part, completion):
+    top_level = git_command('rev-parse', '--show-toplevel').stdout.strip()
+    if Path(top_level).resolve() != ROOT:
+        raise ValueError('This course folder must be the Git repository root. Nothing moved.')
+    if git_command('check-ignore', '--quiet', '--no-index', '--',
+                   'downloads/.move-downloads-ignore-check', allowed_codes=(0, 1)).returncode:
+        raise ValueError('Add /downloads/ to the repository .gitignore before running. Nothing moved.')
+    if git_command('ls-files', '-z', '--', 'downloads').stdout:
+        raise ValueError('Downloads are already tracked or staged. Remove them from the Git index '
+                         'with git rm -r --cached -- downloads, keeping the files on disk, then retry. '
+                         'Nothing moved; counter unchanged.')
+
+    title = part_title(part)
+    relative = str(part.relative_to(ROOT))
+    head = git_command('rev-parse', '--verify', 'HEAD', allowed_codes=(0, 128))
+    # Resume a transition already committed before a failed move. In particular,
+    # do not stage partially moved next-part files under the finished part's title.
+    if (isinstance(completion, dict) and completion.get('part') == relative
+            and completion.get('commit') == head.stdout.strip() and head.returncode == 0):
+        print(f'Completion already committed: {title}')
+        return completion
+
+    git_command('add', '-A', '--', '.')
+    print(f'Committing the repository for finished part: {title}', flush=True)
+    result = git_command('commit', '--allow-empty', '-m', title)
+    if result.stdout.strip():
+        print(result.stdout.strip())
+    commit = git_command('rev-parse', '--verify', 'HEAD').stdout.strip()
+    return {'part': relative, 'commit': commit}
 
 
 def run(args):
@@ -142,28 +203,43 @@ def run(args):
         show_position(parts, 0)
         return
     position = load_position(parts)
-    show_position(parts, position)
-    if args.status or position == len(parts):
+    completion = json.loads(STATE.read_text(encoding='utf-8')).get('completion') if STATE.exists() else None
+    show_position(parts, position, completion)
+    if args.status:
         return
-    files, skipped = download_batch()
+    finished = parts[position - 1] if position > 0 else None
+    files, skipped = download_batch() if position < len(parts) else ([], [])
     for name, reason in skipped:
         print(f'Skipped: {name!r} ({reason}; stays in downloads).')
     if args.preview:
+        if finished is not None:
+            print(f'Would commit the finished part before moving: {part_title(finished)}')
+        else:
+            print('First part: no finished part to commit yet.')
         print(f'Preview: {len(files)} completed file(s); nothing moved and counter unchanged.')
         for path in files:
             suffix = ' [destination already exists]' if os.path.lexists(parts[position] / path.name) else ''
             print(f'Would move: {path.name!r}{suffix}')
         return
+    if position < len(parts):
+        check_conflicts(files, parts[position])
+    if finished is not None:
+        completion = commit_finished_part(finished, completion)
+        # Persist the commit before moving so retries keep the correct finished lesson.
+        save_position(parts, position, completion)
+    if position == len(parts):
+        print('Final part completion recorded. No more downloads to move.')
+        return
     move_batch(files, parts[position])
-    save_position(parts, position + 1)
+    save_position(parts, position + 1, completion)
     print(f'Finished: {len(files)} file(s) moved, {len(skipped)} skipped. '
           'Counter advanced, including when downloads is empty.')
-    show_position(parts, position + 1)
+    show_position(parts, position + 1, completion)
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Move repository downloads to the saved next part, then advance even if empty.')
+        description='Commit the finished part, move downloads to the next part, then advance even if empty.')
     commands = parser.add_mutually_exclusive_group()
     commands.add_argument('--status', action='store_true', help='show the next part without advancing')
     commands.add_argument('--preview', action='store_true', help='preview files and destination without changes')

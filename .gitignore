@@ -22,3 +22,12 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Local download cursor and lock
+.download-progress.json
+.download-progress.lock
+.download-progress-*.tmp
+__pycache__/
+
+# Incoming downloads are committed only after being moved into a course part
+/downloads/
