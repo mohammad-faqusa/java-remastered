@@ -210,12 +210,12 @@ class MoveDownloadsTests(unittest.TestCase):
 
     def test_displayed_counter_starts_at_one_while_saved_index_stays_zero_based(self):
         result = self.run_mover("--status")
-        self.assertIn("Next part (counter 001, 1 of 3):", result.stdout)
+        self.assertIn("Next part (course position 001, 1 of 3):", result.stdout)
         self.assertFalse(self.state_path.exists())
 
         self.save_cursor(1)
         result = self.run_mover("--status")
-        self.assertIn("Next part (counter 002, 2 of 3):", result.stdout)
+        self.assertIn("Next part (course position 002, 2 of 3):", result.stdout)
         self.assert_cursor(1)
 
     def test_status_and_preview_with_state_do_not_modify_counter(self):
@@ -440,6 +440,64 @@ class MoveDownloadsTests(unittest.TestCase):
         self.assertTrue((self.root / self.parts[0] / source.name).is_file())
         self.assertFalse((outside_part / source.name).exists())
         self.assert_cursor(1)
+
+    def original_numbered_curriculum(self):
+        numbered = [Path('001-first-section/041-introduction'),
+                    Path('001-first-section/042-next-topic'),
+                    Path('002-second-section/043-section-two')]
+        for old, new in zip(self.parts, numbered):
+            (self.root / old).rename(self.root / new)
+        exercise = Path('001-first-section/coding-exercise-001-practice')
+        (self.root / exercise).mkdir()
+        (self.root / exercise / 'note.md').write_text('## Coding Exercise 001: Practice\n')
+        self.parts = [numbered[0], numbered[1], exercise, numbered[2]]
+        self.curriculum_path = self.root / 'curriculum.json'
+        self.curriculum_path.write_text(json.dumps({
+            'version': 1, 'parts': [{'path': str(path)} for path in self.parts]}))
+        self.git('add', '-A')
+        self.git('commit', '--quiet', '-m', 'Original curriculum fixture')
+
+    def test_original_lecture_numbers_and_exercise_order_follow_html_manifest(self):
+        self.original_numbered_curriculum()
+        self.run_mover('--set', '001', '042')
+        self.assert_cursor(1)
+        self.run_mover()
+        self.assert_cursor(2)
+        result = self.run_mover('--status')
+        self.assertIn('coding-exercise-001-practice', result.stdout)
+        self.run_mover()
+        self.assert_cursor(3)
+        self.assertIn('043-section-two', self.run_mover('--status').stdout)
+        self.run_mover('--set', '002', '043')
+        self.assert_cursor(3)
+        self.run_mover('--set', '002', '001', success=False)
+        self.assert_cursor(3)
+
+    def test_exercise_selector_does_not_stage_commit_or_move(self):
+        self.original_numbered_curriculum()
+        before = self.head()
+        source = self.write_download()
+        self.run_mover('--set-exercise', '1')
+        self.assert_cursor(2)
+        self.assertEqual(self.head(), before)
+        self.assertTrue(source.is_file())
+        self.assertEqual(self.git('diff', '--cached', '--name-only').stdout, '')
+        self.run_mover('--set-exercise', '999', success=False)
+        self.assert_cursor(2)
+
+    def test_curriculum_missing_or_escaping_entries_fail_without_mutation(self):
+        self.original_numbered_curriculum()
+        source = self.write_download()
+        before = self.head()
+        for records in ([{'path': '../outside'}],
+                        [{'path': str(self.parts[0])}],
+                        [{'path': str(path)} for path in self.parts] + [{'path': str(self.parts[0])}]):
+            with self.subTest(records=records):
+                self.curriculum_path.write_text(json.dumps({'version': 1, 'parts': records}))
+                self.run_mover(success=False)
+                self.assertFalse(self.state_path.exists())
+                self.assertTrue(source.is_file())
+                self.assertEqual(self.head(), before)
 
     def test_first_run_has_no_finished_part_to_commit(self):
         note = self.root / self.parts[0] / "note.md"

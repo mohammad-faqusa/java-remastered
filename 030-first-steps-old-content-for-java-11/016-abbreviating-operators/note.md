@@ -1,1 +1,0 @@
-## 016 Abbreviating Operators

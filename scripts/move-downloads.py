@@ -15,6 +15,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / '.download-progress.json'
 NUMBERED = re.compile(r'^(\d{3})-.+')
+EXERCISE = re.compile(r'^coding-exercise-(\d{3})-.+')
 INCOMPLETE = ('.part', '.crdownload', '.download')
 
 
@@ -26,8 +27,34 @@ def numbered_directories(parent):
 
 
 def discover_parts():
-    parts = [part for section in numbered_directories(ROOT)
-             for part in numbered_directories(section)]
+    actual = [part for section in numbered_directories(ROOT) for part in section.iterdir()
+              if (NUMBERED.fullmatch(part.name) or EXERCISE.fullmatch(part.name))
+              and part.is_dir() and not part.is_symlink()]
+    curriculum = ROOT / 'curriculum.json'
+    if curriculum.exists():
+        try:
+            data = json.loads(curriculum.read_text(encoding='utf-8'))
+            if not isinstance(data, dict) or data.get('version') != 1:
+                raise ValueError('Unsupported curriculum format.')
+            records = data['parts']
+            if not isinstance(records, list):
+                raise ValueError('Expected a list of curriculum parts.')
+            parts = []
+            for record in records:
+                relative = Path(record['path'])
+                if (relative.is_absolute() or len(relative.parts) != 2
+                        or not NUMBERED.fullmatch(relative.parts[0])
+                        or not (NUMBERED.fullmatch(relative.name) or EXERCISE.fullmatch(relative.name))):
+                    raise ValueError('Invalid curriculum path.')
+                parts.append(ROOT / relative)
+            if len(parts) != len(set(parts)) or set(parts) != set(actual):
+                raise ValueError('Curriculum paths do not match the actual course folders.')
+        except (KeyError, TypeError, ValueError) as error:
+            raise ValueError(f'Invalid curriculum.json: {error}') from error
+    else:
+        if any(EXERCISE.fullmatch(part.name) for part in actual):
+            raise ValueError('curriculum.json is required to place coding exercises in course order.')
+        parts = sorted(actual)
     if not parts:
         raise ValueError('No numbered section/part folders found.')
     return parts
@@ -84,7 +111,7 @@ def show_position(parts, position, completion=None):
             print(f'All {len(parts)} parts have received their resources. Run again after finishing '
                   'the final part to record its completion commit.')
     else:
-        print(f'Next part (counter {position + 1:03d}, {position + 1} of {len(parts)}):')
+        print(f'Next part (course position {position + 1:03d}, {position + 1} of {len(parts)}):')
         print(parts[position].relative_to(ROOT))
 
 
@@ -94,11 +121,22 @@ def select_position(parts, section_number, part_number):
         raise ValueError('Section and part must be numbers from 1 to 999, for example --set 001 005.')
     selected_section, selected_part = int(section_number), int(part_number)
     matches = [index for index, part in enumerate(parts)
-               if int(part.parent.name[:3]) == selected_section
+               if NUMBERED.fullmatch(part.name)
+               and int(part.parent.name[:3]) == selected_section
                and int(part.name[:3]) == selected_part]
     if len(matches) != 1:
         raise ValueError(f'Expected one matching part for {selected_section:03d}/{selected_part:03d}; '
                          f'found {len(matches)}.')
+    return matches[0]
+
+
+def select_exercise(parts, number):
+    if not re.fullmatch(r'\d{1,3}', number) or not 1 <= int(number) <= 999:
+        raise ValueError('Exercise must be a number from 1 to 999.')
+    matches = [index for index, part in enumerate(parts)
+               if EXERCISE.fullmatch(part.name) and int(part.name.split('-')[2]) == int(number)]
+    if len(matches) != 1:
+        raise ValueError(f'Expected one coding exercise {int(number):03d}; found {len(matches)}.')
     return matches[0]
 
 
@@ -193,6 +231,11 @@ def commit_finished_part(part, completion):
 
 def run(args):
     parts = discover_parts()
+    if args.set_exercise is not None:
+        position = select_exercise(parts, args.set_exercise)
+        save_position(parts, position)
+        show_position(parts, position)
+        return
     if args.set is not None:
         position = select_position(parts, *args.set)
         save_position(parts, position)
@@ -243,7 +286,8 @@ def main():
     commands = parser.add_mutually_exclusive_group()
     commands.add_argument('--status', action='store_true', help='show the next part without advancing')
     commands.add_argument('--preview', action='store_true', help='preview files and destination without changes')
-    commands.add_argument('--set', nargs=2, metavar=('SECTION', 'PART'), help='select the next part (1 to 999), e.g. 001 005')
+    commands.add_argument('--set', nargs=2, metavar=('SECTION', 'LECTURE'), help='select an original lecture number, e.g. 002 013')
+    commands.add_argument('--set-exercise', metavar='NUMBER', help='select an original coding exercise, e.g. 001')
     commands.add_argument('--reset', action='store_true', help='set the next part back to the first part')
     args = parser.parse_args()
     try:
