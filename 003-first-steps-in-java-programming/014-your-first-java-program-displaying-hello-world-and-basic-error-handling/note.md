@@ -23,5 +23,39 @@
 ### commands 
 - /exit 
 - /list 
-- /help 
+- /help
+- /save 
+- /set 
+  - feedback 
+- /env 
+- /methods 
+- /open 
+- /reset 
+- /drop 
+- /edit 
+
+### challenge 
+- change the variable value, then print it 
+
+```jshelllanguage
+jshell> int x = 10; 
+x ==> 10
+
+jshell> System
+Signatures:
+java.lang.System
+
+<press tab again to see documentation>
+jshell> System
+java.lang.System
+<no documentation found>
+jshell> System.out.print(x); 
+10
+jshell> x = 20; 
+x ==> 20
+
+jshell> System.out.print(x);
+20
+jshell> 
+```
 
