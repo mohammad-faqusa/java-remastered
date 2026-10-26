@@ -11,4 +11,3 @@ byte x = 10, y = 20 ;
 ### CASTING 
 - when using varaibles in expressions, java teat it initially as int 
 - so we use casint like :
-- 
