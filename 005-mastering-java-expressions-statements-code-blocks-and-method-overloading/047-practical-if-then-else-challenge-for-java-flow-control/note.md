@@ -70,3 +70,50 @@ public class Main {
     }
 ```
 
+### challenge 
+
+- create new class, copy paste main class, to MainChallenge 
+
+
+```java
+public class MainChallenge {
+    static void main() {
+        boolean gameOver = true;
+        int score = 5000;
+        int levelCompleted = 5;
+        int bonus = 100;
+        
+        int finalScore = score; 
+        
+        if (gameOver) {
+            finalScore += (levelCompleted * bonus);
+            System.out.println("Your final score was " + finalScore) ;
+        }
+    }
+}
+```
+
+#### if then else challenge 
+- set tehe exisint score varaible to 10,000 
+- set levelcomplteed to 8 
+- bonus = 200 
+- if gameOver true, then perform the same calculation and print 
+
+
+```java
+public class MainChallenge {
+    static void main() {
+        boolean gameOver = true;
+        int score = 10000;
+        int levelCompleted = 8;
+        int bonus = 200;
+        
+        int finalScore = score; 
+        
+        if (gameOver) {
+            finalScore += (levelCompleted * bonus);
+            System.out.println("Your final score was " + finalScore) ;
+        }
+    }
+}
+```
