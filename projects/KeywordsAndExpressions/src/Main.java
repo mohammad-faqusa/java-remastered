@@ -1,17 +1,22 @@
 public class Main {
 
     public static void main(String[] args) {
-        double kilometers = (100 * 1.609344);
+
+        int myVariable = 50;
+
+        // expression is myVariable = 50 , while statement is the entire line
+
+        myVariable++;
+        myVariable--;
+
+        System.out.println("This is a test");
+
+        System.out.println("This is " +
+                "another" +
+                " still more"); // all three lines are statement
+
+        int anotherVariable = 50; myVariable--;        System.out.println("myVariable = " +  myVariable);
 
 
-        int health = 100;
-
-        int highScore = 1001;
-
-        if (health < 25 && highScore > 1000) {
-            highScore = highScore - 1000;
-        }
-
-        System.out.println(highScore);
     }
 }
