@@ -2,23 +2,98 @@ public class Main {
 
     public static void main(String[] args) {
 
-        System.out.println(getQuarterEnhanced("wednesday"));
+        char charValue = 'A';
+
+        nato(charValue);
 
     }
 
+    public static void nato(char letter) {
 
-    static String getQuarterEnhanced(String month) {
-        return switch (month) {
-            case "JANUARY", "FEBRUARY", "MARCH" -> "1st";
-            case "APRIL", "MAY", "JUNE" -> "2nd";
-            case "JULY", "AUGUST", "SEPTEMPER" -> "3rd";
-            case "OCTOBER", "NOVEMBER", "DECEMBER" -> "4th";
-            default -> {
-                String badResponse = month + "is bad";
-//                return badResponse; wrong
-                yield badResponse;
-            }
-        };
+        switch (letter) {
+            case 'A':
+                System.out.println("Able");
+                break;
+            case 'B':
+                System.out.println("Baker");
+                break;
+            case 'C':
+                System.out.println("Chalie");
+                break;
+            case 'D':
+                System.out.println("Dog");
+                break;
+            case 'E':
+                System.out.println("Easy");
+                break;
+            case 'F':
+                System.out.println("Fox");
+                break;
+            case 'G':
+                System.out.println("George");
+                break;
+            case 'H':
+                System.out.println("How");
+                break;
+            case 'I':
+                System.out.println("Item");
+                break;
+            case 'J':
+                System.out.println("Jig");
+                break;
+            case 'K':
+                System.out.println("King");
+                break;
+            case 'L':
+                System.out.println("L");
+                break;
+            case 'M':
+                System.out.println("Mike");
+                break;
+            case 'N':
+                System.out.println("Nan");
+                break;
+            case 'O':
+                System.out.println("Oboe");
+                break;
+            case 'P':
+                System.out.println("Pater");
+                break;
+            case 'Q':
+                System.out.println("Queen");
+                break;
+            case 'R':
+                System.out.println("Roger");
+                break;
+            case 'S':
+                System.out.println("Sugar");
+                break;
+            case 'T':
+                System.out.println("Tare");
+                break;
+            case 'U':
+                System.out.println("Uncle");
+                break;
+            case 'V':
+                System.out.println("Vector");
+                break;
+            case 'W':
+                System.out.println("William");
+                break;
+            case 'X':
+                System.out.println("Xray");
+                break;
+            case 'Y':
+                System.out.println("Yoke");
+                break;
+            case 'Z':
+                System.out.println("Zebra");
+                break;
+            default:
+                System.out.println("none of the values");
+                break;
 
+        }
     }
 }
+
