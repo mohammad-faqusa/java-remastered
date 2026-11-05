@@ -39,13 +39,31 @@ public class Main {
         String name = sc.nextLine();
         System.out.println("Hi " + name + ", nice to meet you ");
 
-        System.out.println("what is your date of birth");
-        String userDateOfBirth = sc.nextLine();
 
-        int age = currentYear - Integer.parseInt(userDateOfBirth);
+        boolean validDOB = false;
 
-        System.out.println("you are " + age + " old");
+        int age = 0 ;
 
-        return "";
+        do {
+            System.out.println("what is your date of birth");
+            age = checkData(currentYear, sc.nextLine());
+
+            validDOB = age < 0 ? false : true;
+
+        } while(!validDOB);
+
+
+        return "you are " + age + " years old";
+    }
+
+    public static int checkData(int currentYear, String dataOfBirth) {
+        int dob = Integer.parseInt(dataOfBirth);
+        int minimumYear = currentYear - 125;
+
+        if ((dob < minimumYear) || (dob > currentYear)) {
+            return -1;
+        }
+
+        return (currentYear - dob);
     }
 }
