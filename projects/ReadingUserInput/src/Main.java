@@ -1,11 +1,18 @@
+import java.util.Scanner;
+
 public class Main {
 
     public static void main(String[] args) {
 
         int currentYear = 2026;
 
-        System.out.println(getInputFromConsole(currentYear));
-        System.out.println(getInputFromScanner(currentYear));
+        try {
+//            System.out.println(getInputFromConsole(currentYear));
+            System.out.println(getInputFromScanner(currentYear));
+        } catch (NullPointerException e) {
+
+
+        }
 
 
     }
@@ -25,6 +32,19 @@ public class Main {
     }
 
     public static String getInputFromScanner(int currentYear) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Hi, What is your name? ");
+        String name = sc.nextLine();
+        System.out.println("Hi " + name + ", nice to meet you ");
+
+        System.out.println("what is your date of birth");
+        String userDateOfBirth = sc.nextLine();
+
+        int age = currentYear - Integer.parseInt(userDateOfBirth);
+
+        System.out.println("you are " + age + " old");
 
         return "";
     }
