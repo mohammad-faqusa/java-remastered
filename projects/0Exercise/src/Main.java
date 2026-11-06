@@ -32,6 +32,9 @@ public class Main {
         flutty.printName();
 
 
+        Calculator.printSum(55, 100);
+
+        rex.bark();
 
     }
 }
