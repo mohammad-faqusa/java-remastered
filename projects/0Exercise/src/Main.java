@@ -25,6 +25,12 @@ public class Main {
         System.out.println(greenHouse.getColor());
 
 
+        Dog rex = new Dog("rex");
+        Dog flutty = new Dog("flutty");
+
+        rex.printName();
+        flutty.printName();
+
 
 
     }
