@@ -12,5 +12,8 @@ public class Main {
         account.deposit(5000) ;
         account.withdraw(50);
 
+        BankAccount timsAccount = new BankAccount("mohammad", "m@olcom", "2342325");
+        System.out.println("Account no " + timsAccount.getNumber() + "; name + " + timsAccount.getName());
+
     }
 }

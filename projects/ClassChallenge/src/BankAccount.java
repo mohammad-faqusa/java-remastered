@@ -7,7 +7,13 @@ public class BankAccount {
     private String phoneNumber;
 
     public BankAccount() {
+        this("2342", 2.50, "default name" , "default address", "default phone");
         System.out.println("Empty constructor is called");
+
+    }
+
+    public BankAccount(String name, String email, String phoneNumber) {
+        this("99999", 199, name, email, phoneNumber);
     }
 
     public BankAccount(String number, double balance, String name, String email, String phone) {
