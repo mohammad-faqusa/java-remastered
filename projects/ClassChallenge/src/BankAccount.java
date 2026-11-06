@@ -1,16 +1,28 @@
 public class BankAccount {
 
-    private int number;
+    private String number;
     private double balance;
     private String name;
     private String email;
     private String phoneNumber;
 
-    public int getNumber() {
+    public BankAccount() {
+        System.out.println("Empty constructor is called");
+    }
+
+    public BankAccount(String number, double balance, String name, String email, String phone) {
+        this.number = number;
+        this.balance = balance;
+        this.name = name;
+        this.email = email;
+        this.phoneNumber = phone;
+    }
+
+    public String getNumber() {
         return number;
     }
 
-    public void setNumber(int number) {
+    public void setNumber(String number) {
         this.number = number;
     }
 
