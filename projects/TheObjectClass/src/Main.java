@@ -15,5 +15,27 @@ public class Main {
         HourlyEmployee mary = new HourlyEmployee("mary", "2002", "2026", 15);
         System.out.println(mary);
         System.out.println(mary.getAge());
+
+        String textBlock = """
+                
+                
+                hello , I am mohammad faqusa
+                from palestine 
+                learning programming 
+                """;
+
+        System.out.println(textBlock);
+
+        int age = 35;
+        System.out.printf("you age is %d\n", age);
+
+        String formattedString = String.format("your age is %d", age);
+
+        System.out.println(formattedString);
+
+        formattedString = "your age is %d".formatted(age);
+
+
+
     }
 }
