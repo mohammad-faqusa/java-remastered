@@ -8,6 +8,12 @@ public class Main {
         Dog dog = new Dog() ;
         doAnimalStuff(dog, "fast");
 
+        Dog yogi = new Dog("yogi" , 15);
+        doAnimalStuff(yogi, "fast");
+
+        Dog retriever = new Dog("retriever", 65, "floppy" , "swimmer");
+        doAnimalStuff(retriever, "slow");
+
 
 
     }
