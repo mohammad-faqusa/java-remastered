@@ -13,6 +13,7 @@ public class Main {
         System.out.println("joe pay check " + joe.collectPay());
 
         HourlyEmployee mary = new HourlyEmployee("mary", "2002", "2026", 15);
-
+        System.out.println(mary);
+        System.out.println(mary.getAge());
     }
 }
