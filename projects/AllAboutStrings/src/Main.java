@@ -1,10 +1,10 @@
 public class Main {
 
-    public static void main(String[] args) {
-
-        printInformation("Hello World");
-        printInformation("");
-    }
+//    static void main(String[] args) {
+//
+//        printInformation("Hello World");
+//        printInformation("");
+//    }
 
     public static void printInformation(String string) {
 
