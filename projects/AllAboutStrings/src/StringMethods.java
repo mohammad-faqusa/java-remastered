@@ -1,6 +1,6 @@
 public class StringMethods {
 
-    public static void main(String[] args) {
+    public static void notmain(String[] args) {
         String birthDate = "30/05/2002";
         int startingIndex = birthDate.indexOf("2002");
         System.out.println("starting index = " + startingIndex);
