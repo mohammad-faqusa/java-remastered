@@ -8,8 +8,11 @@ public class Main {
         System.out.println("age = " + mohammad.getAge());
         System.out.println("pay = " + mohammad.collectPay());
 
-        Employee joe = new Employee("joe", "2002", "2026");
+        Employee joe = new SalariedEmployee("joe", "2002", "2026", 12000);
         System.out.println(joe);
+        System.out.println("joe pay check " + joe.collectPay());
+
+        HourlyEmployee mary = new HourlyEmployee("mary", "2002", "2026", 15);
 
     }
 }
