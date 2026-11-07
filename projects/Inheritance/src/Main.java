@@ -14,6 +14,10 @@ public class Main {
         Dog retriever = new Dog("retriever", 65, "floppy" , "swimmer");
         doAnimalStuff(retriever, "slow");
 
+        Fish goldie = new Fish("goldfish" , 0.25, 2 , 3);
+        doAnimalStuff(goldie, "fast");
+
+
 
 
     }

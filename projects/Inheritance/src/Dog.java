@@ -20,12 +20,25 @@ public class Dog extends  Animal {
     @Override
     public void move(String speed) {
         super.move(speed);
+        if(speed == "slow") {
+            walk();
+            wagTail();
+        } else {
+            run();
+            bark();
+        }
+        System.out.println();
     }
+
 
     @Override
     public void makeNoise() {
-        super.makeNoise();
-        System.out.println("Dogs walk, run and wag their tail");
+
+        if(type == "Wolf") {
+            System.out.println("ow wooooo");
+        } else {
+            bark();
+        }
     }
 
     @Override
@@ -34,5 +47,21 @@ public class Dog extends  Animal {
                 "earShape='" + earShape + '\'' +
                 ", tailShape='" + tailShape + '\'' +
                 "} " + super.toString();
+    }
+
+    private void bark() {
+        System.out.println("woof!");
+    }
+
+    private void run() {
+        System.out.println("Dog running");
+    }
+
+    private void walk() {
+        System.out.println("dog walking");
+    }
+
+    private void wagTail() {
+        System.out.println("tail waggign");
     }
 }
