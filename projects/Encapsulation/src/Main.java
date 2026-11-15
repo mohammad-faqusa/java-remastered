@@ -17,5 +17,12 @@ public class Main {
 
         player.health = 100 ; // accessing directly is wrong, so we need to encapsulate
 
+
+        EnhancedPlayer mohammad = new EnhancedPlayer("mohammad");
+        System.out.println("Initial health is " + mohammad.healthRemaining());
+
+        EnhancedPlayer tim = new EnhancedPlayer("Tim", 200, "Sword");
+
+        System.out.println("Initial health is " + tim.healthRemaining());
     }
 }
