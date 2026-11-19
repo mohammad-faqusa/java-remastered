@@ -1,28 +1,18 @@
 public class Main {
 
+
     public static void main(String[] args) {
 
-        Player player = new Player();
+        Printer printer = new Printer(50 , false);
+        System.out.println("Initial page count : " + printer.getPagesPrinted());
 
-        player.name = "Mohammad";
-        player.health = 20;
-        player.weapon = "Sword";
+        int pagesPrinted = printer.printPages(5);
+        System.out.printf("Current job pages : %d , Printer total : %d %n" , pagesPrinted, printer.getPagesPrinted());
 
-        int damage = 10;
-        player.loseHealth(damage);
-        System.out.println("Remaining health = " + player.healthRemaining());
-
-        player.loseHealth(11);
-        System.out.println("Remaining health = " + player.healthRemaining());
-
-        player.health = 100 ; // accessing directly is wrong, so we need to encapsulate
+        pagesPrinted = printer.printPages(8);
+        System.out.printf("Current job pages : %d , Printer total : %d %n" , pagesPrinted, printer.getPagesPrinted());
 
 
-        EnhancedPlayer mohammad = new EnhancedPlayer("mohammad");
-        System.out.println("Initial health is " + mohammad.healthRemaining());
 
-        EnhancedPlayer tim = new EnhancedPlayer("Tim", 200, "Sword");
-
-        System.out.println("Initial health is " + tim.healthRemaining());
     }
 }
