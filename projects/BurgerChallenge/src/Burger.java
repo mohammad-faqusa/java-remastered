@@ -1,41 +1,60 @@
-public class Burger extends Item{
+public class Burger extends Item {
 
-    private String type;
+    private Item extra1;
+    private Item extra2;
+    private Item extra3;
 
-    private String extraTopping1;
-    private String extraTopping2;
-    private String extraTopping3;
-
-    public Burger(String description, String size, double price, String type) {
-        super(description, size, price);
-        this.type = type;
-
+    public Burger(String name, double price) {
+        super(name, "Burger", price);
     }
 
-    public Burger(String type, double price) {
-        this("regular burger", "MED", price, type);
+    @Override
+    public String getName() {
+        return super.getName() + " Burger";
     }
 
-    public void setExtra(String type) {
+    @Override
+    public double getAdjustedPrice() {
+        return super.getAdjustedPrice() +
+                (extra1 == null ? 0 : extra1.getAdjustedPrice())+
+                (extra2 == null ? 0 : extra2.getAdjustedPrice())+
+                (extra3 == null ? 0 : extra3.getAdjustedPrice());
+    }
 
-        switch(type) {
-            case "Meat" -> {
-                this.extraTopping1 = "mozarella";
-                this.extraTopping2 = "maioneze";
-                this.extraTopping3 = "salt";
-            }
+    public double getExtraPrice(String toppingName) {
+        return switch (toppingName.toUpperCase()) {
+            case "AVOCADO", "CHEESE" -> 1.0;
+            case "BACON", "HAM", "SALAMI" -> 1.5;
+            default -> 0.0;
+        };
+    }
 
-            case "vegitable" -> {
-                this.extraTopping3 = "soup";
-                this.extraTopping2 = "tomato";
-                this.extraTopping3 = "brokli";
-            }
+    public void addToppings(String extra1 , String extra2, String extra3) {
+        this.extra1 = new Item(extra1, "TOPPING", getExtraPrice(extra1));
+        this.extra2 = new Item(extra2, "TOPPING", getExtraPrice(extra2));
+        this.extra3 = new Item(extra3, "TOPPING", getExtraPrice(extra3));
+    }
 
-            default -> {
-                this.extraTopping3 = extraTopping1 = extraTopping2 = null;
-            }
+    public void printItemizedList() {
+
+        printItem("Base BURGER", getBasePrice());
+        if(extra1 != null) {
+            extra1.printItem();
         }
+        if(extra2 != null) {
+            extra2.printItem();
+        }
+        if(extra3 != null) {
+            extra3.printItem();
+        }
+
     }
 
+    @Override
+    public void printItem() {
+        printItemizedList();
+        System.out.println("-".repeat(30));
+        super.printItem();
+    }
 
 }

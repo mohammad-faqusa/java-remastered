@@ -12,7 +12,7 @@ public class Item {
     }
 
     public String getName() {
-        if(type.equals("SIZE") || type.equals("DRINK")) {
+        if(type.equals("SIDE") || type.equals("DRINK")) {
             return size + " " + name;
         }
 

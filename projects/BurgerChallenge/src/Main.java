@@ -1,13 +1,11 @@
 public class Main {
 
     public static void main(String[] args) {
-        Item coke = new Item("drink", "coke", 1.5);
-        coke.printItem();
-        coke.setSize("LARGE");
-        coke.printItem();
+        MealOrder regularMeal = new MealOrder();
+        regularMeal.addBurgerToppings("BACON", "CHEESE", "MAYO");
+        regularMeal.setDrinkSize("LARGE");
+        regularMeal.printItemizedList();
 
-        Item avocado = new Item("Topping", "avocado", 1.5);
-        avocado.printItem();
 
     }
 }
