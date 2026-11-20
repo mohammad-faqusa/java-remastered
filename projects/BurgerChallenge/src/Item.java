@@ -1,21 +1,20 @@
 public class Item {
 
-    private String name ;
     private String type;
+    private String name;
     private double price;
-    private String size  =  "MED";
+    private String size;
 
-    public Item(String name, String type, double price) {
-        this.name = name;
+    public Item(String type, String name, double price) {
         this.type = type;
+        this.name = name;
         this.price = price;
     }
 
-    public String getName() {
-        if(type.equals("SIDE") || type.equals("DRINK")) {
+    String getName() {
+        if(type.equalsIgnoreCase("side") || type.equalsIgnoreCase("drink")) {
             return size + " " + name;
         }
-
         return name;
     }
 
@@ -24,9 +23,9 @@ public class Item {
     }
 
     public double getAdjustedPrice() {
-        return switch (size) {
-            case "SMALL" -> getBasePrice() - 0.5;
-            case "LARGE" -> getBasePrice() + 1;
+        return switch (size.toLowerCase()) {
+            case "large" -> getBasePrice() + 1;
+            case "small" -> getBasePrice() - 0.5;
             default -> getBasePrice();
         };
     }
@@ -42,4 +41,6 @@ public class Item {
     public void printItem() {
         printItem(getName(), getAdjustedPrice());
     }
+
+
 }
