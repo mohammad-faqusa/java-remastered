@@ -25,5 +25,14 @@ public class Main {
             System.out.print(newArray[i] + " " );
         }
 
+        int[] newarr = new int[10];
+
+        for (int i = 0; i < newarr.length; i++) {
+            System.out.printf("%d ",newarr[i]);
+
+        }
+        System.out.println();
+
+
     }
 }
