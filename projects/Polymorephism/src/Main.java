@@ -1,20 +1,28 @@
+import java.util.Scanner;
+
 public class Main {
 
 
     public static void main(String[] args) {
 
-        Movie movie = new Movie("Star wars");
-        movie.watchMovie();
-
-        Movie adventureMovie = new Adventure("Tarazan");
-        adventureMovie.watchMovie();
-
-        Movie comedyMovie = new Comedy("Tom and Jerry");
-        comedyMovie.watchMovie();
+        Scanner sc = new Scanner(System.in);
 
 
-        Movie science = new ScienceFiction("Galaxy");
-        science.watchMovie();
+        while(true) {
+            System.out.println("Enter a type (A for adventure, C for comedy, S for science " );
+            String type = sc.nextLine();
+            if("Qq".contains(type)) {
+                System.out.println("Exit from the program");
+                break;
+            }
 
+            System.out.println("Enter the title of the movie");
+            String title = sc.nextLine();
+            Movie movie = Movie.getMovie(type, title);
+            movie.watchMovie();
+
+
+
+        }
     }
 }
