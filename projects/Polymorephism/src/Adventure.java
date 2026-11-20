@@ -11,4 +11,8 @@ public class Adventure extends  Movie{
         System.out.printf(".. %s%n".repeat(3), "Pleasant Scene", "Scary music", "Something Bad Happens");
 
     }
+
+    public void watchAdventure() {
+        System.out.println("Watching adventure");
+    }
 }

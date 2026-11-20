@@ -11,4 +11,8 @@ public class ScienceFiction extends  Movie{
         System.out.printf(".. %s%n".repeat(3), "Bad aliens", "space guys", "planet blows up");
 
     }
+
+    public void watchSienceFiction() {
+        System.out.println("watching science fiction");
+    }
 }
