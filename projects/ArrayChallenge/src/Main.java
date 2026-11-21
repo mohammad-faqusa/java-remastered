@@ -26,6 +26,19 @@ public class Main {
             System.out.println("");
         }
 
+        System.out.println(Arrays.deepToString(array2));
+
+        System.out.println();
+        System.out.println();
+        System.out.println();
+
+        Object[] arrObj = new Object[3];
+
+        arrObj[0] = new int[]{1,2,3,4,5};
+        arrObj[1] = new String[]{"mohammad", "khaled", "hasan", "faqusa"};
+        arrObj[2] = new int[][] {{123,23,345,123}, {123,434,5656,323}};
+
+        System.out.println(Arrays.deepToString(arrObj));
 
     }
 
