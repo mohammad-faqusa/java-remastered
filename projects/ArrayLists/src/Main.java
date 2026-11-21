@@ -50,6 +50,9 @@ public class Main {
 
 //        System.out.println(Arrays.deepToString(groceryArray));
 
+        System.out.println(groceries.get(2));
+
+        System.out.println(groceries.contains("yogurt"));
 
     }
 
