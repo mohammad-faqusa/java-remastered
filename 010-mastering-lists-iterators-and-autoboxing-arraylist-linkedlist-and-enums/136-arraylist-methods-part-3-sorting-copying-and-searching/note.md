@@ -4,4 +4,10 @@
 
 - get 
 - contains 
-- 
+- indexOf
+- lastIndexOf
+- remove
+- removeAll 
+- addAll
+- sort(Comparator.naturealOrder());
+- sort(Comparator.reverseOrder)
