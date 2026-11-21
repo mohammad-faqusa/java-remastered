@@ -1,5 +1,4 @@
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.Random;
 
 public class Main {
@@ -40,23 +39,49 @@ public class Main {
 
 
         int[] s1 = {1,2,3,4,5,6};
-        int[] s2 = {1,2,3,4,5,6,0};
+        int[] s2 = {1,2,3,4,5,6};
 
         if(Arrays.equals(s1, s2)) {
             System.out.println("the both arrays are equal");
         } else {
-            System.out.println("they are not equal");
+            System.out.println("they are not equal ");
         }
 
-        Integer[] arrDesc = getRandomArray(10);
-        Arrays.sort(arrDesc, Collections.reverseOrder());
+        int[] descArray = getRandomArray(10);
+        int[] sortedDescArray = sortIntegers(descArray);
+        System.out.println(Arrays.toString(descArray));
+        System.out.println(Arrays.toString(sortedDescArray));
 
 
     }
 
-    public static Integer[] getRandomArray(int len) {
+    private static int[] sortIntegers(int[] arr) {
+
+        System.out.println("the length is : " + arr.length);
+        int[] sortedArr = Arrays.copyOf(arr, arr.length);
+
+        boolean flag = true;
+        int temp;
+
+        while(flag) {
+            flag = false;
+
+            for (int i = 0; i < sortedArr.length - 1; i++) {
+
+                if(sortedArr[i] < sortedArr[i+1]) {
+                    temp = sortedArr[i];
+                    sortedArr[i] = sortedArr[i+1];
+                    sortedArr[i+1] = temp;
+                    flag = true;
+                }
+            }
+        }
+        return sortedArr;
+    }
+
+    public static int[] getRandomArray(int len) {
         Random random = new Random();
-        Integer[] newInt = new Integer[len];
+        int[] newInt = new int[len];
 
         for (int i = 0; i < len; i++) {
             newInt[i] = random.nextInt(100);
