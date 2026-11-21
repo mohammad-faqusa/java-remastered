@@ -1,38 +1,62 @@
+import java.util.Arrays;
+import java.util.Random;
+
 public class Main {
 
     public static void main(String[] args) {
 
-        int[] myIntArray = new int[10];
-        myIntArray[5] = 50;
 
-        double[] myDoubleArray = new double[10];
-        myDoubleArray[2] = 3.5;
+        int[] firstArray = getRandomArray(10);
+        System.out.println(Arrays.toString(firstArray));
+        Arrays.sort(firstArray);
+        System.out.println(Arrays.toString(firstArray));
 
-        System.out.println(myDoubleArray[2]);
+        int[] secondArray = new int[10];
+        System.out.println(Arrays.toString(secondArray));
+        Arrays.fill(secondArray, 5);
+        System.out.println(Arrays.toString(secondArray));
 
-        int[] firstFivePositives = new int[]{1,2,3,4,5,6};
+        int[] thirdArray = getRandomArray(10);
+        System.out.println(Arrays.toString(thirdArray));
 
-        int[] numbers = {1,2,3,4,5,6};
+        int[] fourthArray = Arrays.copyOf(thirdArray, thirdArray.length);
+        System.out.println(Arrays.toString(fourthArray));
 
-        System.out.println(firstFivePositives[4]);
-        System.out.println(numbers[2]);
-        System.out.println(numbers.length);
+        Arrays.sort(fourthArray);
+        System.out.println(Arrays.toString(thirdArray));
+        System.out.println(Arrays.toString(fourthArray));
 
-        int[] newArray;
-        newArray = new int[]{1,2,34,5,3,3};
+        int[] smallArray = Arrays.copyOf(thirdArray, 5);
+        System.out.println(Arrays.toString(smallArray));
 
-        for (int i = 0; i < newArray.length; i++) {
-            System.out.print(newArray[i] + " " );
+        int[] largerArray = Arrays.copyOf(thirdArray, 15);
+        System.out.println(Arrays.toString(largerArray));
+
+        String[] sArray = {"Mohammad", "Ahmad", "Sami" , "Ali", "Ehsan"};
+        Arrays.sort(sArray);
+        System.out.println(Arrays.toString(sArray));
+        System.out.println(Arrays.binarySearch(sArray, "Mohammad"));
+
+
+        int[] s1 = {1,2,3,4,5,6};
+        int[] s2 = {1,2,3,4,5,6,0};
+
+        if(Arrays.equals(s1, s2)) {
+            System.out.println("the both arrays are equal");
+        } else {
+            System.out.println("they are not equal");
         }
 
-        int[] newarr = new int[10];
+    }
 
-        for (int i = 0; i < newarr.length; i++) {
-            System.out.printf("%d ",newarr[i]);
+    public static int[] getRandomArray(int len) {
+        Random random = new Random();
+        int[] newInt = new int[len];
 
+        for (int i = 0; i < len; i++) {
+            newInt[i] = random.nextInt(100);
         }
-        System.out.println();
 
-
+        return newInt;
     }
 }
