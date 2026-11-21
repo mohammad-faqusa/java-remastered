@@ -1,4 +1,5 @@
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.Random;
 
 public class Main {
@@ -47,11 +48,15 @@ public class Main {
             System.out.println("they are not equal");
         }
 
+        Integer[] arrDesc = getRandomArray(10);
+        Arrays.sort(arrDesc, Collections.reverseOrder());
+
+
     }
 
-    public static int[] getRandomArray(int len) {
+    public static Integer[] getRandomArray(int len) {
         Random random = new Random();
-        int[] newInt = new int[len];
+        Integer[] newInt = new Integer[len];
 
         for (int i = 0; i < len; i++) {
             newInt[i] = random.nextInt(100);
