@@ -1,31 +1,24 @@
-import java.util.Arrays;
-
 public class Main {
 
-    public static void main(String[] args) {
+    public static void main(String... args) {
 
-        int[] myIntArray = new int[5];
-        int[] anotherArray = myIntArray; // two references point at the same object
+        System.out.println("hello world again");
+        String[] splitStrings = "Hello world again".split(" ");
+        printText(splitStrings);
 
-        System.out.println("myIntArray = " + Arrays.toString(myIntArray));
-        System.out.println("anotherArray = " + Arrays.toString(anotherArray));
+        System.out.println("-".repeat(30));
+        printText("hello");
+        printText("hello", "world");
 
-        anotherArray[0] = 1;
-
-        System.out.println("myIntArray = " + Arrays.toString(myIntArray));
-        System.out.println("anotherArray = " + Arrays.toString(anotherArray));
-
-        // the first element is changed in both
-
-        modifyArray(anotherArray);
-
-        System.out.println("myIntArray = " + Arrays.toString(myIntArray));
-        System.out.println("anotherArray = " + Arrays.toString(anotherArray));
-
+        String[] sArray = {"first", "second", "third", "fourth", "fifth"};
+        System.out.println(String.join(",", "hello", "world", "thank you"));
+        System.out.println(String.join(",", sArray));
 
     }
 
-    public static void modifyArray(int[] array) {
-        array[1] = 2;
+    private static void printText(String... textList) {
+        for(String t : textList) {
+            System.out.println(t);
+        }
     }
 }
