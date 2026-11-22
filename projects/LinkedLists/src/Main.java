@@ -24,8 +24,11 @@ public class Main {
 
 //        gettingElements(placesToVisit);
 
-        printItinerary3(placesToVisit);
+//        printItinerary3(placesToVisit);
+
+        testIterator(placesToVisit);
     }
+
 
     private static void addMoreElements(LinkedList<String> list) {
         list.addFirst("Darwin");
@@ -120,11 +123,24 @@ public class Main {
         String previousTown = list.getFirst();
         ListIterator<String> iterator = list.listIterator(1);
 
+
         while(iterator.hasNext()) {
             var town = iterator.next();
             System.out.println("--> From: " + previousTown + " to " + town);
             previousTown = town;
         }
         System.out.println("Trip ends at " + list.getLast());
+    }
+
+    private static void testIterator(LinkedList<String> list) {
+
+        var iterator = list.iterator();
+        while(iterator.hasNext()) {
+            if(iterator.next().equals("Brisbane")) {
+                iterator.remove();
+                System.out.println("Brisbane is removed");
+            }
+        }
+        System.out.println(list);
     }
 }
