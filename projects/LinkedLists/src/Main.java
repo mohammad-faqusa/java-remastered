@@ -3,31 +3,31 @@ import java.util.ListIterator;
 
 public class Main {
 
-    public static void main(String[] args) {
-
-//        LinkedList<String> placesToVisit = new LinkedList<>();
-        var placesToVisit = new LinkedList<String>();
-        System.out.println(placesToVisit.getClass().getName());
-
-        placesToVisit.add("Sydney");
-        placesToVisit.add(0, "Canberra");
-        System.out.println(placesToVisit);
-
-        addMoreElements(placesToVisit);
-        System.out.println(placesToVisit);
-//        placesToVisit.add("hebron");
+//    public static void main(String[] args) {
+//
+////        LinkedList<String> placesToVisit = new LinkedList<>();
+//        var placesToVisit = new LinkedList<String>();
+//        System.out.println(placesToVisit.getClass().getName());
+//
+//        placesToVisit.add("Sydney");
+//        placesToVisit.add(0, "Canberra");
 //        System.out.println(placesToVisit);
-
-//        placesToVisit.addAll(List.of("Hebron", "Ramallah", "Jerico", "Nablus", "Jerusalem"));
-//        removeElements(placesToVisit);
+//
+//        addMoreElements(placesToVisit);
 //        System.out.println(placesToVisit);
-
-//        gettingElements(placesToVisit);
-
-//        printItinerary3(placesToVisit);
-
-        testIterator(placesToVisit);
-    }
+////        placesToVisit.add("hebron");
+////        System.out.println(placesToVisit);
+//
+////        placesToVisit.addAll(List.of("Hebron", "Ramallah", "Jerico", "Nablus", "Jerusalem"));
+////        removeElements(placesToVisit);
+////        System.out.println(placesToVisit);
+//
+////        gettingElements(placesToVisit);
+//
+////        printItinerary3(placesToVisit);
+//
+////        testIterator(placesToVisit);
+//    }
 
 
     private static void addMoreElements(LinkedList<String> list) {
@@ -144,3 +144,4 @@ public class Main {
         System.out.println(list);
     }
 }
+
