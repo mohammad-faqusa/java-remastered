@@ -18,8 +18,24 @@ public class Main {
 
         System.out.printf("the name is %s, ordinal value = %d%n", weekDay.name(), weekDay.ordinal());
 
+        for (DayOfTheWeek day : DayOfTheWeek.values()) {
+            switchDayOfTheWeek(day);
+        }
 
+        for (Topping topping : Topping.values()) {
+            System.out.println(topping.name() + " : " + topping.getPrice());
+        }
 
+    }
+
+    public static void switchDayOfTheWeek(DayOfTheWeek weekDay) {
+        int weekDayInteger = weekDay.ordinal() + 1;
+
+        switch (weekDay) {
+            case WED -> System.out.println("Wednesday is Day " + weekDayInteger);
+            case SAT -> System.out.println("Sataruday is Day " + weekDayInteger);
+            default -> System.out.println(weekDay.name().charAt(0) + weekDay.name().substring(1).toLowerCase()+ " day is Day " + weekDayInteger);
+        }
     }
 
     public static DayOfTheWeek getRandomDay() {
