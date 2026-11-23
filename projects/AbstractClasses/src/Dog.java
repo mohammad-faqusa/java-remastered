@@ -13,5 +13,11 @@ public class Dog extends Animal{
     @Override
     public void makeNoise() {
 
+        if(type == "wolf") {
+            System.out.println("howling");
+        } else {
+            System.out.println("woof!");
+        }
+
     }
 }
