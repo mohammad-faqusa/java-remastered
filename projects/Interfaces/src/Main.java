@@ -1,26 +1,39 @@
-import java.util.LinkedList;
 import java.util.List;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        Bird bird = new Bird();
+//        Bird bird = new Bird();
 
-        List<FlightEnabled> fliers = new LinkedList<>();
+//        List<FlightEnabled> fliers = new LinkedList<>();
 
 
-
-        fliers.add(new Bird());
-        fliers.add(new Jet());
+//        fliers.add(new Bird());
+//        fliers.add(new Jet());
 //        fliers.add(new OrbitEarth());
 //        fliers.add(new Bird());
 
-        flyFlyers(fliers);
-        takeoffFliers(fliers);
+//        flyFlyers(fliers);
+//        takeoffFliers(fliers);
 //        flyer.move();
 //        tracker.move();
 //        animalBird.move();
+
+//        FlightEnabled pegion = new Bird();
+//        pegion.transition(null);
+
+        Soldier solder = new Soldier();
+
+
+        Defensive defensive = solder;
+
+        defensive.advanceArmor(Armor.WOOD);
+
+        Defensive defensive1 = new Archer();
+
+        defensive1.advanceArmor(Armor.WOOD);
+
     }
 
     private static void flyFlyers(List<FlightEnabled> fliers) {
