@@ -6,9 +6,9 @@ public class Fish extends Animal{
     @Override
     public void move(String speed) {
         if(speed.equalsIgnoreCase("slow")) {
-            System.out.println("fish moving wings");
+            System.out.println(getExplicitType() + " lazily swimming");
         } else {
-            System.out.println("fish moving tails ");
+            System.out.println(getExplicitType() + " " + "fish moving tails ");
         }
     }
 

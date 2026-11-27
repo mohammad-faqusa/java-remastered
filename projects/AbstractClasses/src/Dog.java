@@ -7,6 +7,11 @@ public class Dog extends Animal{
 
     @Override
     public void move(String speed) {
+        if(speed.equalsIgnoreCase("slow")) {
+            System.out.println(getExplicitType() + " walkign");
+        } else {
+            System.out.println(getExplicitType() + " running");
+        }
 
     }
 

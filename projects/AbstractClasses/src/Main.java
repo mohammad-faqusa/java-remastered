@@ -30,9 +30,14 @@ public class Main {
         animals.add(dog);
         animals.add(wolf);
         animals.add(new Fish("gold fish", "mid", 20));
+        animals.add(new Horse("black horse", "large" , 300));
+
 
         for (Animal animal : animals) {
             doAnimalStuff(animal);
+            if(animal instanceof Mamal currentMamal) {
+                currentMamal.shedHair();
+            }
             System.out.println("-".repeat(30));
         }
 
