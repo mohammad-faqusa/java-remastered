@@ -11,7 +11,6 @@ public class Store {
         products = new ArrayList<>();
 
         products.add(new Milk("fresh milk" , 5, "from the farm"));
-        products.add(new )
     }
 
 }

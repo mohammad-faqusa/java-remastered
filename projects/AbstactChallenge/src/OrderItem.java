@@ -7,4 +7,8 @@ public class OrderItem {
         this.quantity = quantity;
         this.product = product;
     }
+
+    public ProductForSale getProduct() {
+        return product;
+    }
 }
