@@ -14,6 +14,11 @@ public class Main {
         dura.addTeamMember(mohammad);
 
 
+        var yatta = new Team<Player>("yatta");
+        yatta.addTeamMember(new BaseballPlayer("sameh", "defence"));
+
+        yatta.listTeamMembers();
+
     }
 
     public static void scoreResult(BaseballTeam team1, int t1_score, BaseballTeam team2, int t2_score) {
