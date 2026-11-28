@@ -3,7 +3,7 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/011-mastering-abstraction-and-interfaces-expand-polymorphism-and-java-hierarchies/164-interface-challenge-part-1-creating-mappable-classes-and-geojson-like-output/solution" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/projects/Generics" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
