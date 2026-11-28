@@ -1,4 +1,6 @@
 import java.util.Arrays;
+import java.util.Comparator;
+import java.util.Random;
 
 public class Main  {
 
@@ -29,26 +31,49 @@ public class Main  {
         Student mohamamd = new Student("mohammad");
         Student[] students = new Student[]{mohamamd, new Student("ahmad")};
         System.out.println(Arrays.toString(students));
+
+        Comparator<Student> gpaSroter = new StudentGPAComparator();
+
+        Arrays.sort(students , gpaSroter);
+        System.out.println(Arrays.toString(students));
     }
 
 
 }
 
+class StudentGPAComparator implements Comparator<Student> {
+
+    @Override
+    public int compare(Student o1, Student o2) {
+        return (o1.gpa + o1.name).compareTo(o2.gpa + o2.name);
+    }
+}
+
 class Student implements Comparable<Student>{
-    private String name;
+
+    private static int LAST_ID = 1000;
+    private static Random random = new Random();
+
+    private int id;
+    protected double gpa;
+
+
+    String name;
     public Student(String name) {
         this.name = name;
+        this.id = LAST_ID++;
+        gpa = random.nextDouble(100);
+
     }
+
 
     @Override
     public String toString() {
-        return "Student{" +
-                "name='" + name + '\'' +
-                '}';
+        return "%d - %s (%.2f)".formatted(id, name, gpa);
     }
 
     @Override
     public int compareTo(Student o) {
-        return name.compareTo(o.name);
+        return Integer.valueOf(id).compareTo(Integer.valueOf(o.id));
     }
 }
