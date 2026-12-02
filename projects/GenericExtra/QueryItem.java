@@ -1,7 +1,4 @@
 public interface QueryItem {
 
-    boolean matchFieldValue(String fieldName, String value) ;
-
-
-
+    boolean findMatches(String name, String value);
 }

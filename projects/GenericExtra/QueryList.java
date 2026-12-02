@@ -1,33 +1,21 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class QueryList <T extends Student & QueryItem & Comparable<Student>> {
+public class QueryList <T extends Student & QueryItem & Comparable<Student>> extends ArrayList<T> {
 
-    private List<T> items;
+    public QueryList() {
 
-    public QueryList(List<T> items) {
-        this.items = items;
     }
 
-    public static <T extends QueryItem> List<T> getMatches(List<T> items, String field, String value) {
-
-        List<T> matches = new ArrayList<>();
-
-        for (T item : items) {
-            if(item.matchFieldValue(field,value)) {
-                matches.add(item);
-            }
-        }
-        return matches;
+    public QueryList(List<T> list) {
+        super(list);
     }
 
-    public List<T> getMatches(String field, String value) {
-        
-        List<T> matches = new ArrayList<>();
-
-        for (T item : items) {
-            if(item.matchFieldValue(field,value)) {
-                matches.add(item);
+    public QueryList<T> getMatches(String fName, String value) {
+        QueryList<T> matches = new QueryList<>();
+        for (T t : this) {
+            if(t.findMatches(fName, value)) {
+                matches.add(t);
             }
         }
         return matches;
