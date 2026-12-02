@@ -47,14 +47,14 @@ public class Meal {
 }
 ```
 
-2. create new class Store 
+2. create new class Store
 
 ```java
 public class Store {
 
     public static void main(String[] args) {
-        
-        Meal regularMeal = new Meal();
+
+        Item regularMeal = new Item();
         System.out.println(regularMeal);
     }
 }
@@ -95,15 +95,16 @@ public String toString() {
 }
 ```
 
-8. in main method 
+8. in main method
+
 ```java
 public class Store {
 
     public static void main(String[] args) {
-        
+
         // .... 
-        
-        Meal USRegularMeal = new Meal(0.68);
+
+        Item USRegularMeal = new Item(0.68);
         System.out.println(USRegularMeal);
     }
 }
