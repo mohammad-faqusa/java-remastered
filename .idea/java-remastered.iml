@@ -3,7 +3,7 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/013-exploring-nested-classes-local-types-and-anonymous-classes/coding-exercise-049-building-a-playlist-with-inner-classes/solution" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/projects/NestedClasses" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
