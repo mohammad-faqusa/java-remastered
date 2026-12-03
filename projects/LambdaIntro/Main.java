@@ -12,8 +12,6 @@ public class Main {
             return "%s %s".formatted(firstName, lastName);
         }
 
-
-
     }
 
     @FunctionalInterface
