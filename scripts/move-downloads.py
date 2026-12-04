@@ -220,6 +220,11 @@ def commit_finished_part(part, completion):
         print(f'Completion already committed: {title}')
         return completion
 
+    roadmap = ROOT / 'scripts' / 'study-roadmap.py'
+    if roadmap.is_file():
+        result = subprocess.run([sys.executable, roadmap, '--finishing', title])
+        if result.returncode:
+            raise ValueError('Could not render the study roadmap. Downloads and counter were not advanced.')
     git_command('add', '-A', '--', '.')
     print(f'Committing the repository for finished part: {title}', flush=True)
     result = git_command('commit', '--allow-empty', '-m', title)

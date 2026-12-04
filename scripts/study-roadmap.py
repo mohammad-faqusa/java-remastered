@@ -2,6 +2,8 @@
 from datetime import date, timedelta
 from html import escape
 import json
+import os
+import tempfile
 from pathlib import Path
 import re
 import subprocess
@@ -13,9 +15,9 @@ END = '<!-- study-roadmap:end -->'
 ART = 'roadmap/trail.svg'
 
 
-def git(*args, data=None):
+def git(*args, data=None, env=None):
     return subprocess.run(['git', *args], cwd=ROOT, input=data, text=True,
-                          check=True, stdout=subprocess.PIPE).stdout
+                          env=env, check=True, stdout=subprocess.PIPE).stdout
 
 
 def duration(seconds):
@@ -81,9 +83,9 @@ def replace_block(readme, block):
     return before + block + after
 
 
-def stage_file(name, content):
+def stage_file(name, content, env=None):
     blob = git('hash-object','-w','--stdin',data=content).strip()
-    git('update-index','--add','--cacheinfo',f'100644,{blob},{name}')
+    git('update-index','--add','--cacheinfo',f'100644,{blob},{name}',env=env)
 
 
 def main():
@@ -98,21 +100,35 @@ def main():
             item['subject'] = re.sub(r'^Coding Exercise \d+:', f'Coding Exercise {number:03}:', title)
             item['kind'] = p['kind']
             subjects.add(item['subject'])
-    pending = None
-    if len(sys.argv)>1:
-        message = Path(sys.argv[1]).read_text().strip().splitlines()
-        if not message or message[0] not in subjects:
-            return
-        pending = message[0]
+    after = sys.argv[1:] == ['--after-commit']
+    pending = sys.argv[2] if sys.argv[1:2] == ['--finishing'] else None
+    if pending and pending not in subjects:
+        return
+    if after and git('log','-1','--format=%s').strip() not in subjects:
+        return
     completed = set(git('log','--format=%s','HEAD').splitlines())
     if pending:
         completed.add(pending)
     block, svg = render(days,completed)
     readme = ROOT/'README.md'
     working = replace_block(readme.read_text(),block)
-    if pending:
-        # Preserve independently staged and unstaged edits outside the generated block.
+    if after:
+        parent = git('rev-parse','HEAD').strip()
+        old = git('show',f'{parent}:README.md')
+        new = replace_block(old,block)
+        if old == new and svg == git('show',f'{parent}:{ART}'):
+            return
+        # Manual commits have already landed. Build a separate roadmap-only
+        # tree so the user's staged or unstaged work cannot enter this commit.
         indexed = replace_block(git('show',':README.md'),block)
+        with tempfile.TemporaryDirectory() as tmp:
+            env = dict(os.environ,GIT_INDEX_FILE=str(Path(tmp)/'index'))
+            git('read-tree',parent,env=env)
+            stage_file('README.md',new,env)
+            stage_file(ART,svg,env)
+            tree = git('write-tree',env=env).strip()
+            commit = git('commit-tree',tree,'-p',parent,'-m','Update Java study trail').strip()
+            git('update-ref','-m','Update Java study trail','HEAD',commit,parent)
         stage_file('README.md',indexed)
         stage_file(ART,svg)
     readme.write_text(working)

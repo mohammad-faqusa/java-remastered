@@ -706,7 +706,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 
 ### Automatic checkmarks
 
-The completion commit created by `./move-downloads.sh` updates the trail and the matching checkbox in that same commit. Manual commits with the same part title also count. Progress follows exact completion subjects in the current branch, so you can finish parts out of order.
+The completion commit created by `./move-downloads.sh` updates the trail and the matching checkbox in that same commit. For a manual commit with the same part title, the local hook records the checkmark in a separate roadmap-only commit. Progress follows exact completion subjects in the current branch, so you can finish parts out of order.
 
 On a fresh clone, enable the tracked hook with `git config --local core.hooksPath .githooks`. Run `python3 scripts/study-roadmap.py` to rebuild the roadmap from committed history.
 
