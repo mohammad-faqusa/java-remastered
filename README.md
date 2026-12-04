@@ -6,21 +6,21 @@ mastering java with tim
 
 ![Two-week trail showing completed parts for each day](roadmap/trail.svg)
 
-**1 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**2 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [192 Hands-On Practice: Lambda Mini-Challenges for Skill Reinforcement and Mastery](014-mastering-java-lambdas-expressions-interfaces-and-method-references/192-hands-on-practice-lambda-mini-challenges-for-skill-reinforcement-and-mastery/note.md)
+**Continue with Day 1** · [193 Lambda Expression Challenge: Applying Skills with Arrays, Lists, and Operations](014-mastering-java-lambdas-expressions-interfaces-and-method-references/193-lambda-expression-challenge-applying-skills-with-arrays-lists-and-operations/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 1/33</summary>
+<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 2/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
 **Practice with me** · Build a map of words to lengths with a Function. Predict what happens when you insert a duplicate key, then explain the result.
 
 - [x] [191 Exploring Java&#x27;s Built-In Functional Interfaces: Function and Supplier](014-mastering-java-lambdas-expressions-interfaces-and-method-references/191-exploring-javas-built-in-functional-interfaces-function-and-supplier/note.md) · 11:52
-- [ ] [192 Hands-On Practice: Lambda Mini-Challenges for Skill Reinforcement and Mastery](014-mastering-java-lambdas-expressions-interfaces-and-method-references/192-hands-on-practice-lambda-mini-challenges-for-skill-reinforcement-and-mastery/note.md) · 13:46
+- [x] [192 Hands-On Practice: Lambda Mini-Challenges for Skill Reinforcement and Mastery](014-mastering-java-lambdas-expressions-interfaces-and-method-references/192-hands-on-practice-lambda-mini-challenges-for-skill-reinforcement-and-mastery/note.md) · 13:46
 - [ ] [193 Lambda Expression Challenge: Applying Skills with Arrays, Lists, and Operations](014-mastering-java-lambdas-expressions-interfaces-and-method-references/193-lambda-expression-challenge-applying-skills-with-arrays-lists-and-operations/note.md) · 12:08
 - [ ] [194 Demystifying Method References: Simplifying Lambda Expressions in Java Code](014-mastering-java-lambdas-expressions-interfaces-and-method-references/194-demystifying-method-references-simplifying-lambda-expressions-in-java-code/note.md) · 9:28
 - [ ] [195 Understanding the Most Complex Method References: Unbounded Receiver Explained](014-mastering-java-lambdas-expressions-interfaces-and-method-references/195-understanding-the-most-complex-method-references-unbounded-receiver-explained/note.md) · 12:57
