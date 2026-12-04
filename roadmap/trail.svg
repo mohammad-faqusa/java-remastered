@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 250" role="img">
+<title>Fourteen-day Java learning trail</title>
+<rect width="744" height="250" rx="22" fill="#122f36"/>
+<g font-family="system-ui,sans-serif" font-weight="700">
+<text x="38" y="30" fill="#addec8">WEEK 1  →</text>
+<text x="38" y="238" fill="#addec8">←  WEEK 2</text>
+<path d="M68 74 H668 C736 74 736 177 668 177 H68" fill="none" stroke="#72918c" stroke-width="7" stroke-dasharray="3 8" stroke-linecap="round"/>
+<circle cx="68" cy="74" r="30" fill="none" stroke="#ffc96c" stroke-width="2"/>
+<circle cx="68" cy="78" r="23" fill="#091e23"/>
+<circle cx="68" cy="74" r="23" fill="#ffc96c"/>
+<text x="68" y="81" text-anchor="middle" font-size="20" fill="#153337">1</text>
+<text x="68" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/33</text>
+<circle cx="168" cy="78" r="23" fill="#091e23"/>
+<circle cx="168" cy="74" r="23" fill="#d2e1dd"/>
+<text x="168" y="81" text-anchor="middle" font-size="20" fill="#153337">2</text>
+<text x="168" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/44</text>
+<circle cx="268" cy="78" r="23" fill="#091e23"/>
+<circle cx="268" cy="74" r="23" fill="#d2e1dd"/>
+<text x="268" y="81" text-anchor="middle" font-size="20" fill="#153337">3</text>
+<text x="268" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/43</text>
+<circle cx="368" cy="78" r="23" fill="#091e23"/>
+<circle cx="368" cy="74" r="23" fill="#d2e1dd"/>
+<text x="368" y="81" text-anchor="middle" font-size="20" fill="#153337">4</text>
+<text x="368" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/45</text>
+<circle cx="468" cy="78" r="23" fill="#091e23"/>
+<circle cx="468" cy="74" r="23" fill="#d2e1dd"/>
+<text x="468" y="81" text-anchor="middle" font-size="20" fill="#153337">5</text>
+<text x="468" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/45</text>
+<circle cx="568" cy="78" r="23" fill="#091e23"/>
+<circle cx="568" cy="74" r="23" fill="#d2e1dd"/>
+<text x="568" y="81" text-anchor="middle" font-size="20" fill="#153337">6</text>
+<text x="568" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/40</text>
+<circle cx="668" cy="78" r="23" fill="#091e23"/>
+<circle cx="668" cy="74" r="23" fill="#d2e1dd"/>
+<text x="668" y="81" text-anchor="middle" font-size="20" fill="#153337">7</text>
+<text x="668" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/64</text>
+<circle cx="668" cy="181" r="23" fill="#091e23"/>
+<circle cx="668" cy="177" r="23" fill="#d2e1dd"/>
+<text x="668" y="184" text-anchor="middle" font-size="20" fill="#153337">8</text>
+<text x="668" y="219" text-anchor="middle" font-size="13" fill="#e0eee9">0/39</text>
+<circle cx="568" cy="181" r="23" fill="#091e23"/>
+<circle cx="568" cy="177" r="23" fill="#d2e1dd"/>
+<text x="568" y="184" text-anchor="middle" font-size="20" fill="#153337">9</text>
+<text x="568" y="219" text-anchor="middle" font-size="13" fill="#e0eee9">0/24</text>
+<circle cx="468" cy="181" r="23" fill="#091e23"/>
+<circle cx="468" cy="177" r="23" fill="#d2e1dd"/>
+<text x="468" y="184" text-anchor="middle" font-size="20" fill="#153337">10</text>
+<text x="468" y="219" text-anchor="middle" font-size="13" fill="#e0eee9">0/28</text>
+<circle cx="368" cy="181" r="23" fill="#091e23"/>
+<circle cx="368" cy="177" r="23" fill="#d2e1dd"/>
+<text x="368" y="184" text-anchor="middle" font-size="20" fill="#153337">11</text>
+<text x="368" y="219" text-anchor="middle" font-size="13" fill="#e0eee9">0/34</text>
+<circle cx="268" cy="181" r="23" fill="#091e23"/>
+<circle cx="268" cy="177" r="23" fill="#d2e1dd"/>
+<text x="268" y="184" text-anchor="middle" font-size="20" fill="#153337">12</text>
+<text x="268" y="219" text-anchor="middle" font-size="13" fill="#e0eee9">0/30</text>
+<circle cx="168" cy="181" r="23" fill="#091e23"/>
+<circle cx="168" cy="177" r="23" fill="#d2e1dd"/>
+<text x="168" y="184" text-anchor="middle" font-size="20" fill="#153337">13</text>
+<text x="168" y="219" text-anchor="middle" font-size="13" fill="#e0eee9">0/43</text>
+<circle cx="68" cy="181" r="23" fill="#091e23"/>
+<circle cx="68" cy="177" r="23" fill="#d2e1dd"/>
+<text x="68" y="184" text-anchor="middle" font-size="20" fill="#153337">14</text>
+<text x="68" y="219" text-anchor="middle" font-size="13" fill="#e0eee9">0/38</text>
+</g></svg>

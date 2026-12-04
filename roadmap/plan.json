@@ -1,0 +1,2286 @@
+[
+  {
+    "focus": "Lambdas & collections",
+    "practice": "Build a map of words to lengths with a Function. Predict what happens when you insert a duplicate key, then explain the result.",
+    "items": [
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/191-exploring-javas-built-in-functional-interfaces-function-and-supplier",
+        "seconds": 712
+      },
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/192-hands-on-practice-lambda-mini-challenges-for-skill-reinforcement-and-mastery",
+        "seconds": 826
+      },
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/193-lambda-expression-challenge-applying-skills-with-arrays-lists-and-operations",
+        "seconds": 728
+      },
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/194-demystifying-method-references-simplifying-lambda-expressions-in-java-code",
+        "seconds": 568
+      },
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/195-understanding-the-most-complex-method-references-unbounded-receiver-explained",
+        "seconds": 777
+      },
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/196-hands-on-practice-method-reference-challenge-for-practical-skill-development",
+        "seconds": 654
+      },
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/197-chaining-lambdas-leveraging-convenience-methods-on-functional-interfaces",
+        "seconds": 683
+      },
+      {
+        "path": "014-mastering-java-lambdas-expressions-interfaces-and-method-references/198-advanced-comparator-usage-leveraging-convenience-methods-for-enhanced-sorting",
+        "seconds": 299
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/199-java-collections-framework-an-in-depth-introduction-for-beginners",
+        "seconds": 50
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/200-deep-dive-into-java-collections-core-interfaces-and-big-picture",
+        "seconds": 662
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/201-creating-a-versatile-deck-of-cards-in-java-code-setup-and-best-practices",
+        "seconds": 713
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/202-exploring-java-util-collections-essential-methods-and-list-operations",
+        "seconds": 695
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/203-advanced-java-util-collections-shuffle-reverse-sort-indexofsublist",
+        "seconds": 520
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/204-mastering-java-util-collections-binarysearch-frequency-min-max-rotate",
+        "seconds": 737
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/205-challenge-building-a-custom-card-game-with-java-util-collections",
+        "seconds": 705
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/206-completing-the-collections-challenge-five-card-draw-poker",
+        "seconds": 678
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/207-java-hash-codes-explained-mastering-the-basics-for-effective-collections",
+        "seconds": 976
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/208-preparing-for-sets-and-maps-setting-up-phone-and-email-contacts-in-java",
+        "seconds": 706
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/209-introduction-to-java-sets-and-hashset-mastering-unordered-collections",
+        "seconds": 858
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/210-java-set-operations-explained-mastering-union-intersection-and-difference",
+        "seconds": 694
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/211-java-set-operations-challenge-setting-up-task-and-taskdata-classes",
+        "seconds": 863
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/212-java-set-operations-challenge-real-world-application-with-task-management",
+        "seconds": 827
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/213-exploring-linkedhashset-and-treeset-ordered-sets-in-java",
+        "seconds": 659
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/214-java-treeset-mastery-navigating-with-closest-match-and-subset-methods",
+        "seconds": 615
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/215-challenge-building-a-robust-theatre-seat-booking-system-with-treeset",
+        "seconds": 832
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/216-completing-the-theatre-seat-booking-system-challenge",
+        "seconds": 729
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/217-comprehensive-guide-to-the-java-map-interface-and-its-functionality",
+        "seconds": 839
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/218-advanced-map-operations-compute-replace-and-remove-methods-explained",
+        "seconds": 567
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/219-mastering-map-view-collections-keyset-values-and-entryset-in-java",
+        "seconds": 906
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/220-challenge-build-a-text-based-adventure-game-with-java-hashmap",
+        "seconds": 634
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/221-completing-the-text-adventure-game-challenge",
+        "seconds": 548
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/222-exploring-linkedhashmap-and-treemap-ordered-maps-in-java",
+        "seconds": 731
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/223-mastering-treemap-navigablemap-methods-for-efficient-data-handling",
+        "seconds": 795
+      }
+    ]
+  },
+  {
+    "focus": "Immutability & streams",
+    "practice": "Can a caller mutate a list through a getter? Demonstrate the bug, repair it, and use a stream to summarize the protected data.",
+    "items": [
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/224-enumset-and-enummap-optimizing-collections-for-enum-types-in-java",
+        "seconds": 510
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/225-collection-framework-final-challenge-part-1",
+        "seconds": 767
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/226-building-a-complete-store-inventory-management-system-part-1",
+        "seconds": 657
+      },
+      {
+        "path": "015-mastering-java-collections-framework-lists-sets-and-maps/227-building-a-complete-store-inventory-management-system-part-2",
+        "seconds": 599
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/228-mutable-vs-immutable-objects-in-java-advantages-disadvantages-and-design",
+        "seconds": 150
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/229-deep-dive-into-the-final-modifier-methods-fields-classes-variables",
+        "seconds": 679
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/230-final-modifier-static-methods-hiding-vs-overriding-final-variables",
+        "seconds": 733
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/231-understanding-side-effects-of-mutability-defensive-coding-techniques",
+        "seconds": 799
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/232-designing-immutable-classes-private-final-fields-defensive-copies-part-1",
+        "seconds": 751
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/233-creating-truly-immutable-java-classes-preventing-subclass-modification",
+        "seconds": 768
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/234-implement-immutable-bankaccount-and-bankcustomer-classes-in-java",
+        "seconds": 489
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/235-shallow-vs-deep-copies-protecting-data-integrity-in-java-applications",
+        "seconds": 658
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/236-immutable-collections-unmodifiable-views-limitations-and-best-practices",
+        "seconds": 586
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/237-implementing-unmodifiable-collections-in-a-banking-application",
+        "seconds": 560
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/238-building-a-secure-banking-application-implementing-transaction-handling",
+        "seconds": 651
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/239-java-constructors-no-args-initializers-final-fields-and-inheritance",
+        "seconds": 835
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/240-demystifying-record-constructors-canonical-custom-and-compact-forms",
+        "seconds": 662
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/241-mastering-enum-constructors-and-static-initializers-in-java",
+        "seconds": 551
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/242-building-a-game-console-framework-with-player-input",
+        "seconds": 588
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/243-building-a-generic-game-console-implementing-game-and-player-interactions",
+        "seconds": 442
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/244-java-coding-challenge-design-a-pirate-adventure-with-constructors-and-initializer",
+        "seconds": 692
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/245-pirate-game-development-in-java-implementing-game-logic-and-data-loading",
+        "seconds": 706
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/246-enhancing-code-security-final-classes-and-constructor-access-modifiers",
+        "seconds": 533
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/247-restricting-class-extension-in-java-with-the-sealed-classes-and-interfaces",
+        "seconds": 780
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/248-building-a-complete-pirate-game-loot-combat-and-town-features-in-java",
+        "seconds": 821
+      },
+      {
+        "path": "016-mastering-mutability-immutability-and-final-keyword-in-java-oop/249-final-java-game-enhancements-implementing-town-features-and-combat-interactions",
+        "seconds": 935
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/250-understanding-java-streams-core-concepts-and-key-differences-from-collections",
+        "seconds": 280
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/251-practical-java-stream-example-manipulating-and-transforming-bingo-ball-data",
+        "seconds": 489
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/252-deep-dive-into-java-stream-pipelines-sources-intermediate-and-terminal-ops",
+        "seconds": 495
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/253-exploring-java-stream-sources-collections-arrays-and-infinite-data-streams",
+        "seconds": 924
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/254-challenge-mastering-stream-sources-and-data-concatenation-in-java",
+        "seconds": 712
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/255-filtering-and-transforming-data-distinct-filter-limit-skip-takewhile-dropw",
+        "seconds": 562
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/256-map-peek-and-sorted-operations-using-comparator-interface",
+        "seconds": 691
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/257-mastering-terminal-ops-find-statistics-match-elements",
+        "seconds": 641
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/258-building-a-student-engagement-system-code-setup-part-1",
+        "seconds": 542
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/259-student-class-construction-code-setup-part-2-for-stream-processing",
+        "seconds": 665
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/260-terminal-operations-challenge-part-1-student-data-analysis",
+        "seconds": 583
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/261-enhancing-data-analysis-advanced-terminal-operation-challenge-solution",
+        "seconds": 365
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/262-collecting-data-in-java-streams-the-collect-and-reduce-operations",
+        "seconds": 600
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/263-advanced-stream-processing-practical-applications-of-collect-and-reduce",
+        "seconds": 577
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/264-terminal-operations-part-2-advanced-data-aggregation-challenge",
+        "seconds": 843
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/265-java-optionals-preventing-nullpointerexceptions-and-handling-missing-values",
+        "seconds": 891
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/266-mastering-stream-terminal-operations-find-min-max-average-and-reduce-in-java",
+        "seconds": 546
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/267-challenge-advanced-stream-operations-and-data-analysis-on-student-engagement",
+        "seconds": 636
+      }
+    ]
+  },
+  {
+    "focus": "Time, patterns & files",
+    "practice": "Finish the word-frequency challenge. Before running it, predict the counts for an empty file and a line with mixed case and punctuation.",
+    "items": [
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/268-transforming-data-structures-using-flatmap-to-stream-map-elements-in-java",
+        "seconds": 579
+      },
+      {
+        "path": "017-comprehensive-java-streams-operations-pipelines-and-sources/269-comprehensive-streams-challenge-applying-advanced-techniques-in-java",
+        "seconds": 706
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/270-revisiting-essential-java-core-api-functionalities-math-and-java-time",
+        "seconds": 58
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/271-mastering-the-java-math-class-preventing-overflow-and-underflow-errors",
+        "seconds": 499
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/272-comprehensive-guide-to-random-number-generation-math-random-and-random",
+        "seconds": 804
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/273-java-dice-rolling-game-implementing-randomization-and-user-input-challenge",
+        "seconds": 545
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/274-advanced-dice-game-implementing-scoring-and-game-logic-with-java-enums",
+        "seconds": 869
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/275-mastering-bigdecimal-for-financial-applications-precision-and-scale-in-java",
+        "seconds": 639
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/276-advanced-bigdecimal-operations-controlling-rounding-and-precision-in-java",
+        "seconds": 827
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/277-comprehensive-introduction-to-java-date-and-time-api-java-time-package",
+        "seconds": 430
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/278-working-with-localdate-in-java-creation-manipulation-and-comparison",
+        "seconds": 726
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/279-mastering-localtime-and-localdatetime-in-java-a-comprehensive-guide",
+        "seconds": 796
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/280-understanding-instance-period-duration-and-time-zones-in-javas-time-api",
+        "seconds": 566
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/281-exploring-java-time-zones-zoneid-zone-offset-and-daylight-savings-time",
+        "seconds": 655
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/282-mastering-java-time-instant-zoneddatetime-duration-period-chronounit",
+        "seconds": 789
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/283-introduction-to-java-localization-and-the-locale-class-concepts-and-usage",
+        "seconds": 513
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/284-applying-localization-in-java-formatting-dates-numbers-and-currencies",
+        "seconds": 638
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/285-datetime-and-localization-cross-timezone-meeting-scheduler-challenge-10-days",
+        "seconds": 869
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/286-java-internationalization-using-resourcebundle-for-multi-language-support",
+        "seconds": 600
+      },
+      {
+        "path": "018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/287-resourcebundle-in-java-creating-multi-language-applications-part-2",
+        "seconds": 608
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/288-introduction-to-regular-expressions-practical-uses-and-applications-in-java",
+        "seconds": 90
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/289-demystifying-regular-expressions-understanding-syntax-usage-and-benefits",
+        "seconds": 515
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/290-decoding-regular-expressions-literals-character-classes-quantifiers-anchors",
+        "seconds": 730
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/291-using-regular-expressions-with-string-and-scanner-split-replaceall-etc",
+        "seconds": 460
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/292-regular-expression-challenges-applying-concepts-through-practical-exercises",
+        "seconds": 536
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/293-advanced-regular-expressions-with-pattern-and-matcher-compilation-and-matching",
+        "seconds": 608
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/294-extracting-data-with-matcher-find-group-grouping-and-capturing-in-java",
+        "seconds": 538
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/295-replacing-text-efficiently-exploring-matchers-replacement-methods-in-java",
+        "seconds": 758
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/296-in-depth-review-dissecting-complex-regular-expressions-for-phone-html-tags",
+        "seconds": 876
+      },
+      {
+        "path": "019-regular-expressions-in-java-mastering-pattern-matching-and-text-manipulation/297-crafting-a-robust-email-validator-a-comprehensive-regular-expression-challenge",
+        "seconds": 486
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/298-java-i-o-fundamentals-resources-operations-and-exception-handling-intro",
+        "seconds": 259
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/299-mastering-java-exceptions-checked-vs-unchecked-finally-and-best-practices",
+        "seconds": 729
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/300-efficient-resource-management-mastering-try-with-resources-in-java-i-o",
+        "seconds": 660
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/301-java-i-o-essentials-file-path-files-and-paths-a-practical-guide",
+        "seconds": 778
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/302-practical-file-operations-in-java-create-delete-write-with-file-path",
+        "seconds": 708
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/303-exploring-path-methods-and-file-system-interactions-in-java-nio-2",
+        "seconds": 620
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/304-directory-listing-mastery-exploring-files-with-list-walk-and-find",
+        "seconds": 969
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/305-advanced-file-tree-traversal-implementing-walkfiletree-in-java",
+        "seconds": 941
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/306-file-tree-navigation-challenge-mastering-practical-file-system-tasks",
+        "seconds": 852
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/307-classic-java-i-o-reading-text-files-using-filereader-and-bufferedreader",
+        "seconds": 652
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/308-mastering-the-scanner-class-for-flexible-text-input-processing-in-java",
+        "seconds": 757
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/309-character-sets-encodings-utf-8-ascii-and-nio-2-text-file-reading",
+        "seconds": 647
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/310-challenge-text-processing-and-word-frequency-analysis-in-java",
+        "seconds": 712
+      }
+    ]
+  },
+  {
+    "focus": "I/O & concurrency",
+    "practice": "Draw the order in which two threads acquire locks. Explain how deadlock could occur and demonstrate a safe acquisition order.",
+    "items": [
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/311-java-output-writing-text-data-to-files-files-write-bufferedwriter",
+        "seconds": 735
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/312-java-writers-bufferedwriter-filewriter-printwriter-features-and-usage",
+        "seconds": 833
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/313-comprehensive-file-writing-in-java-creating-a-json-data-file-challenge",
+        "seconds": 897
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/314-mastering-java-file-operations-rename-copy-delete-and-move-files",
+        "seconds": 559
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/315-advanced-file-copy-and-delete-recursive-directory-handling-in-java",
+        "seconds": 836
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/316-practical-directory-navigation-building-and-indexing-a-file-system",
+        "seconds": 569
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/317-deep-dive-into-javas-randomaccessfile-for-efficient-binary-data-handling",
+        "seconds": 747
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/318-implementing-advanced-data-retrieval-randomaccessfile-indexing-in-java",
+        "seconds": 527
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/319-random-file-operations-design-a-program-for-employee-data-management",
+        "seconds": 522
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/320-mastering-binary-data-i-o-utilizing-dataoutputstream-and-datainputstream",
+        "seconds": 686
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/321-introduction-to-java-object-serialization-persisting-objects-to-files",
+        "seconds": 679
+      },
+      {
+        "path": "020-comprehensive-java-input-output-i-o-and-file-operations/322-advanced-serialization-version-control-transient-fields-and-customisation",
+        "seconds": 659
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/323-understanding-processes-and-threads-in-java-an-introductory-overview",
+        "seconds": 324
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/324-deep-dive-into-java-thread-states-and-concurrent-thread-execution",
+        "seconds": 608
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/325-implementing-multithreading-concurrent-thread-creation-best-practices",
+        "seconds": 625
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/326-managing-and-manipulating-running-threads-in-java-sleep-and-interrupt",
+        "seconds": 874
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/327-applying-thread-concepts-build-a-multi-threaded-application-in-java",
+        "seconds": 320
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/328-exploring-javas-memory-model-heap-vs-thread-stack-in-multithreading",
+        "seconds": 759
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/329-advanced-concurrency-interleaving-atomicity-memory-consistency-explained",
+        "seconds": 649
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/330-implementing-synchronization-mastering-synchronized-methods-in-java",
+        "seconds": 723
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/331-advanced-synchronization-deep-dive-into-synchronized-blocks-in-java",
+        "seconds": 647
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/332-building-a-producer-consumer-application-in-java-deadlock-exploration",
+        "seconds": 582
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/333-preventing-deadlocks-in-java-practical-techniques-using-wait-and-notify",
+        "seconds": 456
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/334-producer-consumer-challenge-build-a-java-shoe-warehouse-fulfillment-center",
+        "seconds": 516
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/335-explicit-locking-in-java-concurrency-exploring-java-util-concurrent-locks",
+        "seconds": 526
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/336-advanced-locking-exploring-the-benefits-and-uses-of-reentrantlock-in-java",
+        "seconds": 548
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/337-thread-management-with-executorservice-singlethreadexecutorservice-in-java",
+        "seconds": 835
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/338-efficient-thread-management-exploring-fixedthreadpool-executorservice-in-java",
+        "seconds": 530
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/339-advanced-thread-pools-exploring-callable-submit-and-future-in-java",
+        "seconds": 904
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/340-practical-concurrency-executorservice-challenge-in-java-development",
+        "seconds": 661
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/341-java-concurrency-mastering-scheduledexecutorservice-for-task-scheduling",
+        "seconds": 793
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/342-java-concurrency-exploring-workstealingpool-and-forkjoinpool-explained",
+        "seconds": 872
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/343-parallel-streams-in-java-enhancing-performance-with-concurrent-data-processing",
+        "seconds": 569
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/344-deep-dive-into-parallel-streams-ordering-reducing-and-collecting-in-java",
+        "seconds": 834
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/345-mastering-thread-safety-synchronized-and-concurrent-collections-in-java",
+        "seconds": 842
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/346-building-robust-applications-thread-safe-lists-queues-and-arrayblockingqueue",
+        "seconds": 756
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/347-implementing-consumer-tasks-mastering-arrayblockingqueue-in-java-concurrency",
+        "seconds": 723
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/348-thread-contention-understanding-and-avoiding-deadlock-livelock-starvation",
+        "seconds": 594
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/349-concurrency-challenges-understanding-and-avoiding-livelock-in-java",
+        "seconds": 968
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/350-preventing-thread-starvation-implementing-fair-locks-in-java-concurrency",
+        "seconds": 483
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/351-exploring-advanced-java-concurrency-atomic-variables-and-watchservice",
+        "seconds": 723
+      },
+      {
+        "path": "021-mastering-java-concurrency-and-multithreading/352-implementing-a-file-watcher-with-javas-watchservice-for-real-time-monitoring",
+        "seconds": 592
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/353-introduction-to-java-database-connectivity-jdbc-and-relational-databases",
+        "seconds": 272
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/354-step-by-step-mysql-server-and-workbench-installation-guide-for-windows-os",
+        "seconds": 1307
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/355-installing-mysql-server-and-workbench-a-comprehensive-guide-for-mac-users",
+        "seconds": 810
+      }
+    ]
+  },
+  {
+    "focus": "Databases & networking",
+    "practice": "Trace one database update from a Java call to commit. Force an error in the second update of a transaction and verify the rollback.",
+    "items": [
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/356-installing-mysql-server-and-workbench-on-linux-a-step-by-step-guide",
+        "seconds": 730
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/357-understanding-databases-rdbms-schema-tables-sql-ddl-and-dml-explained",
+        "seconds": 575
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/358-hands-on-with-mysql-workbench-creating-importing-and-querying-databases",
+        "seconds": 789
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/359-jdbc-fundamentals-connecting-java-applications-to-databases-with-drivers",
+        "seconds": 419
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/360-establishing-database-connections-in-java-drivermanager-vs-datasource",
+        "seconds": 722
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/361-retrieving-data-with-jdbc-crafting-and-executing-sql-select-queries",
+        "seconds": 853
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/362-secure-coding-with-jdbc-preventing-sql-injection-and-using-ansi-sql-standards",
+        "seconds": 774
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/363-mastering-statement-execute-vs-statement-executequery-for-database-operations",
+        "seconds": 786
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/364-comprehensive-sql-operations-in-java-updating-deleting-and-inserting-data",
+        "seconds": 788
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/365-efficient-database-updates-executeupdate-transactions-commits-rollback-and",
+        "seconds": 912
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/366-creating-the-store-front-database-ddl-operations-and-sql-exception-handling-i",
+        "seconds": 952
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/367-hands-on-jdbc-building-a-database-application-with-transactions-and-data-operatio",
+        "seconds": 983
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/368-preventing-sql-injection-with-parameterized-jdbc-preparedstatement-objects",
+        "seconds": 771
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/369-enhancing-database-efficiency-batch-processing-with-preparedstatements",
+        "seconds": 840
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/370-comprehensive-jdbc-challenge-transactions-alter-batch-processing-operations",
+        "seconds": 904
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/371-leveraging-stored-procedures-in-databases-through-jdbc-callablestatement",
+        "seconds": 908
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/372-mastering-out-and-inout-parameters-in-jdbc-with-callablestatement-objects",
+        "seconds": 684
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/373-executing-database-functions-using-callablestatement-and-jdbc-escape-sequences",
+        "seconds": 878
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/374-advanced-jdbc-challenge-calling-stored-procedures-with-in-and-out-parameters",
+        "seconds": 957
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/375-an-overview-of-object-relational-mapping-jpa-providers-and-jakarta-persistence",
+        "seconds": 935
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/376-implementing-crud-database-operations-in-java-entity-lifecycle-management",
+        "seconds": 993
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/377-establishing-table-relationships-and-managing-related-data-with-jpa-entities",
+        "seconds": 743
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/378-mastering-dynamic-data-retrieval-with-jpql-select-from-where-and-joins",
+        "seconds": 859
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/379-mastering-advanced-jpql-queries-joins-named-parameters-and-tuple-results",
+        "seconds": 617
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/380-building-dynamic-and-type-safe-jpa-queries-a-comprehensive-criteriabuilder-guid",
+        "seconds": 859
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/381-comprehensive-jpa-challenge-build-entities-relationships-jpql-queries",
+        "seconds": 899
+      },
+      {
+        "path": "022-mastering-java-database-connectivity-interactions-queries-and-frameworks/382-mastering-jpa-advanced-criteriabuilder-queries-with-dynamic-joins-bonus",
+        "seconds": 348
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/383-java-networking-fundamentals-internet-networks-and-core-java-api-overview",
+        "seconds": 133
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/384-essential-network-terminology-hosts-client-server-protocols-ports-and-ip",
+        "seconds": 759
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/385-building-a-basic-java-client-server-application-with-serversocket-tcp-ip",
+        "seconds": 797
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/386-enhancing-server-scalability-implementing-a-multi-threaded-java-server",
+        "seconds": 509
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/387-comparing-serversocket-and-serversocketchannel-blocking-vs-non-blocking-io",
+        "seconds": 582
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/388-deep-dive-into-java-nio-understanding-channels-and-buffers-for-networking",
+        "seconds": 299
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/389-practical-java-nio-bytebuffer-operations-capacity-limit-and-position",
+        "seconds": 892
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/390-implementing-efficient-network-polling-with-custom-java-channel-management",
+        "seconds": 496
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/391-java-networking-building-scalable-servers-using-event-driven-selectors",
+        "seconds": 708
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/392-creating-udp-client-and-server-in-java-using-datagram-sockets",
+        "seconds": 573
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/393-streaming-audio-over-udp-building-a-datagram-client-server-application-in-java",
+        "seconds": 575
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/394-building-an-asynchronous-udp-server-in-java-using-datagramchannel",
+        "seconds": 556
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/395-navigating-javas-high-level-apis-understanding-uris-urls-and-connections",
+        "seconds": 654
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/396-decoding-relative-vs-absolute-uris-and-converting-to-urls-in-java",
+        "seconds": 700
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/397-getting-started-with-httpurlconnection-for-making-http-requests-in-java",
+        "seconds": 677
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/398-rapid-web-server-development-setting-up-a-simple-java-http-server",
+        "seconds": 624
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/399-sending-data-with-http-post-requests-using-javas-httpurlconnection",
+        "seconds": 526
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/400-modern-java-networking-transitioning-to-httpclient-for-http-2-and-beyond",
+        "seconds": 769
+      }
+    ]
+  },
+  {
+    "focus": "HTTP, testing & JavaFX",
+    "practice": "Trace a JavaFX selection event into the controller. Move one decision into a plain Java method and test it with JUnit.",
+    "items": [
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/401-streamlining-http-post-requests-and-responses-with-javas-httpclient",
+        "seconds": 625
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/402-java-asynchronous-http-requests-leveraging-completablefuture-with-httpclient",
+        "seconds": 865
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/403-exploring-completablefuture-thenaccept-thenapply-and-thenrun-methods",
+        "seconds": 750
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/404-executing-multiple-concurrent-http-requests-using-javas-httpclient",
+        "seconds": 757
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/405-challenge-submitting-multiple-concurrent-post-http-requests-using-httpclient",
+        "seconds": 570
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/406-creating-a-custom-thread-safe-body-handler-for-java-httpclient-responses",
+        "seconds": 804
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/407-understanding-websockets-real-time-bidirectional-communication-in-java",
+        "seconds": 678
+      },
+      {
+        "path": "023-mastering-java-network-programming-sockets-nio-and-modern-frameworks/408-build-a-java-websocket-chat-application-client-and-server-implementation",
+        "seconds": 734
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/409-mastering-the-intellij-debugger-a-practical-introduction",
+        "seconds": 1077
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/410-advanced-debugging-techniques-stepping-watches-and-control",
+        "seconds": 684
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/411-field-watchpoints-debugging-track-variable-changes",
+        "seconds": 974
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/412-mastering-smart-step-into-set-value-and-third-party-source",
+        "seconds": 614
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/413-mastering-unit-testing-essentials-and-junit-framework-in-java",
+        "seconds": 980
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/414-mastering-assertions-essential-techniques-for-junit-testing",
+        "seconds": 1099
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/415-junit-assertions-beyond-the-basics-and-exception-handling",
+        "seconds": 994
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/416-parameterized-tests-efficient-data-driven-testing-in-junit",
+        "seconds": 741
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/417-hands-on-junit-challenges-to-hone-your-testing-skills-1-and-2",
+        "seconds": 1301
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/418-completing-junit-challenges-3-to-7-advanced-techniques",
+        "seconds": 742
+      },
+      {
+        "path": "024-debugging-and-testing-in-java-a-comprehensive-guide/419-junit-final-challenges-mastering-scenarios-8-9-and-10",
+        "seconds": 726
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/420-configuring-javafx-with-jdk-11-setting-up-global-libraries",
+        "seconds": 305
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/421-step-by-step-guide-to-creating-your-first-javafx-application",
+        "seconds": 360
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/422-javafx-fundamentals-mvc-application-lifecycle-and-stages",
+        "seconds": 588
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/423-building-a-javafx-hello-world-program-fxml-vs-code",
+        "seconds": 655
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/424-important-note-module-info-java-file",
+        "seconds": 29
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/425-mastering-javafx-gridpane-layout-positioning-and-sizing-controls",
+        "seconds": 934
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/426-maximising-space-with-the-javafx-hbox-layout",
+        "seconds": 791
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/427-mastering-the-javafx-borderpane-layout-for-application-design",
+        "seconds": 796
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/428-exploring-javafx-layouts-flowpane-tilepane-and-stackpane",
+        "seconds": 1029
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/429-exploring-javafx-controls-buttons-labels-and-user-interaction",
+        "seconds": 917
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/430-implementing-radio-buttons-and-checkboxes-in-javafx-applications",
+        "seconds": 1022
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/431-javafx-user-input-combo-box-and-choice-box-controls-deep-dive",
+        "seconds": 1033
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/432-javafx-interactive-controls-slider-spinner-colorpicker-datepicker",
+        "seconds": 870
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/433-javafx-titledpane-and-accordion-organizing-ui-elements",
+        "seconds": 402
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/434-mastering-javafx-event-handling-responding-to-user-actions",
+        "seconds": 869
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/435-advanced-javafx-event-handling-parameters-and-best-practices",
+        "seconds": 878
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/436-optimizing-javafx-applications-mastering-the-ui-thread-and-event-handling",
+        "seconds": 880
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/437-concurrency-in-javafx-implementing-background-tasks-with-threads-and-runnable",
+        "seconds": 977
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/438-javafx-project-creating-a-to-do-list-application-and-data-model-setup",
+        "seconds": 779
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/439-javafx-listview-populating-single-selection-mode-and-event-handling-basics",
+        "seconds": 808
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/440-javafx-event-handling-adding-a-change-listener-for-dynamic-ui-updates",
+        "seconds": 857
+      }
+    ]
+  },
+  {
+    "focus": "Desktop apps & modules",
+    "practice": "Close and reopen the contacts app to verify a saved change. Explain which module declarations let JavaFX reach the controller.",
+    "items": [
+      {
+        "path": "025-comprehensive-javafx-ui-design/441-javafx-date-formatting-enhancing-the-user-interface-with-date-formatting",
+        "seconds": 423
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/442-implementing-singletons-best-practices-for-java-application-development",
+        "seconds": 904
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/443-javafx-disk-operations-loading-and-saving-data-using-the-file-system",
+        "seconds": 985
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/444-javafx-dialogs-building-user-input-forms-with-dialogpane-and-gridpane",
+        "seconds": 991
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/445-javafx-dialogs-handling-user-input-and-displaying-program-output",
+        "seconds": 873
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/446-bug-fixing-data-binding-and-ui-updates-in-javafx-todo-list-app",
+        "seconds": 627
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/447-data-binding-mastery-implementing-observable-lists-for-dynamic-ui-in-javafx",
+        "seconds": 680
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/448-javafx-cell-factories-customizing-listview-display-and-highlighting-items",
+        "seconds": 884
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/449-javafx-context-menus-implementing-right-click-functionality-for-listviews",
+        "seconds": 937
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/450-implementing-key-events-and-toolbars-for-enhanced-functionality",
+        "seconds": 941
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/451-enhancing-javafx-applications-implementing-sorted-lists-for-dynamic-data-display",
+        "seconds": 764
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/452-filtering-data-in-javafx-utilizing-filteredlist-for-dynamic-content-management",
+        "seconds": 978
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/453-elevating-visuals-enhancing-appearance-with-css-styling",
+        "seconds": 1059
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/454-javafx-transformations-mastering-node-rotation-scaling-and-visual-effects",
+        "seconds": 997
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/455-implementing-file-and-directory-choosers-in-javafx-for-enhanced-file-access",
+        "seconds": 1331
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/456-leveraging-scenebuilder-a-visual-approach-to-javafx-ui-design-within-intellij",
+        "seconds": 203
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/457-installing-and-setting-up-scenebuilder-on-windows",
+        "seconds": 300
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/458-installing-scenebuilder-for-macos-step-by-step-setup-and-intellij-integration",
+        "seconds": 219
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/459-scenebuilder-deep-dive-exploring-the-interface-layouts-and-control-properties",
+        "seconds": 435
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/460-constructing-a-basic-ui-layout-using-scenebuilder-for-javafx-development",
+        "seconds": 949
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/461-deep-dive-into-scenebuilders-code-section-and-css",
+        "seconds": 1047
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/462-contacts-manager-project-part-one-setting-up-project",
+        "seconds": 914
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/463-contacts-manager-project-part-two-design-and-layout",
+        "seconds": 796
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/464-contacts-manager-project-part-three-show-dialog-button-press-and-contact",
+        "seconds": 967
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/465-contacts-application-enhancing-functionality-with-edit-and-delete-features",
+        "seconds": 842
+      },
+      {
+        "path": "025-comprehensive-javafx-ui-design/466-javafx-contact-deletion-confirmation-and-table-resizing-implementation",
+        "seconds": 555
+      },
+      {
+        "path": "026-deep-dive-into-the-java-9-module-system-jpms-fundamentals/467-comprehensive-introduction-to-java-modules-concepts-goals-and-structure",
+        "seconds": 381
+      },
+      {
+        "path": "026-deep-dive-into-the-java-9-module-system-jpms-fundamentals/468-mastering-java-module-declarations-and-statements-requires-exports-and-opens",
+        "seconds": 128
+      },
+      {
+        "path": "026-deep-dive-into-the-java-9-module-system-jpms-fundamentals/469-exploring-java-module-types-named-unnamed-automatic-open-and-aggregator",
+        "seconds": 339
+      },
+      {
+        "path": "027-migrating-existing-java-projects-to-java-9-and-the-module-system/470-project-setup-and-initial-jdk-8-and-9-compatibility-testing-for-migration",
+        "seconds": 443
+      },
+      {
+        "path": "027-migrating-existing-java-projects-to-java-9-and-the-module-system/471-strategically-structuring-a-java-project-for-modularization-in-jdk-9",
+        "seconds": 241
+      },
+      {
+        "path": "027-migrating-existing-java-projects-to-java-9-and-the-module-system/472-creating-the-first-module-common-package-migration-and-dependency-resolution",
+        "seconds": 724
+      },
+      {
+        "path": "027-migrating-existing-java-projects-to-java-9-and-the-module-system/473-module-descriptor-file-creation-and-resolution-of-javafx-runtime-errors",
+        "seconds": 805
+      },
+      {
+        "path": "027-migrating-existing-java-projects-to-java-9-and-the-module-system/474-creating-the-second-module-database-dependency-management-and-code-migration",
+        "seconds": 644
+      },
+      {
+        "path": "027-migrating-existing-java-projects-to-java-9-and-the-module-system/475-challenge-create-and-configure-the-ui-module-resolving-dependencies",
+        "seconds": 592
+      },
+      {
+        "path": "027-migrating-existing-java-projects-to-java-9-and-the-module-system/476-understanding-and-implementing-transitive-dependencies-for-simplified-module",
+        "seconds": 449
+      },
+      {
+        "path": "028-course-introduction-old-content-for-java-11/477-introduction-to-the-course",
+        "seconds": 147
+      },
+      {
+        "path": "028-course-introduction-old-content-for-java-11/478-remaster-in-progress",
+        "seconds": 189
+      },
+      {
+        "path": "028-course-introduction-old-content-for-java-11/479-video-quality",
+        "seconds": 76
+      },
+      {
+        "path": "028-course-introduction-old-content-for-java-11/480-subtitles",
+        "seconds": 166
+      },
+      {
+        "path": "028-course-introduction-old-content-for-java-11/481-how-to-get-help",
+        "seconds": 294
+      },
+      {
+        "path": "028-course-introduction-old-content-for-java-11/482-important-tip-source-code",
+        "seconds": 127
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/483-biggest-tip-to-succeed-as-a-java-programmer",
+        "seconds": 75
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/484-the-four-stages-of-becoming-a-programmer",
+        "seconds": 42
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/485-software-tools-introduction",
+        "seconds": 72
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/486-java-development-kit-installation-overview",
+        "seconds": 102
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/487-install-jdk-11-for-windows",
+        "seconds": 167
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/488-installing-intellij-idea-for-windows",
+        "seconds": 395
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/489-important-configuring-intellij-idea",
+        "seconds": 16
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/490-install-jdk-11-for-mac",
+        "seconds": 131
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/491-installing-intellij-idea-for-mac",
+        "seconds": 297
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/492-install-jdk-11-for-linux",
+        "seconds": 273
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/493-installing-intellij-idea-for-linux",
+        "seconds": 322
+      },
+      {
+        "path": "029-software-tools-setup-old-content-for-java-11/494-configuring-intellij-idea-windows-mac-and-linux",
+        "seconds": 305
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/495-introduction",
+        "seconds": 78
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/496-hello-world-project",
+        "seconds": 396
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/497-defining-the-main-method",
+        "seconds": 440
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/498-hello-world-challenge-and-common-errors",
+        "seconds": 198
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/499-variables",
+        "seconds": 543
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/500-starting-out-with-expressions",
+        "seconds": 425
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/501-primitive-types",
+        "seconds": 695
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/502-byte-short-long-and-width",
+        "seconds": 618
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/503-casting-in-java",
+        "seconds": 246
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/504-primitive-types-challenge",
+        "seconds": 263
+      }
+    ]
+  },
+  {
+    "focus": "Java fundamentals",
+    "practice": "Predict which overload Java will choose for three numeric arguments. Then redo the sum-of-multiples challenge from memory.",
+    "items": [
+      {
+        "path": "030-first-steps-old-content-for-java-11/505-float-and-double-primitive-types",
+        "seconds": 420
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/506-floating-point-precision-and-a-challenge",
+        "seconds": 622
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/507-the-char-and-boolean-primitive-data-types",
+        "seconds": 620
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/508-primitive-types-recap-and-the-string-data-type",
+        "seconds": 776
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/509-operators-operands-and-expressions",
+        "seconds": 530
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/510-abbreviating-operators",
+        "seconds": 252
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/511-if-then-statement",
+        "seconds": 556
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/512-logical-and-operator",
+        "seconds": 384
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/513-logical-or-operator",
+        "seconds": 371
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/514-assignment-operator-vs-equals-to-operator",
+        "seconds": 451
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/515-ternary-operator",
+        "seconds": 250
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/516-operator-precedence-and-operator-challenge",
+        "seconds": 704
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/517-first-steps-summary",
+        "seconds": 89
+      },
+      {
+        "path": "030-first-steps-old-content-for-java-11/518-end-of-remaster",
+        "seconds": 121
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/519-introduction",
+        "seconds": 31
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/520-keywords-and-expressions",
+        "seconds": 438
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/521-statements-whitespace-and-indentation-code-organization",
+        "seconds": 564
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/522-code-blocks-and-the-if-then-else-control-statements",
+        "seconds": 1028
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/523-if-then-else-recap",
+        "seconds": 259
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/524-methods-in-java",
+        "seconds": 1083
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/525-more-on-methods-and-a-challenge",
+        "seconds": 934
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/526-method-challenge-final-code-changes",
+        "seconds": 447
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/527-diffmerge-tool-introduction",
+        "seconds": 114
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/528-install-diffmerge",
+        "seconds": 121
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/529-using-diffmerge",
+        "seconds": 1049
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/530-coding-exercises",
+        "seconds": 804
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/531-coding-exercises-example-part-1",
+        "seconds": 668
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/532-coding-exercises-example-part-2",
+        "seconds": 713
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/533-coding-exercises-example-part-3",
+        "seconds": 590
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/534-method-overloading",
+        "seconds": 1621
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/535-method-overloading-recap",
+        "seconds": 218
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/536-seconds-and-minutes-challenge",
+        "seconds": 829
+      },
+      {
+        "path": "031-java-tutorial-expressions-statements-and-more-old-content-for-java-11/537-bonus-challenge-solution",
+        "seconds": 672
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/538-introduction",
+        "seconds": 38
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/539-the-switch-statement-challenge-exercise",
+        "seconds": 1119
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/540-day-of-the-week-challenge",
+        "seconds": 647
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/541-the-for-statement-challenge-exercise",
+        "seconds": 1502
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/542-for-loop-recap",
+        "seconds": 479
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/543-sum-3-and-5-challenge",
+        "seconds": 373
+      }
+    ]
+  },
+  {
+    "focus": "Loops, arrays & lists",
+    "practice": "Solve the minimum-element challenge and explain what your method does with a single value, duplicates, and an empty array.",
+    "items": [
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/544-the-while-and-do-while-statements-challenge-exercise",
+        "seconds": 1461
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/545-while-and-do-while-recap",
+        "seconds": 478
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/546-digit-sum-challenge",
+        "seconds": 629
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/547-parsing-values-from-a-string",
+        "seconds": 684
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/548-reading-user-input",
+        "seconds": 746
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/549-problems-and-solutions",
+        "seconds": 620
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/550-reading-user-input-challenge",
+        "seconds": 906
+      },
+      {
+        "path": "032-control-flow-statements-old-content-for-java-11/551-min-and-max-challenge",
+        "seconds": 932
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/552-arrays",
+        "seconds": 1287
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/553-arrays-challenge-exercise",
+        "seconds": 980
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/554-arrays-recap",
+        "seconds": 439
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/555-references-types-vs-value-types",
+        "seconds": 973
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/556-minimum-element-challenge",
+        "seconds": 711
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/557-reverse-array-challenge",
+        "seconds": 631
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/558-list-and-arraylist-part-1",
+        "seconds": 989
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/559-arraylist-part-2",
+        "seconds": 1211
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/560-arraylist-part-3",
+        "seconds": 1008
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/561-arraylist-challenge-part-1",
+        "seconds": 840
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/562-arraylist-challenge-part-2",
+        "seconds": 1092
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/563-arraylist-challenge-part-3",
+        "seconds": 649
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/564-bug-fix-for-arraylist-challenge",
+        "seconds": 400
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/565-autoboxing-and-unboxing",
+        "seconds": 976
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/566-autoboxing-and-unboxing-challenge-exercise-part-1",
+        "seconds": 1009
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/567-autoboxing-and-unboxing-challenge-exercise-part-2",
+        "seconds": 1028
+      }
+    ]
+  },
+  {
+    "focus": "Interfaces & generics",
+    "practice": "Choose an interface or an abstract class for one course challenge. Explain the choice, then show two implementations used by the same caller.",
+    "items": [
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/568-autoboxing-and-unboxing-challenge-exercise-part-3",
+        "seconds": 572
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/569-linkedlist-part-1",
+        "seconds": 1003
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/570-linkedlist-part-2",
+        "seconds": 930
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/571-linkedlist-part-3",
+        "seconds": 1246
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/572-linkedlist-challenge-part-1",
+        "seconds": 905
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/573-bug-fix-for-track-1-error",
+        "seconds": 63
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/574-linkedlist-challenge-part-2",
+        "seconds": 1040
+      },
+      {
+        "path": "033-arrays-java-inbuilt-lists-autoboxing-and-unboxing-old-content-for-java-11/575-linkedlist-challenge-part-3-final-video",
+        "seconds": 945
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/576-interfaces",
+        "seconds": 754
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/577-interfaces-part-2",
+        "seconds": 870
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/578-interfaces-challenge-part-1",
+        "seconds": 1091
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/579-interfaces-challenge-part-2",
+        "seconds": 540
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/580-inner-classes-part-1",
+        "seconds": 1030
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/581-inner-classes-part-2",
+        "seconds": 884
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/582-inner-classes-challenge",
+        "seconds": 717
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/583-abstract-classes-part-1",
+        "seconds": 1002
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/584-abstract-classes-part-2",
+        "seconds": 655
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/585-interface-vs-abstract-class",
+        "seconds": 288
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/586-abstract-class-challenge-part-1",
+        "seconds": 1186
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/587-abstract-class-challenge-part-2",
+        "seconds": 773
+      },
+      {
+        "path": "034-inner-and-abstract-classes-and-interfaces-old-content-for-java-11/588-abstract-class-challenge-part-3-includes-recursion",
+        "seconds": 1186
+      },
+      {
+        "path": "035-java-generics-old-content-for-java-11/589-generics-introduction",
+        "seconds": 672
+      },
+      {
+        "path": "035-java-generics-old-content-for-java-11/590-our-generics-class",
+        "seconds": 697
+      },
+      {
+        "path": "035-java-generics-old-content-for-java-11/591-our-generics-class-part-2",
+        "seconds": 1137
+      },
+      {
+        "path": "035-java-generics-old-content-for-java-11/592-our-generics-class-part-3",
+        "seconds": 613
+      },
+      {
+        "path": "035-java-generics-old-content-for-java-11/593-generics-challenge",
+        "seconds": 788
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/594-lambda-expressions-introduction",
+        "seconds": 932
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/595-lambda-expressions-continued",
+        "seconds": 890
+      }
+    ]
+  },
+  {
+    "focus": "Lambdas & object design",
+    "practice": "Predict what happens when you mutate an object returned by a getter. Test your prediction and repair the immutable-class challenge if needed.",
+    "items": [
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/596-lambda-expressions-nested-blocks",
+        "seconds": 885
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/597-scope-and-functional-programming",
+        "seconds": 902
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/598-functional-interfaces-and-predicates",
+        "seconds": 997
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/599-more-on-predicates-and-suppliers",
+        "seconds": 726
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/600-functions",
+        "seconds": 791
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/601-chaining-java-util-function-functions",
+        "seconds": 716
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/602-lambda-challenge-part-1",
+        "seconds": 727
+      },
+      {
+        "path": "036-lambda-expressions-old-content-for-java-11/603-lambda-challenge-part-2",
+        "seconds": 993
+      },
+      {
+        "path": "037-streams-old-content-for-java-11/604-streams",
+        "seconds": 830
+      },
+      {
+        "path": "037-streams-old-content-for-java-11/605-streams-intermediate-and-terminal-operations",
+        "seconds": 786
+      },
+      {
+        "path": "037-streams-old-content-for-java-11/606-streams-flatmap-and-lambda-best-practices",
+        "seconds": 1290
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/607-naming-conventions",
+        "seconds": 429
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/608-packages",
+        "seconds": 1060
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/609-packages-part-2",
+        "seconds": 700
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/610-packages-part-3",
+        "seconds": 725
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/611-packages-challenge-exercise",
+        "seconds": 808
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/612-scope",
+        "seconds": 1045
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/613-scope-part-2-and-visibility",
+        "seconds": 727
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/614-scope-challenge-exercise",
+        "seconds": 413
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/615-access-modifiers",
+        "seconds": 1011
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/616-the-static-statement",
+        "seconds": 752
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/617-the-final-statement",
+        "seconds": 877
+      },
+      {
+        "path": "038-naming-conventions-and-packages-static-and-final-old-content-for-java-11/618-final-part-2-and-static-initializers",
+        "seconds": 541
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/619-collections-overview",
+        "seconds": 947
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/620-binary-search",
+        "seconds": 939
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/621-collections-list-methods",
+        "seconds": 1103
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/622-comparable-and-comparator",
+        "seconds": 1135
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/623-maps",
+        "seconds": 1011
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/624-map-continued-and-adventure-game",
+        "seconds": 993
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/625-adding-exits-to-the-adventure-game",
+        "seconds": 1084
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/626-adventure-game-challenge",
+        "seconds": 493
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/coding-exercise-050-adventure-game",
+        "seconds": 0
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/627-immutable-classes",
+        "seconds": 942
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/628-immutable-class-challenge",
+        "seconds": 272
+      }
+    ]
+  },
+  {
+    "focus": "Collections & the adventure game",
+    "practice": "Solve Coding Exercise 050, Adventure Game. Trace one valid move and one invalid direction, and explain how the map lookup handles each.",
+    "items": [
+      {
+        "path": "039-java-collections-old-content-for-java-11/629-sets-and-hashset",
+        "seconds": 1192
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/630-hashset-equals-and-hashcode",
+        "seconds": 1012
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/631-finish-off-equals-and-hashcode",
+        "seconds": 656
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/632-potential-issue-with-equals-and-sub-classing",
+        "seconds": 719
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/633-sets-symmetric-and-asymmetric",
+        "seconds": 934
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/634-finishing-off-sets",
+        "seconds": 556
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/635-sets-challenge-part-1",
+        "seconds": 926
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/636-sets-challenge-part-2",
+        "seconds": 770
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/637-sets-challenge-part-3",
+        "seconds": 1097
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/638-sorted-collections",
+        "seconds": 791
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/639-stocklist-class-with-maps",
+        "seconds": 1025
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/640-add-a-basket",
+        "seconds": 949
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/641-treemap-and-unmodifiable-maps",
+        "seconds": 1250
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/642-challenge-part-1",
+        "seconds": 760
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/643-challenge-part-2",
+        "seconds": 652
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/644-challenge-part-3",
+        "seconds": 476
+      },
+      {
+        "path": "039-java-collections-old-content-for-java-11/645-challenge-part-4-final",
+        "seconds": 1084
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/646-exceptions",
+        "seconds": 840
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/647-stack-trace-and-call-stack",
+        "seconds": 784
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/648-catching-and-throwing-exceptions",
+        "seconds": 860
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/649-multi-catch-exceptions",
+        "seconds": 486
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/650-introduction-to-i-o",
+        "seconds": 955
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/651-writing-content-filewriter-class-and-finally-block",
+        "seconds": 897
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/652-try-with-resources",
+        "seconds": 732
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/653-filereader-and-closeable",
+        "seconds": 775
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/654-bufferedreader",
+        "seconds": 779
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/655-load-big-location-and-exits-files",
+        "seconds": 449
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/656-challenge",
+        "seconds": 301
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/657-buffered-writer-and-challenge",
+        "seconds": 791
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/658-byte-streams",
+        "seconds": 945
+      }
+    ]
+  },
+  {
+    "focus": "Files, patterns & SQL",
+    "practice": "Compare sequential reading with seeking to a record by offset. Then predict the rows a SQL join will return for a tiny dataset.",
+    "items": [
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/659-reading-binary-data-and-end-of-file-exceptions",
+        "seconds": 944
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/660-object-input-output-including-serialization",
+        "seconds": 855
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/661-finish-object-i-o-and-randomaccessfile-class",
+        "seconds": 963
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/662-create-random-access-file",
+        "seconds": 869
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/663-update-static-initializer-block-with-random-file-access",
+        "seconds": 697
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/664-update-adventure-game-to-read-random-access-file",
+        "seconds": 860
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/665-java-nio",
+        "seconds": 887
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/666-writing-objects-with-java-nio",
+        "seconds": 696
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/667-reading-and-writing-with-java-nio",
+        "seconds": 947
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/668-writing-binary-files-with-java-nio",
+        "seconds": 816
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/669-reading-files-with-nio",
+        "seconds": 947
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/670-absolute-and-relative-reads",
+        "seconds": 670
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/671-chained-put-methods",
+        "seconds": 835
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/672-writing-sequentially",
+        "seconds": 784
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/673-filechannel-to-copy-files-and-pipes-with-threads",
+        "seconds": 904
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/674-filesystem",
+        "seconds": 1082
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/675-more-on-paths",
+        "seconds": 737
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/676-exists-and-copyfile",
+        "seconds": 719
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/677-move-rename-and-delete",
+        "seconds": 676
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/678-file-attributes",
+        "seconds": 770
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/679-read-existing-directory-contents",
+        "seconds": 855
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/680-separators-temp-files-and-file-stores",
+        "seconds": 745
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/681-walk-file-tree",
+        "seconds": 693
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/682-copy-entire-tree",
+        "seconds": 778
+      },
+      {
+        "path": "040-basic-input-and-output-including-java-util-old-content-for-java-11/683-mapping-io-and-nio-methods",
+        "seconds": 773
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/684-regular-expressions-introduction",
+        "seconds": 981
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/685-character-classes-and-boundary-matchers",
+        "seconds": 835
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/686-quantifiers-and-the-pattern-and-matcher-classes",
+        "seconds": 882
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/687-matcher-find-and-group-methods",
+        "seconds": 903
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/688-and-or-and-not",
+        "seconds": 926
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/689-regular-expressions-challenge-part-1",
+        "seconds": 1024
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/690-regular-expressions-challenge-part-2",
+        "seconds": 930
+      },
+      {
+        "path": "041-regular-expressions-old-content-for-java-11/691-regular-expressions-challenge-part-3",
+        "seconds": 373
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/692-section-introduction",
+        "seconds": 115
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/693-database-terminology",
+        "seconds": 632
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/694-install-and-setup-sqlite-for-windows",
+        "seconds": 476
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/695-install-and-setup-sqlite-for-mac",
+        "seconds": 120
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/696-install-and-setup-sqlite-for-linux",
+        "seconds": 158
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/697-introduction-to-sqlite",
+        "seconds": 675
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/698-more-with-sqlite",
+        "seconds": 642
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/699-querying-data-with-sql",
+        "seconds": 962
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/700-sql-order-by-and-joins",
+        "seconds": 791
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/701-more-complex-joins",
+        "seconds": 704
+      }
+    ]
+  },
+  {
+    "focus": "JDBC & networking",
+    "practice": "From memory, build a JDBC lookup and test a match and a missing record. Trace a network request end to end, then redo the challenge you found hardest this fortnight.",
+    "items": [
+      {
+        "path": "042-databases-old-content-for-java-11/702-wildcards-in-queries-and-views",
+        "seconds": 917
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/703-housekeeping-and-final-sql-challenge",
+        "seconds": 857
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/704-jdbc-and-sqlite-gui-browser",
+        "seconds": 949
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/705-creating-databases-with-jdbc-in-java",
+        "seconds": 1046
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/706-jdbc-insert-update-delete",
+        "seconds": 949
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/707-executequery-and-using-constants",
+        "seconds": 1239
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/708-the-music-sqlite-database",
+        "seconds": 763
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/709-write-java-query-for-artists",
+        "seconds": 886
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/710-executing-sql-in-db-browser",
+        "seconds": 1038
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/711-query-albums-by-artist-method",
+        "seconds": 983
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/712-query-artists-for-song-method",
+        "seconds": 903
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/713-result-set-meta-data",
+        "seconds": 878
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/714-functions-and-views",
+        "seconds": 998
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/715-write-the-method-to-query-view",
+        "seconds": 708
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/716-sql-injection-attacks-and-prepared-statements",
+        "seconds": 1021
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/717-transactions",
+        "seconds": 820
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/718-inserting-records-with-jdbc",
+        "seconds": 608
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/719-insert-albums-artists-and-songs",
+        "seconds": 840
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/720-test-insert-jdbc-code",
+        "seconds": 1087
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/721-jdbc-with-a-gui-program",
+        "seconds": 1073
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/722-add-artists",
+        "seconds": 755
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/723-fix-artist-and-preload-records",
+        "seconds": 803
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/724-implement-artist-query",
+        "seconds": 717
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/725-add-progressbar",
+        "seconds": 578
+      },
+      {
+        "path": "042-databases-old-content-for-java-11/726-handling-updates",
+        "seconds": 914
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/727-networking-overview",
+        "seconds": 579
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/728-first-client-and-server-apps",
+        "seconds": 902
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/729-multi-threaded-server",
+        "seconds": 844
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/730-multi-threading-and-timeouts",
+        "seconds": 766
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/731-udp-server-and-client",
+        "seconds": 1093
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/732-high-level-apis",
+        "seconds": 1135
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/733-url-connections-and-input-stream-reader",
+        "seconds": 966
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/734-httpurlconnection",
+        "seconds": 1077
+      },
+      {
+        "path": "043-java-networking-programming-old-content-for-java-11/735-alternatives-to-httpurlconnection",
+        "seconds": 1266
+      },
+      {
+        "path": "044-archived-videos/736-old-javafx-introduction-video-for-jdk-8",
+        "seconds": 1051
+      },
+      {
+        "path": "044-archived-videos/737-old-javafx-code-vs-fxml-video-for-jdk-8",
+        "seconds": 807
+      },
+      {
+        "path": "045-extra-information-source-code-and-other-stuff/738-source-code-for-all-programs",
+        "seconds": 1733
+      },
+      {
+        "path": "045-extra-information-source-code-and-other-stuff/739-bonus-lecture-and-information",
+        "seconds": 301
+      }
+    ]
+  }
+]
