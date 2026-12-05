@@ -1,8 +1,7 @@
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import java.util.function.BinaryOperator;
-import java.util.function.Supplier;
+import java.util.function.*;
 
 public class Main {
 
@@ -27,7 +26,35 @@ public class Main {
         System.out.println("Getting array");
         PlainOld[] pojo1 = seedArray(PlainOld::new, 10);
 
+        calculator(String::concat, "hello", " world");
 
+        Consumer<PlainOld> plain2 = PlainOld::strPojo;
+
+        plain2.accept(new PlainOld());
+
+        BinaryOperator<String> b1 = String::concat;
+
+        BiFunction<String,String, String> b2 = String::concat;
+        UnaryOperator<String> u1 = String::toLowerCase;
+
+        System.out.println(u1.apply("HELLO FROM MOHAMMAD"));
+
+        System.out.println(b1.apply("mohammad", "faqusa"));
+        System.out.println(b2.apply("Saul", "Waston"));
+
+        String result = "hello".transform(u1);
+        System.out.println("result = " + result);
+
+        result = result.transform(String::toLowerCase);
+        System.out.println("Result = " + result);
+
+        Function<String, Boolean> f0 = String::isEmpty;
+        boolean resultBoolean = result.transform(f0);
+        System.out.println(resultBoolean);
+
+        System.out.println(f0.apply(""));
+
+        Consumer<String> plain3 = Main.plainMain()::printPojo;
 
     }
 
@@ -46,6 +73,10 @@ public class Main {
         Arrays.setAll(array,  i -> reference.get());
         return array;
     }
+
+    private static PlainOld plainMain() {
+        return new PlainOld();
+    }
 }
 
 class PlainOld {
@@ -57,5 +88,13 @@ class PlainOld {
         id = last_id++;
         System.out.println("Creating a PlainOld object");
         System.out.println("The id of Plain Object is : " + id);
+    }
+
+    public void strPojo() {
+        System.out.println("here is str pojo");
+    }
+
+    public void printPojo(String str) {
+        System.out.println("here is the printed pojo");
     }
 }

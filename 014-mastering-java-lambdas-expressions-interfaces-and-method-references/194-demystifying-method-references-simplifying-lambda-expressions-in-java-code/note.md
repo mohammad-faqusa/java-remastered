@@ -24,6 +24,6 @@ list.forEach(System.out::println); // this is method reference
 - is dependent on target interfaces method 
 - you can reference an instance method from either an instance external to the expression, or an instance passed as one of the arguments 
 - we can reference a constructor by using a new 
-- methdo reference exists to increase the readablility 
-- 
+- method reference exists to increase the readability 
+
 
