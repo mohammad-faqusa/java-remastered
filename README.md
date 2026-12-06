@@ -6,14 +6,14 @@ mastering java with tim
 
 ![Two-week trail showing completed parts for each day](roadmap/trail.svg)
 
-**9 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**10 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [200 Deep Dive into Java Collections: Core Interfaces and Big Picture](015-mastering-java-collections-framework-lists-sets-and-maps/200-deep-dive-into-java-collections-core-interfaces-and-big-picture/note.md)
+**Continue with Day 1** · [201 Creating a Versatile Deck of Cards in Java: Code Setup &amp; Best Practices](015-mastering-java-collections-framework-lists-sets-and-maps/201-creating-a-versatile-deck-of-cards-in-java-code-setup-and-best-practices/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 9/33</summary>
+<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 10/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
@@ -28,7 +28,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [197 Chaining Lambdas: Leveraging Convenience Methods on Functional Interfaces](014-mastering-java-lambdas-expressions-interfaces-and-method-references/197-chaining-lambdas-leveraging-convenience-methods-on-functional-interfaces/note.md) · 11:23
 - [x] [198 Advanced Comparator Usage: Leveraging Convenience Methods for Enhanced Sorting](014-mastering-java-lambdas-expressions-interfaces-and-method-references/198-advanced-comparator-usage-leveraging-convenience-methods-for-enhanced-sorting/note.md) · 4:59
 - [x] [199 Java Collections Framework: An In-Depth Introduction for Beginners](015-mastering-java-collections-framework-lists-sets-and-maps/199-java-collections-framework-an-in-depth-introduction-for-beginners/note.md) · 0:50
-- [ ] [200 Deep Dive into Java Collections: Core Interfaces and Big Picture](015-mastering-java-collections-framework-lists-sets-and-maps/200-deep-dive-into-java-collections-core-interfaces-and-big-picture/note.md) · 11:02
+- [x] [200 Deep Dive into Java Collections: Core Interfaces and Big Picture](015-mastering-java-collections-framework-lists-sets-and-maps/200-deep-dive-into-java-collections-core-interfaces-and-big-picture/note.md) · 11:02
 - [ ] [201 Creating a Versatile Deck of Cards in Java: Code Setup &amp; Best Practices](015-mastering-java-collections-framework-lists-sets-and-maps/201-creating-a-versatile-deck-of-cards-in-java-code-setup-and-best-practices/note.md) · 11:53
 - [ ] [202 Exploring java.util.Collections: Essential Methods and List Operations](015-mastering-java-collections-framework-lists-sets-and-maps/202-exploring-java-util-collections-essential-methods-and-list-operations/note.md) · 11:35
 - [ ] [203 Advanced java.util.Collections: Shuffle, Reverse, Sort, indexOfSubList](015-mastering-java-collections-framework-lists-sets-and-maps/203-advanced-java-util-collections-shuffle-reverse-sort-indexofsublist/note.md) · 8:40
