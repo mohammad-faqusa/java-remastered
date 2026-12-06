@@ -6,11 +6,6 @@ import java.util.function.Function;
 
 public class MethodReferenceSolution {
 
-    record Person(String name) {
-        private String addLast() {
-            name
-        }
-    }
 
 
 
@@ -22,10 +17,9 @@ public class MethodReferenceSolution {
 
         List<Function<String, String>> functions = List.of(
                 String::toLowerCase,
-                MethodReferenceSolution::addMiddleName,
-                Person()
+                MethodReferenceSolution::addMiddleName
 
-        )
+        );
 
     }
 
