@@ -20,5 +20,3 @@
 |default    |comparator thenComparing(Comparator other)   |
 |default   |comparator thencomparing(function keyExtractor)   |
 |default    |Comparator reversed()   |
-
-
