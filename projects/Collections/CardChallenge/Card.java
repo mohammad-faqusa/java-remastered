@@ -88,6 +88,10 @@ public class Card {
         }
     }
 
+    public static Comparator<Card> sortRankReverseSuit() {
+        return Comparator.comparing(Card::getRank).reversed().thenComparing(Card::getSuitIndex);
+    }
+
 
 
     @Override

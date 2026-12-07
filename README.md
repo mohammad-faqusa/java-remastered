@@ -6,14 +6,14 @@ mastering java with tim
 
 ![Two-week trail showing completed parts for each day](roadmap/trail.svg)
 
-**14 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**15 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [205 Challenge: Building a Custom Card Game with java.util.Collections](015-mastering-java-collections-framework-lists-sets-and-maps/205-challenge-building-a-custom-card-game-with-java-util-collections/note.md)
+**Continue with Day 1** · [206 Completing the Collections Challenge: Five Card Draw (Poker)](015-mastering-java-collections-framework-lists-sets-and-maps/206-completing-the-collections-challenge-five-card-draw-poker/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 14/33</summary>
+<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 15/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
@@ -33,7 +33,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [202 Exploring java.util.Collections: Essential Methods and List Operations](015-mastering-java-collections-framework-lists-sets-and-maps/202-exploring-java-util-collections-essential-methods-and-list-operations/note.md) · 11:35
 - [x] [203 Advanced java.util.Collections: Shuffle, Reverse, Sort, indexOfSubList](015-mastering-java-collections-framework-lists-sets-and-maps/203-advanced-java-util-collections-shuffle-reverse-sort-indexofsublist/note.md) · 8:40
 - [x] [204 Mastering java.util.Collections: binarySearch, frequency, min, max, rotate](015-mastering-java-collections-framework-lists-sets-and-maps/204-mastering-java-util-collections-binarysearch-frequency-min-max-rotate/note.md) · 12:17
-- [ ] [205 Challenge: Building a Custom Card Game with java.util.Collections](015-mastering-java-collections-framework-lists-sets-and-maps/205-challenge-building-a-custom-card-game-with-java-util-collections/note.md) · 11:45
+- [x] [205 Challenge: Building a Custom Card Game with java.util.Collections](015-mastering-java-collections-framework-lists-sets-and-maps/205-challenge-building-a-custom-card-game-with-java-util-collections/note.md) · 11:45
 - [ ] [206 Completing the Collections Challenge: Five Card Draw (Poker)](015-mastering-java-collections-framework-lists-sets-and-maps/206-completing-the-collections-challenge-five-card-draw-poker/note.md) · 11:18
 - [ ] [207 Java Hash Codes Explained: Mastering the Basics for Effective Collections](015-mastering-java-collections-framework-lists-sets-and-maps/207-java-hash-codes-explained-mastering-the-basics-for-effective-collections/note.md) · 16:16
 - [ ] [208 Preparing for Sets and Maps: Setting Up Phone and Email Contacts in Java](015-mastering-java-collections-framework-lists-sets-and-maps/208-preparing-for-sets-and-maps-setting-up-phone-and-email-contacts-in-java/note.md) · 11:46
