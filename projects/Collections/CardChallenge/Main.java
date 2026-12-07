@@ -106,6 +106,34 @@ public class Main {
         boolean disjoint2 = Collections.disjoint(cards, subCards);
         System.out.println("disjoint = " + disjoint2);
 
+        Card tenOfHeats = Card.getNumbericCard(Card.Suit.HEART, 10);
+        Comparator<Card> sortingAlgorithm = Card.sortBySuitComparator().thenComparing(Card.sortByRankComparator());
+//        Collections.shuffle(cards);
+        int foundIndex = Collections.binarySearch(cards, tenOfHeats , sortingAlgorithm); // the list must be sorted
+        System.out.println("foundIndex = " + foundIndex);
+        System.out.println(cards.get(foundIndex));
+
+        Collections.replaceAll(cards, Card.getFaceCard(Card.Suit.HEART, "q"), Card.getFaceCard(Card.Suit.HEART, "j"));
+
+        System.out.println();
+        Card.printListDick(cards);
+
+        System.out.println();
+        System.out.println("the frequency of ace of 13");
+        System.out.println(Collections.frequency(cards, Card.getFaceCard(Card.Suit.HEART, "a")));
+
+
+        System.out.println("The best card is " + Collections.max(cards, sortingAlgorithm));
+        System.out.println("The worst card is " + Collections.min(cards, sortingAlgorithm));
+
+        List<Card> copied = new ArrayList<>(cards.subList(5,20));
+        Collections.rotate(copied, 2);
+        System.out.println("Unrotated : " + cards.subList(5,20));
+        System.out.println("rotated : " + copied);
+
+        Collections.reverse(copied);
+        System.out.println(copied);
+
     }
 
 }
