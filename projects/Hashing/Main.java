@@ -1,44 +1,23 @@
-import java.util.*;
+import java.util.Collection;
+import java.util.List;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        // create strings in different ways , wit hthe same vlaue
+        List<Contact> emails = ContactData.getData("email");
+        List<Contact> phones = ContactData.getData("phone");
 
-        String name1 = "ahmad";
-        String name2 = "ah" + "mad";
+        printData("Phone List" , phones);
+        printData("email List" , emails);
+    }
 
-        List<String> names = new ArrayList<>(List.of(name1, name2));
+    public static void printData(String header, Collection<Contact> contacts) {
+        System.out.println("----------------------------------------------------------");
+        System.out.println(header);
+        System.out.println("----------------------------------------------------------");
 
-        names.forEach(s -> System.out.println(s.hashCode()));
+        contacts.forEach(System.out::println);
 
-        Set<String> mySet = new HashSet<>(names);
-        System.out.println(mySet);
-
-        for (String s : mySet) {
-
-            names.forEach(s2 -> {
-                System.out.print(s + ((s == s2) ? " is equal to " : "not equal to" )+ s2);
-
-            });
-        }
-
-        PlayingCard aceHearts = new PlayingCard("Hearts", "Ace");
-        PlayingCard kingClubs = new PlayingCard("Clubs", "King");
-        PlayingCard queenSpades = new PlayingCard("Spades", "Queen");
-
-
-        System.out.println();
-        List<PlayingCard> cards = Arrays.asList(aceHearts, kingClubs, queenSpades);
-        cards.forEach(s -> System.out.println(s + " : " + s.hashCode()));
-
-        Set<PlayingCard> deck = new HashSet<>();
-        for (PlayingCard card : cards) {
-            if(!deck.add(card)) {
-                System.out.println("found a duplicate for " + card);
-            }
-        }
-        System.out.println(deck);
     }
 }
