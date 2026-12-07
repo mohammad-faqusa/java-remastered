@@ -3,7 +3,12 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.List;
 
-public class Card {
+public class Card  {
+
+
+    public String getFace() {
+        return face;
+    }
 
     public enum Suit{CLUB, DIAMOND, HEART, SPADE;
 
@@ -43,7 +48,7 @@ public class Card {
         });
     }
 
-    private int getRank() {
+    int getRank() {
         return  rank;
     }
 

@@ -1,4 +1,8 @@
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.Random;
+import java.util.function.Consumer;
 
 public class Game {
 
@@ -19,13 +23,17 @@ public class Game {
 
     public static void main(String[] args) {
 
-        Game game = new Game(4 ,5 );
+        Game game = new Game(8 ,5 );
         game.startPlay();
         game.deal();
 
         System.out.println("-".repeat(30));
         System.out.println("The players ");
-        game.players.forEach(System.out::println);
+
+        Consumer<PokerHand> evaluatePlayer = PokerHand::eval;
+        game.players.forEach(evaluatePlayer.andThen(System.out::println));
+
+
 
     }
 
