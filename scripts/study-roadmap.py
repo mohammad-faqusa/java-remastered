@@ -2,6 +2,7 @@
 from datetime import date, timedelta
 from html import escape
 import json
+import math
 import os
 import tempfile
 from pathlib import Path
@@ -24,6 +25,36 @@ def duration(seconds):
     return f'{seconds // 3600}h {seconds % 3600 // 60:02}m'
 
 
+def connector(day, start, end, done, size):
+    x, y = start
+    end_x, end_y = end
+    if y == end_y:
+        direction = 1 if end_x > x else -1
+        dots = [(x + direction * offset, y) for offset in range(34, 67, 8)]
+    else:
+        # Follow the semicircle clockwise from the top row to the bottom row.
+        radius = (end_y - y) / 2
+        angles = [0.68 + (math.pi - 1.36) * i / 12 for i in range(13)]
+        dots = [(x + radius * math.sin(angle), y + radius * (1 - math.cos(angle)))
+                for angle in angles]
+
+    full, remainder = divmod(done * len(dots), size)
+    gradient = f'progress-day-{day}'
+    elements = []
+    if remainder:
+        forward = end_x >= x
+        offset = f'{100 * remainder / size:.3f}%'
+        elements.append(f'<defs><linearGradient id="{gradient}" x1="{int(not forward)}" x2="{int(forward)}">'
+                        f'<stop offset="{offset}" stop-color="#a1e68b"/>'
+                        f'<stop offset="{offset}" stop-color="#72918c"/></linearGradient></defs>')
+    for i, (cx, cy) in enumerate(dots):
+        color = '#a1e68b' if i < full else '#72918c'
+        if i == full and remainder:
+            color = f'url(#{gradient})'
+        elements.append(f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="3" fill="{color}"/>')
+    return elements
+
+
 def trail(counts, active):
     # The second week runs right-to-left so day eight follows day seven.
     points = [(68 + 100 * (i if i < 7 else 13-i), 74 if i < 7 else 177)
@@ -33,8 +64,9 @@ def trail(counts, active):
            '<rect width="744" height="250" rx="22" fill="#122f36"/>',
            '<g font-family="system-ui,sans-serif" font-weight="700">',
            '<text x="38" y="30" fill="#addec8">WEEK 1  →</text>',
-           '<text x="38" y="238" fill="#addec8">←  WEEK 2</text>',
-           '<path d="M68 74 H668 C736 74 736 177 668 177 H68" fill="none" stroke="#72918c" stroke-width="7" stroke-dasharray="3 8" stroke-linecap="round"/>']
+           '<text x="38" y="238" fill="#addec8">←  WEEK 2</text>']
+    for i, (start, end) in enumerate(zip(points, points[1:])):
+        svg.extend(connector(i + 1, start, end, *counts[i]))
     for i, ((x,y),(done,size)) in enumerate(zip(points,counts)):
         color = '#a1e68b' if done == size else '#ffc96c' if i == active else '#d2e1dd'
         if i == active:
