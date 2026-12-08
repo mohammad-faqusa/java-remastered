@@ -4,7 +4,7 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=3a0f70ac32d1)
 
 **18 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 

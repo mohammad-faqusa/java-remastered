@@ -1,6 +1,7 @@
 """Render the two-week README checklist from completion commit subjects."""
 from datetime import date, timedelta
 from html import escape
+import hashlib
 import json
 import math
 import os
@@ -59,7 +60,7 @@ def trail(counts, active):
     # The second week runs right-to-left so day eight follows day seven.
     points = [(68 + 100 * (i if i < 7 else 13-i), 74 if i < 7 else 177)
               for i in range(14)]
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 250" role="img">',
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="744" height="250" viewBox="0 0 744 250" role="img">',
            '<title>Fourteen-day Java learning trail</title>',
            '<rect width="744" height="250" rx="22" fill="#122f36"/>',
            '<g font-family="system-ui,sans-serif" font-weight="700">',
@@ -82,7 +83,9 @@ def render(days, completed):
     counts = [(sum(p['subject'] in completed for p in day['items']), len(day['items'])) for day in days]
     active = next((i for i,(done,size) in enumerate(counts) if done < size), None)
     total = sum(done for done,_ in counts)
-    lines = [START, '## Java in 14 days', '', '![Two-week trail showing completed parts for each day](roadmap/trail.svg)', '',
+    svg = trail(counts, active)
+    revision = hashlib.sha256(svg.encode()).hexdigest()[:12]
+    lines = [START, '## Java in 14 days', '', f'![Two-week trail showing completed parts for each day]({ART}?v={revision})', '',
              f'**{total} / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material', '']
     if active is not None:
         nxt = next(p for p in days[active]['items'] if p['subject'] not in completed)
@@ -104,7 +107,7 @@ def render(days, completed):
             title = escape(p['subject']).replace('[','&#91;').replace(']','&#93;').replace('*','&#42;')
             lines.append(f'- [{marker}] [{title}]({p["path"]}/note.md) · {timing}')
         lines += ['', '</details>', '']
-    return '\n'.join(lines+[END]), trail(counts,active)
+    return '\n'.join(lines+[END]), svg
 
 
 def replace_block(readme, block):
