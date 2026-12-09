@@ -4,16 +4,16 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=cc00d2a96565)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=9d57043de9fb)
 
-**20 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**21 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [211 Java Set Operations Challenge: Setting Up Task and TaskData Classes](015-mastering-java-collections-framework-lists-sets-and-maps/211-java-set-operations-challenge-setting-up-task-and-taskdata-classes/note.md)
+**Continue with Day 1** · [212 Java Set Operations Challenge: Real-World Application with Task Management](015-mastering-java-collections-framework-lists-sets-and-maps/212-java-set-operations-challenge-real-world-application-with-task-management/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 20/33</summary>
+<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 21/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
@@ -39,7 +39,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [208 Preparing for Sets and Maps: Setting Up Phone and Email Contacts in Java](015-mastering-java-collections-framework-lists-sets-and-maps/208-preparing-for-sets-and-maps-setting-up-phone-and-email-contacts-in-java/note.md) · 11:46
 - [x] [209 Introduction to Java Sets and HashSet: Mastering Unordered Collections](015-mastering-java-collections-framework-lists-sets-and-maps/209-introduction-to-java-sets-and-hashset-mastering-unordered-collections/note.md) · 14:18
 - [x] [210 Java Set Operations Explained: Mastering Union, Intersection, &amp; Difference](015-mastering-java-collections-framework-lists-sets-and-maps/210-java-set-operations-explained-mastering-union-intersection-and-difference/note.md) · 11:34
-- [ ] [211 Java Set Operations Challenge: Setting Up Task and TaskData Classes](015-mastering-java-collections-framework-lists-sets-and-maps/211-java-set-operations-challenge-setting-up-task-and-taskdata-classes/note.md) · 14:23
+- [x] [211 Java Set Operations Challenge: Setting Up Task and TaskData Classes](015-mastering-java-collections-framework-lists-sets-and-maps/211-java-set-operations-challenge-setting-up-task-and-taskdata-classes/note.md) · 14:23
 - [ ] [212 Java Set Operations Challenge: Real-World Application with Task Management](015-mastering-java-collections-framework-lists-sets-and-maps/212-java-set-operations-challenge-real-world-application-with-task-management/note.md) · 13:47
 - [ ] [213 Exploring LinkedHashSet and TreeSet: Ordered Sets in Java](015-mastering-java-collections-framework-lists-sets-and-maps/213-exploring-linkedhashset-and-treeset-ordered-sets-in-java/note.md) · 10:59
 - [ ] [214 Java TreeSet Mastery: Navigating with Closest Match and Subset Methods](015-mastering-java-collections-framework-lists-sets-and-maps/214-java-treeset-mastery-navigating-with-closest-match-and-subset-methods/note.md) · 10:15
