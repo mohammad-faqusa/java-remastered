@@ -22,6 +22,23 @@ public class Main {
         mohammad.addEmail("cotede");
         System.out.println(mohammad);
 
+        Set<Contact> unionAB = new HashSet<>();
+        unionAB.addAll(emailContacts);
+        unionAB.addAll(phonesContacts);
+        printData("a union of emails and phones ", unionAB);
+
+        Set<Contact> intersectAB = new HashSet<>(emailContacts);
+        intersectAB.retainAll(phonesContacts);
+        printData("intersect " , intersectAB);
+
+        Set<Contact> intersectBA = new HashSet<>(phonesContacts);
+        intersectAB.retainAll(emailContacts);
+        printData("intersect " , intersectBA);
+
+        Set<Contact> AminusB = new HashSet<>(phonesContacts);
+        AminusB.removeAll(emailContacts);
+        printData("minus " , AminusB);
+
 
 
     }
