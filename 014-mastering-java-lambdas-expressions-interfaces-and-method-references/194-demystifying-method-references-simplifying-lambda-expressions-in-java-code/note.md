@@ -12,12 +12,12 @@ list.forEach(System.out::println); // this is method reference
 
 ```jshelllanguage
 
-        list.forEach(Main::localPrint);
+        list.forEach(MainTaskChallenge::localPrint);
 
 
     public static void localPrint(String s) {
         System.out.println(s);
-            }
+    }
 ```
 
 - methods which can be used as method references are based on the context of lambda expression 
