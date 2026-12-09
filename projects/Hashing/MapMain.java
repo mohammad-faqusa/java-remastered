@@ -66,5 +66,22 @@ public class MapMain {
 
         contacts.forEach((k, v) -> System.out.println("key = " + k + " vaule = " + v));
 
+
+        System.out.println("---------------------------------");
+//        contacts.compute("Mohammad Faqusa", (k, v) -> null);
+
+        contacts.forEach((k, v) -> System.out.println("key = " + k + " vaule = " + v));
+
+        contacts.replace("Mohammad Faqusa", new Contact("Ahmad Faqusa"));
+
+        System.out.println("---------------------------------------------");
+
+        contacts.forEach((k, v) -> System.out.println("key = " + k + " vaule = " + v));
+
+
+        contacts.remove("Mohammad Faqusa");
+        contacts.forEach((k, v) -> System.out.println("key = " + k + " vaule = " + v));
+
+
     }
 }
