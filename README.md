@@ -4,16 +4,16 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=c6fb7aaf0705)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=74e3499d2b5a)
 
-**23 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**24 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [214 Java TreeSet Mastery: Navigating with Closest Match and Subset Methods](015-mastering-java-collections-framework-lists-sets-and-maps/214-java-treeset-mastery-navigating-with-closest-match-and-subset-methods/note.md)
+**Continue with Day 1** · [215 Challenge: Building a Robust Theatre Seat Booking System with TreeSet](015-mastering-java-collections-framework-lists-sets-and-maps/215-challenge-building-a-robust-theatre-seat-booking-system-with-treeset/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 23/33</summary>
+<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 24/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
@@ -42,7 +42,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [211 Java Set Operations Challenge: Setting Up Task and TaskData Classes](015-mastering-java-collections-framework-lists-sets-and-maps/211-java-set-operations-challenge-setting-up-task-and-taskdata-classes/note.md) · 14:23
 - [x] [212 Java Set Operations Challenge: Real-World Application with Task Management](015-mastering-java-collections-framework-lists-sets-and-maps/212-java-set-operations-challenge-real-world-application-with-task-management/note.md) · 13:47
 - [x] [213 Exploring LinkedHashSet and TreeSet: Ordered Sets in Java](015-mastering-java-collections-framework-lists-sets-and-maps/213-exploring-linkedhashset-and-treeset-ordered-sets-in-java/note.md) · 10:59
-- [ ] [214 Java TreeSet Mastery: Navigating with Closest Match and Subset Methods](015-mastering-java-collections-framework-lists-sets-and-maps/214-java-treeset-mastery-navigating-with-closest-match-and-subset-methods/note.md) · 10:15
+- [x] [214 Java TreeSet Mastery: Navigating with Closest Match and Subset Methods](015-mastering-java-collections-framework-lists-sets-and-maps/214-java-treeset-mastery-navigating-with-closest-match-and-subset-methods/note.md) · 10:15
 - [ ] [215 Challenge: Building a Robust Theatre Seat Booking System with TreeSet](015-mastering-java-collections-framework-lists-sets-and-maps/215-challenge-building-a-robust-theatre-seat-booking-system-with-treeset/note.md) · 13:52
 - [ ] [216 Completing the Theatre Seat Booking System Challenge](015-mastering-java-collections-framework-lists-sets-and-maps/216-completing-the-theatre-seat-booking-system-challenge/note.md) · 12:09
 - [ ] [217 Comprehensive Guide to the Java Map Interface and Its Functionality](015-mastering-java-collections-framework-lists-sets-and-maps/217-comprehensive-guide-to-the-java-map-interface-and-its-functionality/note.md) · 13:59
