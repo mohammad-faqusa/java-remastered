@@ -4,16 +4,16 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=5b91ba1ea615)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=9ce3f04d6768)
 
-**28 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**29 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [219 Mastering Map View Collections: keySet, values, and entrySet in Java](015-mastering-java-collections-framework-lists-sets-and-maps/219-mastering-map-view-collections-keyset-values-and-entryset-in-java/note.md)
+**Continue with Day 1** · [220 Challenge: Build a Text-Based Adventure Game with Java HashMap](015-mastering-java-collections-framework-lists-sets-and-maps/220-challenge-build-a-text-based-adventure-game-with-java-hashmap/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 28/33</summary>
+<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 29/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
@@ -47,7 +47,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [216 Completing the Theatre Seat Booking System Challenge](015-mastering-java-collections-framework-lists-sets-and-maps/216-completing-the-theatre-seat-booking-system-challenge/note.md) · 12:09
 - [x] [217 Comprehensive Guide to the Java Map Interface and Its Functionality](015-mastering-java-collections-framework-lists-sets-and-maps/217-comprehensive-guide-to-the-java-map-interface-and-its-functionality/note.md) · 13:59
 - [x] [218 Advanced Map Operations: compute, replace, and remove Methods Explained](015-mastering-java-collections-framework-lists-sets-and-maps/218-advanced-map-operations-compute-replace-and-remove-methods-explained/note.md) · 9:27
-- [ ] [219 Mastering Map View Collections: keySet, values, and entrySet in Java](015-mastering-java-collections-framework-lists-sets-and-maps/219-mastering-map-view-collections-keyset-values-and-entryset-in-java/note.md) · 15:06
+- [x] [219 Mastering Map View Collections: keySet, values, and entrySet in Java](015-mastering-java-collections-framework-lists-sets-and-maps/219-mastering-map-view-collections-keyset-values-and-entryset-in-java/note.md) · 15:06
 - [ ] [220 Challenge: Build a Text-Based Adventure Game with Java HashMap](015-mastering-java-collections-framework-lists-sets-and-maps/220-challenge-build-a-text-based-adventure-game-with-java-hashmap/note.md) · 10:34
 - [ ] [221 Completing the Text Adventure Game Challenge](015-mastering-java-collections-framework-lists-sets-and-maps/221-completing-the-text-adventure-game-challenge/note.md) · 9:08
 - [ ] [222 Exploring LinkedHashMap and TreeMap: Ordered Maps in Java](015-mastering-java-collections-framework-lists-sets-and-maps/222-exploring-linkedhashmap-and-treemap-ordered-maps-in-java/note.md) · 12:11
