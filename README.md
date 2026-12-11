@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=a1f176ff7d9e)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=3eef68863c78)
 
-**35 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**36 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [226 Building a Complete Store Inventory Management System (Part 1)](015-mastering-java-collections-framework-lists-sets-and-maps/226-building-a-complete-store-inventory-management-system-part-1/note.md)
+**Continue with Day 2** · [227 Building a Complete Store Inventory Management System (Part 2)](015-mastering-java-collections-framework-lists-sets-and-maps/227-building-a-complete-store-inventory-management-system-part-2/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 2/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 3/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -64,7 +64,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 
 - [x] [224 EnumSet and EnumMap: Optimizing Collections for Enum Types in Java](015-mastering-java-collections-framework-lists-sets-and-maps/224-enumset-and-enummap-optimizing-collections-for-enum-types-in-java/note.md) · 8:30
 - [x] [225 Collection Framework Final Challenge Part 1](015-mastering-java-collections-framework-lists-sets-and-maps/225-collection-framework-final-challenge-part-1/note.md) · 12:47
-- [ ] [226 Building a Complete Store Inventory Management System (Part 1)](015-mastering-java-collections-framework-lists-sets-and-maps/226-building-a-complete-store-inventory-management-system-part-1/note.md) · 10:57
+- [x] [226 Building a Complete Store Inventory Management System (Part 1)](015-mastering-java-collections-framework-lists-sets-and-maps/226-building-a-complete-store-inventory-management-system-part-1/note.md) · 10:57
 - [ ] [227 Building a Complete Store Inventory Management System (Part 2)](015-mastering-java-collections-framework-lists-sets-and-maps/227-building-a-complete-store-inventory-management-system-part-2/note.md) · 9:59
 - [ ] [228 Mutable vs Immutable Objects in Java: Advantages, Disadvantages, and Design](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/228-mutable-vs-immutable-objects-in-java-advantages-disadvantages-and-design/note.md) · 2:30
 - [ ] [229 Deep Dive into the Final Modifier: Methods, Fields, Classes, Variables](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/229-deep-dive-into-the-final-modifier-methods-fields-classes-variables/note.md) · 11:19
