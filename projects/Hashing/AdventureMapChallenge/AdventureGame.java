@@ -3,7 +3,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class AdventureMainSolution {
+public class AdventureGame {
 
 
     private static final String GAME_LOCATIONS = """
@@ -31,11 +31,15 @@ public class AdventureMainSolution {
     private String lastPlace;
     private Map<String, Location> adventureMap = new HashMap<>();
 
-    public AdventureMainSolution() {
+    public AdventureGame() {
+        this(null);
     }
 
-    public AdventureMainSolution(String customLocations) {
-
+    public AdventureGame(String customLocations) {
+        loadLocations(GAME_LOCATIONS);
+        if(customLocations != null ) {
+            loadLocations(customLocations);
+        }
     }
 
     private void loadLocations(String data) {
@@ -48,7 +52,7 @@ public class AdventureMainSolution {
 
         }
 
-        adventureMap.forEach((k,v) -> System.out.printf("%s:%s%n", k, v));
+//        adventureMap.forEach((k,v) -> System.out.printf("%s:%s%n", k, v));
     }
 
     private Map<Compass,String> loadDirections(String nextPlaces) {
@@ -64,5 +68,40 @@ public class AdventureMainSolution {
         }
 
         return directions;
+    }
+
+    private void visit(Location location) {
+        System.out.printf("*** You are standing %s *** %n", location.description);
+        System.out.print("Select your compass (Q to quit) >> ");
+        location.nextPlaces.forEach((k, v) -> {
+            System.out.printf("\t A %s to the %s (%S) %n", v, k.getString(), k);
+        });
+        System.out.println("select your compass (q to quit) >>> ");
+    }
+
+    public void move(String direction) {
+        var nextPlaces = adventureMap.get(lastPlace).nextPlaces;
+        String nextPlace = null;
+        if("ENSW".contains(direction.toUpperCase())) {
+
+            nextPlace = nextPlaces.get(Compass.valueOf(direction));
+            if(nextPlace != null ) {
+                play(nextPlace);
+            }
+
+        } else {
+            System.out.println("Invalid direction ");
+        }
+    }
+
+    public void play(String location) {
+
+        if(adventureMap.containsKey(location)) {
+            Location next = adventureMap.get(location);
+            lastPlace = location;
+            visit(next);
+        } else {
+            System.out.println(location + " is not valid ");
+        }
     }
 }
