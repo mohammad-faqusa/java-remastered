@@ -4,16 +4,16 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=c012fd22ee7a)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=a2f732e201ee)
 
-**31 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**32 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [222 Exploring LinkedHashMap and TreeMap: Ordered Maps in Java](015-mastering-java-collections-framework-lists-sets-and-maps/222-exploring-linkedhashmap-and-treemap-ordered-maps-in-java/note.md)
+**Continue with Day 1** · [223 Mastering TreeMap: NavigableMap Methods for Efficient Data Handling](015-mastering-java-collections-framework-lists-sets-and-maps/223-mastering-treemap-navigablemap-methods-for-efficient-data-handling/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 31/33</summary>
+<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 32/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
@@ -50,7 +50,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [219 Mastering Map View Collections: keySet, values, and entrySet in Java](015-mastering-java-collections-framework-lists-sets-and-maps/219-mastering-map-view-collections-keyset-values-and-entryset-in-java/note.md) · 15:06
 - [x] [220 Challenge: Build a Text-Based Adventure Game with Java HashMap](015-mastering-java-collections-framework-lists-sets-and-maps/220-challenge-build-a-text-based-adventure-game-with-java-hashmap/note.md) · 10:34
 - [x] [221 Completing the Text Adventure Game Challenge](015-mastering-java-collections-framework-lists-sets-and-maps/221-completing-the-text-adventure-game-challenge/note.md) · 9:08
-- [ ] [222 Exploring LinkedHashMap and TreeMap: Ordered Maps in Java](015-mastering-java-collections-framework-lists-sets-and-maps/222-exploring-linkedhashmap-and-treemap-ordered-maps-in-java/note.md) · 12:11
+- [x] [222 Exploring LinkedHashMap and TreeMap: Ordered Maps in Java](015-mastering-java-collections-framework-lists-sets-and-maps/222-exploring-linkedhashmap-and-treemap-ordered-maps-in-java/note.md) · 12:11
 - [ ] [223 Mastering TreeMap: NavigableMap Methods for Efficient Data Handling](015-mastering-java-collections-framework-lists-sets-and-maps/223-mastering-treemap-navigablemap-methods-for-efficient-data-handling/note.md) · 13:15
 
 </details>
