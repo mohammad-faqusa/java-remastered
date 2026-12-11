@@ -4,16 +4,16 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=a2f732e201ee)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=18eb781869eb)
 
-**32 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**33 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 1** · [223 Mastering TreeMap: NavigableMap Methods for Efficient Data Handling](015-mastering-java-collections-framework-lists-sets-and-maps/223-mastering-treemap-navigablemap-methods-for-efficient-data-handling/note.md)
+**Continue with Day 2** · [224 EnumSet and EnumMap: Optimizing Collections for Enum Types in Java](015-mastering-java-collections-framework-lists-sets-and-maps/224-enumset-and-enummap-optimizing-collections-for-enum-types-in-java/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
 <details>
-<summary>⭐ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 32/33</summary>
+<summary>✅ <b>Day 1 · Lambdas &amp; collections</b> · Dec 04 · 33/33</summary>
 
 **Course time** 6h 19m · **Estimated study time** 11h 19m–11h 59m
 
@@ -51,12 +51,12 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [220 Challenge: Build a Text-Based Adventure Game with Java HashMap](015-mastering-java-collections-framework-lists-sets-and-maps/220-challenge-build-a-text-based-adventure-game-with-java-hashmap/note.md) · 10:34
 - [x] [221 Completing the Text Adventure Game Challenge](015-mastering-java-collections-framework-lists-sets-and-maps/221-completing-the-text-adventure-game-challenge/note.md) · 9:08
 - [x] [222 Exploring LinkedHashMap and TreeMap: Ordered Maps in Java](015-mastering-java-collections-framework-lists-sets-and-maps/222-exploring-linkedhashmap-and-treemap-ordered-maps-in-java/note.md) · 12:11
-- [ ] [223 Mastering TreeMap: NavigableMap Methods for Efficient Data Handling](015-mastering-java-collections-framework-lists-sets-and-maps/223-mastering-treemap-navigablemap-methods-for-efficient-data-handling/note.md) · 13:15
+- [x] [223 Mastering TreeMap: NavigableMap Methods for Efficient Data Handling](015-mastering-java-collections-framework-lists-sets-and-maps/223-mastering-treemap-navigablemap-methods-for-efficient-data-handling/note.md) · 13:15
 
 </details>
 
 <details>
-<summary>○ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 0/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 0/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 

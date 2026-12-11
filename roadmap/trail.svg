@@ -4,12 +4,11 @@
 <g font-family="system-ui,sans-serif" font-weight="700">
 <text x="38" y="30" fill="#addec8">WEEK 1  →</text>
 <text x="38" y="238" fill="#addec8">←  WEEK 2</text>
-<defs><linearGradient id="progress-day-1" x1="0" x2="1"><stop offset="84.848%" stop-color="#a1e68b"/><stop offset="84.848%" stop-color="#72918c"/></linearGradient></defs>
 <circle cx="102.00" cy="74.00" r="3" fill="#a1e68b"/>
 <circle cx="110.00" cy="74.00" r="3" fill="#a1e68b"/>
 <circle cx="118.00" cy="74.00" r="3" fill="#a1e68b"/>
 <circle cx="126.00" cy="74.00" r="3" fill="#a1e68b"/>
-<circle cx="134.00" cy="74.00" r="3" fill="url(#progress-day-1)"/>
+<circle cx="134.00" cy="74.00" r="3" fill="#a1e68b"/>
 <circle cx="202.00" cy="74.00" r="3" fill="#72918c"/>
 <circle cx="210.00" cy="74.00" r="3" fill="#72918c"/>
 <circle cx="218.00" cy="74.00" r="3" fill="#72918c"/>
@@ -78,13 +77,13 @@
 <circle cx="118.00" cy="177.00" r="3" fill="#72918c"/>
 <circle cx="110.00" cy="177.00" r="3" fill="#72918c"/>
 <circle cx="102.00" cy="177.00" r="3" fill="#72918c"/>
-<circle cx="68" cy="74" r="30" fill="none" stroke="#ffc96c" stroke-width="2"/>
 <circle cx="68" cy="78" r="23" fill="#091e23"/>
-<circle cx="68" cy="74" r="23" fill="#ffc96c"/>
+<circle cx="68" cy="74" r="23" fill="#a1e68b"/>
 <text x="68" y="81" text-anchor="middle" font-size="20" fill="#153337">1</text>
-<text x="68" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">32/33</text>
+<text x="68" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">33/33</text>
+<circle cx="168" cy="74" r="30" fill="none" stroke="#ffc96c" stroke-width="2"/>
 <circle cx="168" cy="78" r="23" fill="#091e23"/>
-<circle cx="168" cy="74" r="23" fill="#d2e1dd"/>
+<circle cx="168" cy="74" r="23" fill="#ffc96c"/>
 <text x="168" y="81" text-anchor="middle" font-size="20" fill="#153337">2</text>
 <text x="168" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">0/44</text>
 <circle cx="268" cy="78" r="23" fill="#091e23"/>
