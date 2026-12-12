@@ -34,6 +34,6 @@
 
 ```jshelllanguage
 
-    BankAccount account1 = new BankAccount("1234", 1000, "mohammad", "mohammadfaqusa9@gmail.com", "0598661281");
+    import main.BankAccount;BankAccount account1 = new BankAccount("1234", 1000, "mohammad", "mohammadfaqusa9@gmail.com", "0598661281");
 
 ```
