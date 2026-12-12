@@ -16,7 +16,7 @@ public class BaseClass {
         System.out.println("[BaseClass.mandatoryMethod]: Non-NEGOTIABLE");
     }
 
-    public static void recommendedStatic() {
+    public static final void recommendedStatic() {
 
         System.out.println("[BaseClass.recommendedStatic] BEST way to do it:");
         optionalStatic();

@@ -18,4 +18,11 @@ public class ChildClass extends BaseClass{
     }
 
 
+//    public static void recommendedStatic() {
+//
+//        System.out.println("[ChildClass.recommendedStatic] BEST way to do it:");
+//        optionalStatic();
+////        mandatoryStatic();
+//    }
+
 }
