@@ -39,6 +39,12 @@ public class Main {
 
 
 
+        StringBuilder tracker = new StringBuilder("step 1 is abc");
+//        Logger.logConsole(tracker);
+        Logger.logConsole(tracker.toString());
+        tracker.append(", Step 2 is xyz");
+        Logger.logConsole(tracker);
+
     }
 
     private static void doXYZ(final String x, int y, final StringBuilder z) {
