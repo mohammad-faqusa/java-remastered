@@ -5,6 +5,10 @@ import java.util.Map;
 
 public class Cart {
 
+    public Map<String, Integer> getProducts() {
+        return products;
+    }
+
     enum CartType {PHYSICAL, VIRTUAL};
 
     private static int lastId = 1;
