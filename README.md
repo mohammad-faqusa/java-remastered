@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=3bb371b02533)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=e4719814b1b2)
 
-**44 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**45 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [235 Shallow vs. Deep Copies: Protecting Data Integrity in Java Applications](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/235-shallow-vs-deep-copies-protecting-data-integrity-in-java-applications/note.md)
+**Continue with Day 2** · [236 Immutable Collections, Unmodifiable Views: Limitations and Best Practices](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/236-immutable-collections-unmodifiable-views-limitations-and-best-practices/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 11/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 12/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -73,7 +73,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [232 Designing Immutable Classes: Private Final Fields, Defensive Copies - Part 1](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/232-designing-immutable-classes-private-final-fields-defensive-copies-part-1/note.md) · 12:31
 - [x] [233 Creating Truly Immutable Java Classes: Preventing Subclass Modification](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/233-creating-truly-immutable-java-classes-preventing-subclass-modification/note.md) · 12:48
 - [x] [234 Implement Immutable BankAccount and BankCustomer Classes in Java](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/234-implement-immutable-bankaccount-and-bankcustomer-classes-in-java/note.md) · 8:09
-- [ ] [235 Shallow vs. Deep Copies: Protecting Data Integrity in Java Applications](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/235-shallow-vs-deep-copies-protecting-data-integrity-in-java-applications/note.md) · 10:58
+- [x] [235 Shallow vs. Deep Copies: Protecting Data Integrity in Java Applications](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/235-shallow-vs-deep-copies-protecting-data-integrity-in-java-applications/note.md) · 10:58
 - [ ] [236 Immutable Collections, Unmodifiable Views: Limitations and Best Practices](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/236-immutable-collections-unmodifiable-views-limitations-and-best-practices/note.md) · 9:46
 - [ ] [237 Implementing Unmodifiable Collections in a Banking Application](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/237-implementing-unmodifiable-collections-in-a-banking-application/note.md) · 9:20
 - [ ] [238 Building a Secure Banking Application: Implementing Transaction Handling](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/238-building-a-secure-banking-application-implementing-transaction-handling/note.md) · 10:51
