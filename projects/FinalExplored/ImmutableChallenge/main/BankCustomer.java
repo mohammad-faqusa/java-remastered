@@ -8,12 +8,13 @@ public class BankCustomer {
     private static int lastCustomerId = 100000;
 
     private final String name;
-    private final int id;
+    private final int customerId;
     private final List<BankAccount> accounts = new ArrayList<>();
+
 
     public BankCustomer(String name, double checkingAmount, double savingsAmount) {
         this.name = name;
-        this.id = lastCustomerId++;
+        this.customerId = lastCustomerId++;
         accounts.add(new BankAccount(BankAccount.AccountType.CHECKING, checkingAmount));
         accounts.add(new BankAccount(BankAccount.AccountType.SAVING, savingsAmount));
     }
@@ -22,19 +23,30 @@ public class BankCustomer {
         return name;
     }
 
-    public int getId() {
-        return id;
+    public int getCustomerId() {
+        return customerId;
     }
 
     public List<BankAccount> getAccounts() {
-        return accounts;
+        return List.copyOf(accounts);
+    }
+
+    public BankAccount getAccount(BankAccount.AccountType type) {
+
+        for (BankAccount account : accounts) {
+            if(account.getAccountType() == type) {
+                return account;
+            }
+        }
+
+        return null;
     }
 
     @Override
     public String toString() {
         return "BankCustomer{" +
                 "name='" + name + '\'' +
-                ", id=" + id +
+                ", id=" + customerId +
                 ", accounts=" + accounts +
                 '}';
     }
