@@ -1,18 +1,20 @@
 package main;
 
+import java.util.HashMap;
 import java.util.Map;
 
 public class Bank {
 
     private int routingNumber;
     private long lastTransaction  = 1;
-    private Map<String, BankCustomer> customers;
+    private Map<String, BankCustomer> customers = new HashMap<>();
 
 
-    public Bank(int routingNumber, Map<String, BankCustomer> customers) {
+    public Bank(int routingNumber) {
         this.routingNumber = routingNumber;
-        this.customers = customers;
     }
+
+
 
     public int getRoutingNumber() {
         return routingNumber;
@@ -33,6 +35,13 @@ public class Bank {
     public void addCustomer(String name, double checkingInitialDeposit, double savingsIntialDeposit) {
 
         customers.put(name, new BankCustomer(name, checkingInitialDeposit, savingsIntialDeposit));
+    }
+
+    public void doTransaction(String customerName, BankAccount.AccountType type,  double amount) {
+
+        BankCustomer customer = customers.get(customerName);
+        BankAccount account = customer.getAccount(type);
+        account.commitTransaction(routingNumber, lastTransaction++, customer.getCustomerId() + "", amount);
     }
 
 

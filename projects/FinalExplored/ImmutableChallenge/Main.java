@@ -1,3 +1,4 @@
+import main.Bank;
 import main.BankAccount;
 import main.BankCustomer;
 
@@ -22,6 +23,13 @@ public class Main {
         accounts.add(new BankAccount(BankAccount.AccountType.SAVING, 150000));
 
         System.out.println(mohammad);
+
+        Bank bank = new Bank(2342342);
+        bank.addCustomer("Mohammad", 500.00, 1000.00);
+
+
+        bank.doTransaction("Mohammad", BankAccount.AccountType.SAVING, 100);
+
 
     }
 }

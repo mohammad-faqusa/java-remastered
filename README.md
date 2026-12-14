@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=bac25a2dc4a0)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=4ee0b570a2b6)
 
-**47 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**48 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [238 Building a Secure Banking Application: Implementing Transaction Handling](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/238-building-a-secure-banking-application-implementing-transaction-handling/note.md)
+**Continue with Day 2** · [239 Java Constructors: No-args, Initializers, Final Fields, and Inheritance](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/239-java-constructors-no-args-initializers-final-fields-and-inheritance/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 14/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 15/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -76,7 +76,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [235 Shallow vs. Deep Copies: Protecting Data Integrity in Java Applications](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/235-shallow-vs-deep-copies-protecting-data-integrity-in-java-applications/note.md) · 10:58
 - [x] [236 Immutable Collections, Unmodifiable Views: Limitations and Best Practices](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/236-immutable-collections-unmodifiable-views-limitations-and-best-practices/note.md) · 9:46
 - [x] [237 Implementing Unmodifiable Collections in a Banking Application](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/237-implementing-unmodifiable-collections-in-a-banking-application/note.md) · 9:20
-- [ ] [238 Building a Secure Banking Application: Implementing Transaction Handling](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/238-building-a-secure-banking-application-implementing-transaction-handling/note.md) · 10:51
+- [x] [238 Building a Secure Banking Application: Implementing Transaction Handling](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/238-building-a-secure-banking-application-implementing-transaction-handling/note.md) · 10:51
 - [ ] [239 Java Constructors: No-args, Initializers, Final Fields, and Inheritance](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/239-java-constructors-no-args-initializers-final-fields-and-inheritance/note.md) · 13:55
 - [ ] [240 Demystifying Record Constructors: Canonical, Custom, and Compact Forms](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/240-demystifying-record-constructors-canonical-custom-and-compact-forms/note.md) · 11:02
 - [ ] [241 Mastering Enum Constructors and Static Initializers in Java](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/241-mastering-enum-constructors-and-static-initializers-in-java/note.md) · 9:11
