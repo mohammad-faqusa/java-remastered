@@ -9,11 +9,26 @@ public abstract class Game<T extends Player> {
 
     private final String gameName;
     private final List<T> players = new ArrayList<>();
-    private Map<Character, GameAction> standardActions = null ;
+    protected Map<Character, GameAction> standardActions = null ;
 
 
     public Game(String gameName) {
+        this(gameName, null);
+    }
+
+    public Game(String gameName, Map<Character, GameAction> standardActions) {
         this.gameName = gameName;
+        var basicStandardActions = new LinkedHashMap<>(Map.of(
+                'I', new GameAction('I', "Print Player info" , this::printPlayer),
+                'Q', new GameAction('Q', "Quit Game", this::quitGame)
+
+        ));
+        if(standardActions == null) {
+            this.standardActions = basicStandardActions;
+        } else {
+            basicStandardActions.putAll(standardActions);
+            this.standardActions = basicStandardActions;
+        }
     }
 
     public String getGameName() {
@@ -21,14 +36,7 @@ public abstract class Game<T extends Player> {
     }
 
     public Game(Map<Character, GameAction> standardActions) {
-        if(standardActions == null) {
-            standardActions = new LinkedHashMap<>(Map.of(
-                    'I', new GameAction('I', "Print Player info" , this::printPlayer),
-                    'Q', new GameAction('Q', "Quit Game", this::quitGame),
-
-            ));
-        }
-        this.standardActions = standardActions;
+        this("general name game", standardActions);
     }
 
     public abstract T createNewPlayer(String name);
