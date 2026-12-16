@@ -13,5 +13,8 @@ public class Main {
 
         System.out.println("parent : " + parent );
         System.out.println("child : " + child );
+
+        Generation g = Generation.GEN_Z;
+
     }
 }

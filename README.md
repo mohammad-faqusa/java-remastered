@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=75714c5f9f00)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=e1c5f396f317)
 
-**49 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**50 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [240 Demystifying Record Constructors: Canonical, Custom, and Compact Forms](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/240-demystifying-record-constructors-canonical-custom-and-compact-forms/note.md)
+**Continue with Day 2** · [241 Mastering Enum Constructors and Static Initializers in Java](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/241-mastering-enum-constructors-and-static-initializers-in-java/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 16/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 17/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -78,7 +78,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [237 Implementing Unmodifiable Collections in a Banking Application](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/237-implementing-unmodifiable-collections-in-a-banking-application/note.md) · 9:20
 - [x] [238 Building a Secure Banking Application: Implementing Transaction Handling](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/238-building-a-secure-banking-application-implementing-transaction-handling/note.md) · 10:51
 - [x] [239 Java Constructors: No-args, Initializers, Final Fields, and Inheritance](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/239-java-constructors-no-args-initializers-final-fields-and-inheritance/note.md) · 13:55
-- [ ] [240 Demystifying Record Constructors: Canonical, Custom, and Compact Forms](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/240-demystifying-record-constructors-canonical-custom-and-compact-forms/note.md) · 11:02
+- [x] [240 Demystifying Record Constructors: Canonical, Custom, and Compact Forms](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/240-demystifying-record-constructors-canonical-custom-and-compact-forms/note.md) · 11:02
 - [ ] [241 Mastering Enum Constructors and Static Initializers in Java](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/241-mastering-enum-constructors-and-static-initializers-in-java/note.md) · 9:11
 - [ ] [242 Building a Game Console Framework with Player Input](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/242-building-a-game-console-framework-with-player-input/note.md) · 9:48
 - [ ] [243 Building a Generic Game Console: Implementing Game and Player Interactions](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/243-building-a-generic-game-console-implementing-game-and-player-interactions/note.md) · 7:22
