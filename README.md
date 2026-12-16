@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=2747e2b64935)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=756acd27afae)
 
-**54 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**55 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [245 Pirate Game Development in Java: Implementing Game Logic and Data Loading](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/245-pirate-game-development-in-java-implementing-game-logic-and-data-loading/note.md)
+**Continue with Day 2** · [246 Enhancing Code Security: Final Classes &amp; Constructor Access Modifiers](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/246-enhancing-code-security-final-classes-and-constructor-access-modifiers/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 21/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 22/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -83,7 +83,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [242 Building a Game Console Framework with Player Input](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/242-building-a-game-console-framework-with-player-input/note.md) · 9:48
 - [x] [243 Building a Generic Game Console: Implementing Game and Player Interactions](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/243-building-a-generic-game-console-implementing-game-and-player-interactions/note.md) · 7:22
 - [x] [244 Java Coding Challenge: Design a Pirate Adventure with Constructors &amp; Initializer](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/244-java-coding-challenge-design-a-pirate-adventure-with-constructors-and-initializer/note.md) · 11:32
-- [ ] [245 Pirate Game Development in Java: Implementing Game Logic and Data Loading](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/245-pirate-game-development-in-java-implementing-game-logic-and-data-loading/note.md) · 11:46
+- [x] [245 Pirate Game Development in Java: Implementing Game Logic and Data Loading](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/245-pirate-game-development-in-java-implementing-game-logic-and-data-loading/note.md) · 11:46
 - [ ] [246 Enhancing Code Security: Final Classes &amp; Constructor Access Modifiers](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/246-enhancing-code-security-final-classes-and-constructor-access-modifiers/note.md) · 8:53
 - [ ] [247 Restricting Class Extension in Java with the Sealed Classes and Interfaces](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/247-restricting-class-extension-in-java-with-the-sealed-classes-and-interfaces/note.md) · 13:00
 - [ ] [248 Building a Complete Pirate Game: Loot, Combat, and Town Features in Java](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/248-building-a-complete-pirate-game-loot-combat-and-town-features-in-java/note.md) · 13:41

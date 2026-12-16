@@ -56,7 +56,7 @@ public class Pirate implements Player {
 
     boolean useWeapon() {
         System.out.println("Used the " + currentWeapon);
-        return false;
+        return visitNextTown();
     }
 
     boolean visitTown() {
@@ -80,5 +80,25 @@ public class Pirate implements Player {
         return "---->" + current +
                 "\nPirate " + name + " " + gameData +
                 "\n\t towns visited " + Arrays.toString(simpleNames);
+    }
+
+    private boolean visitNextTown() {
+        int townIndex = value("townIndex");
+        var towns = PirateGame.getTowns(value("level"));
+        if(towns == null) return true;
+
+        if(townIndex >= (towns.size() - 1)) {
+            System.out.println("leveling up! bonus: 500 points! ");
+            adjustValue("score", 500);
+            adjustValue("level", 1 );
+            setValue("townIndex", 0);
+        } else {
+            System.out.println("saling  to the next town");
+            adjustValue("townIndex", 1);
+            adjustValue("score" , 50);
+
+        }
+
+        return visitTown();
     }
 }
