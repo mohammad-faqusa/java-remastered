@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=05e2fcc994ee)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=4ad3a3795079)
 
-**51 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**52 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [242 Building a Game Console Framework with Player Input](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/242-building-a-game-console-framework-with-player-input/note.md)
+**Continue with Day 2** · [243 Building a Generic Game Console: Implementing Game and Player Interactions](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/243-building-a-generic-game-console-implementing-game-and-player-interactions/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 18/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 19/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -80,7 +80,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [239 Java Constructors: No-args, Initializers, Final Fields, and Inheritance](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/239-java-constructors-no-args-initializers-final-fields-and-inheritance/note.md) · 13:55
 - [x] [240 Demystifying Record Constructors: Canonical, Custom, and Compact Forms](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/240-demystifying-record-constructors-canonical-custom-and-compact-forms/note.md) · 11:02
 - [x] [241 Mastering Enum Constructors and Static Initializers in Java](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/241-mastering-enum-constructors-and-static-initializers-in-java/note.md) · 9:11
-- [ ] [242 Building a Game Console Framework with Player Input](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/242-building-a-game-console-framework-with-player-input/note.md) · 9:48
+- [x] [242 Building a Game Console Framework with Player Input](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/242-building-a-game-console-framework-with-player-input/note.md) · 9:48
 - [ ] [243 Building a Generic Game Console: Implementing Game and Player Interactions](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/243-building-a-generic-game-console-implementing-game-and-player-interactions/note.md) · 7:22
 - [ ] [244 Java Coding Challenge: Design a Pirate Adventure with Constructors &amp; Initializer](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/244-java-coding-challenge-design-a-pirate-adventure-with-constructors-and-initializer/note.md) · 11:32
 - [ ] [245 Pirate Game Development in Java: Implementing Game Logic and Data Loading](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/245-pirate-game-development-in-java-implementing-game-logic-and-data-loading/note.md) · 11:46
