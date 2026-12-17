@@ -1,80 +1,44 @@
 package dev.lpa.pirate;
 
-import dev.lpa.game.Player;
+import java.util.Arrays;
+import java.util.LinkedList;
+import java.util.List;
+import java.util.Map;
 
-import java.util.*;
+public final class Pirate extends Combatant  {
 
-public class Pirate implements Player {
-
-    private final String name;
-    private final Map<String, Integer> gameData;
     private final List<String> townsVisited = new LinkedList<>();
-    private Weapon currentWeapon;
-
+    private List<Loot> loot;
+    private List<Combatant> opponents;
+    private List<Feature> features;
 
     public Pirate(String name) {
-        this.name = name;
+        super(name, Map.of("level", 0, "townIndex", 0));
+        visitTown();
     }
 
     // ----------------------------------------------------------
-    {
-        gameData = new HashMap<>(Map.of(
-                "health", 100,
-                "score", 0,
-                "level", 0,
-                "townIndex", 0
-        ));
-        visitTown();
 
-    }
 
-    public Weapon getCurrentWeapon() {
-        return currentWeapon;
-    }
 
-    public void setCurrentWeapon(Weapon currentWeapon) {
-        this.currentWeapon = currentWeapon;
-    }
 
-    int value(String name) {
-        return gameData.get(name);
-    }
 
-    private void setValue(String name, int value) {
-        gameData.put(name, value);
-    }
 
-    private void adjustValue(String name, int adj) {
-        gameData.compute(name, (k,v) -> v += adj);
-    }
-
-    private void adjustHealth(int adj) {
-        int health = value("health");
-        health += adj;
-        health = Math.max(0, health);
-        health = Math.min(100, health);
-        setValue("health", health);
-    }
 
     boolean useWeapon() {
 
-        System.out.println("Used the " + currentWeapon);
+        System.out.println("Used the " + super.getCurrentWeapon());
         return visitNextTown();
 
     }
 
     @Override
-    public String name() {
-        return name;
-    }
-
-    @Override
-    public String toString() {
+    public String information() {
         var current = ((LinkedList<String>) townsVisited).getLast();
         String[] simpleNames = new String[townsVisited.size()];
         Arrays.setAll(simpleNames ,i -> townsVisited.get(i).split(",")[0]);
         return "-------> " + current +
-                "\n Pirate " + name + " " + gameData +
+                "\n" + super.information() +
                 "\n\ttownsvisited= " + Arrays.toString(simpleNames);
     }
 

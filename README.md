@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=e2bdf32b23fe)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=1a734fe73ea3)
 
-**58 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**59 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [249 Final Java Game Enhancements: Implementing Town Features and Combat Interactions](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/249-final-java-game-enhancements-implementing-town-features-and-combat-interactions/note.md)
+**Continue with Day 2** · [250 Understanding Java Streams: Core Concepts and Key Differences from Collections](017-comprehensive-java-streams-operations-pipelines-and-sources/250-understanding-java-streams-core-concepts-and-key-differences-from-collections/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 25/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 26/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -87,7 +87,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [246 Enhancing Code Security: Final Classes &amp; Constructor Access Modifiers](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/246-enhancing-code-security-final-classes-and-constructor-access-modifiers/note.md) · 8:53
 - [x] [247 Restricting Class Extension in Java with the Sealed Classes and Interfaces](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/247-restricting-class-extension-in-java-with-the-sealed-classes-and-interfaces/note.md) · 13:00
 - [x] [248 Building a Complete Pirate Game: Loot, Combat, and Town Features in Java](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/248-building-a-complete-pirate-game-loot-combat-and-town-features-in-java/note.md) · 13:41
-- [ ] [249 Final Java Game Enhancements: Implementing Town Features and Combat Interactions](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/249-final-java-game-enhancements-implementing-town-features-and-combat-interactions/note.md) · 15:35
+- [x] [249 Final Java Game Enhancements: Implementing Town Features and Combat Interactions](016-mastering-mutability-immutability-and-final-keyword-in-java-oop/249-final-java-game-enhancements-implementing-town-features-and-combat-interactions/note.md) · 15:35
 - [ ] [250 Understanding Java Streams: Core Concepts and Key Differences from Collections](017-comprehensive-java-streams-operations-pipelines-and-sources/250-understanding-java-streams-core-concepts-and-key-differences-from-collections/note.md) · 4:40
 - [ ] [251 Practical Java Stream Example: Manipulating and Transforming Bingo Ball Data](017-comprehensive-java-streams-operations-pipelines-and-sources/251-practical-java-stream-example-manipulating-and-transforming-bingo-ball-data/note.md) · 8:09
 - [ ] [252 Deep Dive into Java Stream Pipelines: Sources, Intermediate, and Terminal Ops](017-comprehensive-java-streams-operations-pipelines-and-sources/252-deep-dive-into-java-stream-pipelines-sources-intermediate-and-terminal-ops/note.md) · 8:15
