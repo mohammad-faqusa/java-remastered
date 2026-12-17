@@ -11,19 +11,21 @@ public class Pirate implements Player {
     private final List<String> townsVisited = new LinkedList<>();
     private Weapon currentWeapon;
 
+
     public Pirate(String name) {
         this.name = name;
     }
 
-    // ----------------------------------------------
+    // ----------------------------------------------------------
     {
         gameData = new HashMap<>(Map.of(
                 "health", 100,
                 "score", 0,
                 "level", 0,
-                "town index" , 0
+                "townIndex", 0
         ));
         visitTown();
+
     }
 
     public Weapon getCurrentWeapon() {
@@ -47,26 +49,20 @@ public class Pirate implements Player {
     }
 
     private void adjustHealth(int adj) {
-
         int health = value("health");
         health += adj;
-        health = (health < 0) ? 0 : (Math.min(health, 100));
+        health = Math.max(0, health);
+        health = Math.min(100, health);
         setValue("health", health);
     }
 
     boolean useWeapon() {
+
         System.out.println("Used the " + currentWeapon);
         return visitNextTown();
+
     }
 
-    boolean visitTown() {
-        String town = "My Town, somewhere";
-        if(town != null ) {
-            townsVisited.add(town);
-            return false;
-        }
-        return true;
-    }
     @Override
     public String name() {
         return name;
@@ -75,30 +71,41 @@ public class Pirate implements Player {
     @Override
     public String toString() {
         var current = ((LinkedList<String>) townsVisited).getLast();
-        String [] simpleNames = new String[townsVisited.size()];
-        Arrays.setAll(simpleNames, i -> townsVisited.get(i).split(",")[0]);
-        return "---->" + current +
-                "\nPirate " + name + " " + gameData +
-                "\n\t towns visited " + Arrays.toString(simpleNames);
+        String[] simpleNames = new String[townsVisited.size()];
+        Arrays.setAll(simpleNames ,i -> townsVisited.get(i).split(",")[0]);
+        return "-------> " + current +
+                "\n Pirate " + name + " " + gameData +
+                "\n\ttownsvisited= " + Arrays.toString(simpleNames);
+    }
+
+    boolean visitTown() {
+
+        List<String> levelTowns = PirateGame.getTowns(value("level"));
+        if(levelTowns == null ) return true;
+
+        String town = levelTowns.get(value("townIndex"));
+        if(town != null ) {
+            townsVisited.add(town);
+            return false;
+        }
+        return true;
     }
 
     private boolean visitNextTown() {
+
         int townIndex = value("townIndex");
         var towns = PirateGame.getTowns(value("level"));
-        if(towns == null) return true;
-
-        if(townIndex >= (towns.size() - 1)) {
-            System.out.println("leveling up! bonus: 500 points! ");
-            adjustValue("score", 500);
-            adjustValue("level", 1 );
+        if(towns == null ) return true;
+        if(townIndex >= (towns.size() -1)) {
+            System.out.println("Leveling up! bonsue 500 points ");
+            adjustValue("score" , 500);
+            adjustValue("level" , 1);
             setValue("townIndex", 0);
         } else {
-            System.out.println("saling  to the next town");
-            adjustValue("townIndex", 1);
+            System.out.println("saling to the next town ! bonuse : 50 points ");
+            setValue("townIndex", 1);
             adjustValue("score" , 50);
-
         }
-
         return visitTown();
     }
 }

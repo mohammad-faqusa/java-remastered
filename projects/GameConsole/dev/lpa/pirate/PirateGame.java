@@ -4,29 +4,54 @@ import dev.lpa.game.Game;
 import dev.lpa.game.GameAction;
 
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-public class PirateGame extends Game<Pirate> {
-
+public final  class PirateGame extends Game<Pirate> {
 
     private static final List<List<String>> levelMap;
 
-    // -----------------------------------------------
+    // -----------------------------------------------------------------
 
     static {
-
         levelMap = new ArrayList<>();
-        System.out.println("Loading data ....");
+        System.out.println("Loading Data...");
         loadData();
 
         if(levelMap.size() == 0) {
             throw new RuntimeException("Could not load data, try later");
         }
-        System.out.println("Finished loading data");
+
+        System.out.println("finished loading the data");
     }
 
+    private static void loadData() {
 
+        // level 1
+        levelMap.add(new ArrayList<>(List.of(
+                "Bridgetown, Barbados",
+                "Fitts Villlage, Barbados",
+                "Holetown, Barbados"
+        )));
+
+        // level 2 towns
+        levelMap.add(new ArrayList<>(List.of(
+                "Fort-de-France, Martinique",
+                "Sainte-Anne, Martinique",
+                "Le Vauclin, Martinique"
+        )));
+
+
+    }
+
+    public static List<String> getTowns(int level) {
+
+        if(level <= (levelMap.size() - 1)) {
+            return levelMap.get(level);
+        }
+        return null;
+    }
     public PirateGame(String gameName) {
         super(gameName);
     }
@@ -38,33 +63,18 @@ public class PirateGame extends Game<Pirate> {
 
     @Override
     public Map<Character, GameAction> getGameActions(int playerIndex) {
-        return Map.of();
-    }
 
-    private static void loadData() {
-        // level 1 towns
-        levelMap.add(new ArrayList<>(List.of(
-                "bridgetown, Barbodos",
-                "Fitts Village, Barbados",
-                "Holetown, Barbados"
-        )));
+        Pirate pirate = getPlayer(playerIndex);
+        System.out.println(pirate);
+        List<Weapon> weapons = Weapon.getWeaponByLevel(pirate.value("level"));
+        Map<Character, GameAction> map = new LinkedHashMap<>();
 
-        // level 2 towns
-        levelMap.add(new ArrayList<>(List.of(
-                "Fortdefrance, martinique",
-                "sainte-ann e, martinique",
-                "le vauclin, martinique"
-
-        )));
-
-
-    }
-
-    public static List<String> getTowns(int level) {
-        if(level <= (levelMap.size() - 1)) {
-            return levelMap.get(level);
+        for (Weapon weapon : weapons) {
+            char init = weapon.name().charAt(0);
+            map.put(init , new GameAction(init, "Use " + weapon , this::useWeapon));
         }
-        return null;
+        map.putAll(getStandardActions());
+        return map;
     }
 
     private boolean useWeapon(int playerIndex) {
@@ -77,6 +87,5 @@ public class PirateGame extends Game<Pirate> {
         getPlayer(player).setCurrentWeapon(Weapon.getWeaponByChar(action.key()));
         return super.executeGameAction(player, action);
     }
-
 
 }

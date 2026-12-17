@@ -3,32 +3,36 @@ package dev.lpa.game;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-public non-sealed class ShooterGame extends Game<Shooter> {
-
+public  final class ShooterGame extends Game<Shooter> {
     public ShooterGame(String gameName) {
         super(gameName);
-        var map = new LinkedHashMap<>(Map.of(
-                'F', new GameAction('F', "Find price", this::findPrize),
-                'S', new GameAction('S', "use your gone ", this::useWeapon)
-        ));
-        standardActions.putAll(map);
     }
 
     @Override
     public Shooter createNewPlayer(String name) {
-        return new Shooter(name );
+        return new Shooter(name);
     }
 
     @Override
     public Map<Character, GameAction> getGameActions(int playerIndex) {
-        return standardActions;
+
+        var map = new LinkedHashMap<>(Map.of(
+                'F', new GameAction('F', "Fidn prize", this::findPrize),
+                'S', new GameAction('S', "use your gone", this::useWeapon)
+        ));
+
+        map.putAll(getStandardActions());
+
+        return map;
     }
 
-    public boolean findPrize(int playerIndex) {
+    private boolean useWeapon(Integer playerIndex) {
+        return getPlayer(playerIndex).useWeapon("pistol");
+    }
+
+    private boolean findPrize(Integer playerIndex) {
         return getPlayer(playerIndex).findPrize();
     }
 
-    public boolean useWeapon(int playerIndex) {
-        return getPlayer(playerIndex).useWeapon("pistol");
-    }
+
 }

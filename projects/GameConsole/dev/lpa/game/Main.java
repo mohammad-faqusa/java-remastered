@@ -11,21 +11,28 @@ public class Main {
 //        var console = new GameConsole<>(new ShooterGame("The Shootout Game"));
 //
 //        int playerIndex = console.addPlayer();
+//
 //        console.playGame(playerIndex);
 
-        Weapon weapon = Weapon.getWeaponByChar('p');
+        Weapon weapon = Weapon.getWeaponByChar('P');
 
-        var list = Weapon.getWeaponsBeLevel(1);
+        System.out.println("weapon = %s, hitPoints = %d , minLevel = %d".formatted(weapon, weapon.getHitPoints(), weapon.getMinLevel()));
 
-        list.forEach(System.out::println);
+        var list = Weapon.getWeaponByLevel(1);
 
-        Pirate mohammad = new Pirate("mohammad");
-        System.out.println(mohammad);
+        System.out.println(list);
 
-        PirateGame pirateGame = new PirateGame("captin jack sparrow");
+        Pirate tim = new Pirate("Tim");
+        System.out.println(tim);
 
+        PirateGame.getTowns(0).forEach(System.out::println);
+        System.out.println("------------------------------------------------------------------");
         PirateGame.getTowns(1).forEach(System.out::println);
 
+        var console = new GameConsole<>(new PirateGame("The priate game"));
+        int playerIndex = console.addPlayer();
+
+        console.playGame(playerIndex);
 
 
     }
