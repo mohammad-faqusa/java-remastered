@@ -3,7 +3,7 @@ package dev.lpa.game;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-public class ShooterGame extends Game<Shooter> {
+public non-sealed class ShooterGame extends Game<Shooter> {
 
     public ShooterGame(String gameName) {
         super(gameName);
