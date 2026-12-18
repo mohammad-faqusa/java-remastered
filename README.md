@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=5e854de0a267)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=d703db6e9610)
 
-**66 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**67 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [257 Mastering Terminal Ops: Find Statistics, Match Elements](017-comprehensive-java-streams-operations-pipelines-and-sources/257-mastering-terminal-ops-find-statistics-match-elements/note.md)
+**Continue with Day 2** · [258 Building a Student Engagement System: Code Setup - Part 1](017-comprehensive-java-streams-operations-pipelines-and-sources/258-building-a-student-engagement-system-code-setup-part-1/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 33/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 34/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -95,7 +95,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [254 Challenge: Mastering Stream Sources and Data Concatenation in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/254-challenge-mastering-stream-sources-and-data-concatenation-in-java/note.md) · 11:52
 - [x] [255 Filtering and Transforming Data: distinct, filter, limit, skip, takeWhile, dropW](017-comprehensive-java-streams-operations-pipelines-and-sources/255-filtering-and-transforming-data-distinct-filter-limit-skip-takewhile-dropw/note.md) · 9:22
 - [x] [256 Map, Peek and Sorted Operations, using Comparator interface](017-comprehensive-java-streams-operations-pipelines-and-sources/256-map-peek-and-sorted-operations-using-comparator-interface/note.md) · 11:31
-- [ ] [257 Mastering Terminal Ops: Find Statistics, Match Elements](017-comprehensive-java-streams-operations-pipelines-and-sources/257-mastering-terminal-ops-find-statistics-match-elements/note.md) · 10:41
+- [x] [257 Mastering Terminal Ops: Find Statistics, Match Elements](017-comprehensive-java-streams-operations-pipelines-and-sources/257-mastering-terminal-ops-find-statistics-match-elements/note.md) · 10:41
 - [ ] [258 Building a Student Engagement System: Code Setup - Part 1](017-comprehensive-java-streams-operations-pipelines-and-sources/258-building-a-student-engagement-system-code-setup-part-1/note.md) · 9:02
 - [ ] [259 Student Class Construction: Code Setup - Part 2 for Stream Processing](017-comprehensive-java-streams-operations-pipelines-and-sources/259-student-class-construction-code-setup-part-2-for-stream-processing/note.md) · 11:05
 - [ ] [260 Terminal Operations Challenge Part 1 - Student Data Analysis](017-comprehensive-java-streams-operations-pipelines-and-sources/260-terminal-operations-challenge-part-1-student-data-analysis/note.md) · 9:43
