@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=695ac61a382b)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=2fe0ba904f0a)
 
-**62 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**63 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [253 Exploring Java Stream Sources: Collections, Arrays, and Infinite Data Streams](017-comprehensive-java-streams-operations-pipelines-and-sources/253-exploring-java-stream-sources-collections-arrays-and-infinite-data-streams/note.md)
+**Continue with Day 2** · [254 Challenge: Mastering Stream Sources and Data Concatenation in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/254-challenge-mastering-stream-sources-and-data-concatenation-in-java/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 29/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 30/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -91,7 +91,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [250 Understanding Java Streams: Core Concepts and Key Differences from Collections](017-comprehensive-java-streams-operations-pipelines-and-sources/250-understanding-java-streams-core-concepts-and-key-differences-from-collections/note.md) · 4:40
 - [x] [251 Practical Java Stream Example: Manipulating and Transforming Bingo Ball Data](017-comprehensive-java-streams-operations-pipelines-and-sources/251-practical-java-stream-example-manipulating-and-transforming-bingo-ball-data/note.md) · 8:09
 - [x] [252 Deep Dive into Java Stream Pipelines: Sources, Intermediate, and Terminal Ops](017-comprehensive-java-streams-operations-pipelines-and-sources/252-deep-dive-into-java-stream-pipelines-sources-intermediate-and-terminal-ops/note.md) · 8:15
-- [ ] [253 Exploring Java Stream Sources: Collections, Arrays, and Infinite Data Streams](017-comprehensive-java-streams-operations-pipelines-and-sources/253-exploring-java-stream-sources-collections-arrays-and-infinite-data-streams/note.md) · 15:24
+- [x] [253 Exploring Java Stream Sources: Collections, Arrays, and Infinite Data Streams](017-comprehensive-java-streams-operations-pipelines-and-sources/253-exploring-java-stream-sources-collections-arrays-and-infinite-data-streams/note.md) · 15:24
 - [ ] [254 Challenge: Mastering Stream Sources and Data Concatenation in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/254-challenge-mastering-stream-sources-and-data-concatenation-in-java/note.md) · 11:52
 - [ ] [255 Filtering and Transforming Data: distinct, filter, limit, skip, takeWhile, dropW](017-comprehensive-java-streams-operations-pipelines-and-sources/255-filtering-and-transforming-data-distinct-filter-limit-skip-takewhile-dropw/note.md) · 9:22
 - [ ] [256 Map, Peek and Sorted Operations, using Comparator interface](017-comprehensive-java-streams-operations-pipelines-and-sources/256-map-peek-and-sorted-operations-using-comparator-interface/note.md) · 11:31

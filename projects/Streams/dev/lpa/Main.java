@@ -1,6 +1,8 @@
 package dev.lpa;
 
 import java.util.*;
+import java.util.stream.IntStream;
+import java.util.stream.Stream;
 
 public class Main {
 
@@ -59,7 +61,9 @@ public class Main {
 
         System.out.println("-".repeat(50));
 
-        tempStream.forEach(s -> System.out.print(s + " "));
+//        tempStream.forEach(s -> System.out.print(s + " "));
+
+
 
 
 
@@ -74,6 +78,72 @@ public class Main {
 
         System.out.println("-".repeat(50));
 
+        String[] strings = {"One", "Two" , "Three"};
 
+        var firstStream = Arrays.stream(strings).sorted(Comparator.naturalOrder());
+
+        var secondStream = Stream.of("Six", "Five", "Four")
+                .map(String::toUpperCase);
+
+        Stream.concat(secondStream, firstStream)
+//                .map(String::toUpperCase)
+                .map(s -> "" + s.charAt(0) + "-" + s.substring(1))
+                .forEach(System.out::println);
+
+        Map<Character, int[]> myMap = new LinkedHashMap<>();
+        int bingoIndex = 1;
+        for (char c : "BINGO".toCharArray()) {
+            int[] numbers = new int [15];
+            int labelNo = bingoIndex;
+            Arrays.setAll(numbers, i -> i + labelNo);
+            myMap.put(c, numbers);
+            bingoIndex += 15;
+        }
+
+        myMap.entrySet()
+                .stream()
+                .map(e -> e.getKey() + " has range: " + e.getValue()[0] + " - " +
+                        e.getValue()[e.getValue().length - 1])
+                .forEach(System.out::println);
+
+
+        Random random = new Random();
+        Stream.generate(() -> random.nextInt(2))
+                .limit(10)
+                .forEach(s -> System.out.print(s +  " " ));
+
+        System.out.println();
+
+        IntStream.iterate(1 , n -> n + 1)
+                .limit(20)
+                .forEach(s -> System.out.print(s + " "));
+
+        IntStream.iterate(1 , n -> n <= 100 , n -> n + 1)
+//                .limit(100)
+                .filter(Main::isPrime)
+                .forEach(System.out::println);
+
+        IntStream.rangeClosed(1,100)
+//                .limit(100)
+                .filter(Main::isPrime)
+                .forEach(System.out::println);
+
+
+
+
+    }
+
+    public static boolean isPrime(int n) {
+        if (n < 2) {
+            return false;
+        }
+
+        for (int i = 2; i <= n / i; i++) {
+            if (n % i == 0) {
+                return false;
+            }
+        }
+
+        return true;
     }
 }
