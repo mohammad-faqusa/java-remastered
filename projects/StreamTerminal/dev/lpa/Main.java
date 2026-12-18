@@ -2,6 +2,7 @@ package dev.lpa;
 
 import java.util.Arrays;
 import java.util.stream.IntStream;
+import java.util.stream.Stream;
 
 public class Main {
 
@@ -52,5 +53,8 @@ public class Main {
                 .noneMatch(Seat::isReserved);
 
         System.out.println("even washed out ? " + eventWashedOut);
+
+
+
     }
 }
