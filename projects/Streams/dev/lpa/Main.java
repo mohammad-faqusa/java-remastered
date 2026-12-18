@@ -129,6 +129,24 @@ public class Main {
                 .forEach(System.out::println);
 
 
+        System.out.println("-".repeat(50));
+
+        int maxSeat = 100;
+        int seatInRow = 10;
+
+        var stream = Stream.iterate(0, i -> i < maxSeat, Math::incrementExact)
+                .map(i -> new Seat((char)('A' + i / seatInRow)  , i % seatInRow + 1))
+                .peek(s -> System.out.println("before sorting --> " + s))
+                .sorted(Comparator.comparing(Seat::price));
+//                .mapToDouble(Seat::price)
+//                .boxed()
+//                .map("%.2f"::formatted);
+
+
+
+        stream.forEach(System.out::println);
+
+
 
 
     }
