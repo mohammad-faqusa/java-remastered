@@ -1,9 +1,6 @@
 package dev.lpa;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Comparator;
-import java.util.List;
+import java.util.*;
 
 public class Main {
 
@@ -51,12 +48,19 @@ public class Main {
         System.out.println("-".repeat(50));
 
 
-        bingPool.stream()
+        var tempStream = bingPool.stream()
                 .limit(15)
                 .filter(s -> s.indexOf('G') == 0 || s.indexOf('O') == 0)
                 .map(s -> s.charAt(0) + "-" + s.substring(1))
-                .sorted()
-                .forEach(s -> System.out.print(s + " "));
+                .sorted();
+//                .forEach(s -> System.out.print(s + " "));
+
+        tempStream.forEach(s -> System.out.print(s + " "));
+
+        System.out.println("-".repeat(50));
+
+        tempStream.forEach(s -> System.out.print(s + " "));
+
 
 
         System.out.println();
