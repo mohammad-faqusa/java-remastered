@@ -3,6 +3,7 @@ package dev.lpa;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Random;
+import java.util.stream.IntStream;
 import java.util.stream.Stream;
 
 public class MainChallenge {
@@ -38,5 +39,21 @@ public class MainChallenge {
                 .sorted()
                 .forEach(System.out::println);
 
+
+
+        System.out.println("-".repeat(50));
+
+        IntStream.iterate((int) 'A' , i -> i <= (int) 'z' , i -> i + 1)
+//                .skip(5)
+                .filter(i -> String.valueOf((char) i).toUpperCase().compareTo("F") <= 0)
+                .forEach(s -> System.out.print((char) s + " "));
+
+
+        System.out.println();
+        Stream.generate(() -> random.nextInt((int)'A', (int)'Z' + 1))
+                .distinct()
+                .limit(26)
+                .sorted()
+                .forEach(d -> System.out.printf("%c ", d));
     }
 }
