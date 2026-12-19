@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=30f097436713)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=ab175b622833)
 
-**76 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**77 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [267 Challenge: Advanced Stream Operations and Data Analysis on Student Engagement](017-comprehensive-java-streams-operations-pipelines-and-sources/267-challenge-advanced-stream-operations-and-data-analysis-on-student-engagement/note.md)
+**Continue with Day 3** · [268 Transforming Data Structures: Using flatMap to Stream Map Elements in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/268-transforming-data-structures-using-flatmap-to-stream-map-elements-in-java/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 43/44</summary>
+<summary>✅ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 44/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -105,12 +105,12 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [264 Terminal Operations Part 2 - Advanced Data Aggregation Challenge](017-comprehensive-java-streams-operations-pipelines-and-sources/264-terminal-operations-part-2-advanced-data-aggregation-challenge/note.md) · 14:03
 - [x] [265 Java Optionals: Preventing NullPointerExceptions and Handling Missing Values](017-comprehensive-java-streams-operations-pipelines-and-sources/265-java-optionals-preventing-nullpointerexceptions-and-handling-missing-values/note.md) · 14:51
 - [x] [266 Mastering Stream Terminal Operations Find, Min, Max, Average, and Reduce in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/266-mastering-stream-terminal-operations-find-min-max-average-and-reduce-in-java/note.md) · 9:06
-- [ ] [267 Challenge: Advanced Stream Operations and Data Analysis on Student Engagement](017-comprehensive-java-streams-operations-pipelines-and-sources/267-challenge-advanced-stream-operations-and-data-analysis-on-student-engagement/note.md) · 10:36
+- [x] [267 Challenge: Advanced Stream Operations and Data Analysis on Student Engagement](017-comprehensive-java-streams-operations-pipelines-and-sources/267-challenge-advanced-stream-operations-and-data-analysis-on-student-engagement/note.md) · 10:36
 
 </details>
 
 <details>
-<summary>○ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 0/43</summary>
+<summary>⭐ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 0/43</summary>
 
 **Course time** 7h 39m · **Estimated study time** 11h 19m–11h 59m
 
