@@ -1,7 +1,9 @@
 package dev.lpa;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Comparator;
+import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 public class MainStudent {
@@ -67,12 +69,28 @@ public class MainStudent {
         System.out.println("are there students enrolled more than 7 years and active ? " + more7andActive);
 
         // select 5 of the students above and print their information out
-        var the5Students = studentGroup.stream().sorted(Comparator.comparing(Student::getYearsSinceEnrolled).reversed()).takeWhile(s -> s.getYearsSinceEnrolled() > 7).limit(5).toList();
+        var the5Students = studentGroup.stream().sorted(Comparator.comparing(Student::getYearsSinceEnrolled).reversed()).takeWhile(s -> s.getYearsSinceEnrolled() > 7).limit(5).toArray(Student[]::new);
         System.out.println();
         System.out.println("-".repeat(50));
         System.out.println("the five students : ");
         for (Student student : the5Students) {
             System.out.println(student);
         }
+
+        var the5Students2 = studentGroup.stream()
+                .sorted(Comparator.comparing(Student::getYearsSinceEnrolled)
+                        .reversed())
+                .takeWhile(s -> s.getYearsSinceEnrolled() > 7)
+                .collect(Collectors.toList()); // mutalbe reduction
+
+        Collections.shuffle(the5Students2);
+
+        System.out.println("-".repeat(50));
+        the5Students2.forEach(System.out::println);
+
+
+
+
+
     }
 }
