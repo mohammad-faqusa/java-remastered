@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=74042d25d63e)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=e86670929f0a)
 
-**73 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**74 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 2** · [264 Terminal Operations Part 2 - Advanced Data Aggregation Challenge](017-comprehensive-java-streams-operations-pipelines-and-sources/264-terminal-operations-part-2-advanced-data-aggregation-challenge/note.md)
+**Continue with Day 2** · [265 Java Optionals: Preventing NullPointerExceptions and Handling Missing Values](017-comprehensive-java-streams-operations-pipelines-and-sources/265-java-optionals-preventing-nullpointerexceptions-and-handling-missing-values/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -56,7 +56,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 40/44</summary>
+<summary>⭐ <b>Day 2 · Immutability &amp; streams</b> · Dec 05 · 41/44</summary>
 
 **Course time** 7h 45m · **Estimated study time** 11h 25m–12h 05m
 
@@ -102,7 +102,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [261 Enhancing Data Analysis: Advanced Terminal Operation Challenge Solution](017-comprehensive-java-streams-operations-pipelines-and-sources/261-enhancing-data-analysis-advanced-terminal-operation-challenge-solution/note.md) · 6:05
 - [x] [262 Collecting Data in Java Streams, the Collect and Reduce operations](017-comprehensive-java-streams-operations-pipelines-and-sources/262-collecting-data-in-java-streams-the-collect-and-reduce-operations/note.md) · 10:00
 - [x] [263 Advanced Stream Processing: Practical Applications of Collect and Reduce](017-comprehensive-java-streams-operations-pipelines-and-sources/263-advanced-stream-processing-practical-applications-of-collect-and-reduce/note.md) · 9:37
-- [ ] [264 Terminal Operations Part 2 - Advanced Data Aggregation Challenge](017-comprehensive-java-streams-operations-pipelines-and-sources/264-terminal-operations-part-2-advanced-data-aggregation-challenge/note.md) · 14:03
+- [x] [264 Terminal Operations Part 2 - Advanced Data Aggregation Challenge](017-comprehensive-java-streams-operations-pipelines-and-sources/264-terminal-operations-part-2-advanced-data-aggregation-challenge/note.md) · 14:03
 - [ ] [265 Java Optionals: Preventing NullPointerExceptions and Handling Missing Values](017-comprehensive-java-streams-operations-pipelines-and-sources/265-java-optionals-preventing-nullpointerexceptions-and-handling-missing-values/note.md) · 14:51
 - [ ] [266 Mastering Stream Terminal Operations Find, Min, Max, Average, and Reduce in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/266-mastering-stream-terminal-operations-find-min-max-average-and-reduce-in-java/note.md) · 9:06
 - [ ] [267 Challenge: Advanced Stream Operations and Data Analysis on Student Engagement](017-comprehensive-java-streams-operations-pipelines-and-sources/267-challenge-advanced-stream-operations-and-data-analysis-on-student-engagement/note.md) · 10:36
