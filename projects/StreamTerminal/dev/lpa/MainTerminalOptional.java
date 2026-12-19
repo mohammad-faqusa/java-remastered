@@ -39,5 +39,6 @@ public class MainTerminalOptional {
                 .ifPresentOrElse( d -> System.out.println(" the average is " + d), () -> System.out.println("could not find any student"));
 
 
+
     }
 }
