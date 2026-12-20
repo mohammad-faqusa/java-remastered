@@ -1,5 +1,6 @@
 package dev.lpa;
 
+import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
@@ -59,6 +60,35 @@ public class MainMapping {
                 System.out.println("\t " + k1 + " " + v1.size());
             });
         });
+
+
+
+        long studentBodyCount = 0;
+
+        for (List<Student> list : experianced.values()) {
+            studentBodyCount += list.size();
+        }
+        System.out.println("student body count = " + studentBodyCount);
+
+        studentBodyCount = experianced.values().stream()
+                .mapToInt(l -> l.size())
+                .sum();
+        System.out.println("studentBodyCount" + studentBodyCount);
+
+
+        studentBodyCount = experianced.values().stream()
+                .map(l -> l.stream()
+                        .filter(s -> s.getMonthsSinceActive() <= 3)
+                        .count()
+                )
+                .mapToLong(l -> l)
+                .sum();
+        System.out.println("studentBodyCount" + studentBodyCount);
+
+
+        List.of("I love java", "Stream is powerful").stream()
+                .flatMap(s -> Arrays.stream(s.split(" ")))
+                .forEach(s -> System.out.print(s + ", "));
 
 
 
