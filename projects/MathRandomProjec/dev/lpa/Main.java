@@ -1,5 +1,7 @@
 package dev.lpa;
 
+import java.util.Random;
+
 public class Main {
 
     public static void main(String[] args) {
@@ -10,9 +12,6 @@ public class Main {
         // add exact, sub, ...
 
         System.out.println(Math.abs(-50));
-
-
-
 
         System.out.println(Math.max(-10, 10));
 
@@ -30,6 +29,36 @@ public class Main {
         System.out.println("math sqrt " + Math.sqrt(100));
         System.out.println("math power  " + Math.pow(2,3));
 
+
+        System.out.println("random : " + (int) (Math.random()*26 + 65));
+
+        System.out.println("-".repeat(50));
+
+        Random r = new Random();
+
+        System.out.println(r.nextInt(25, 65));
+
+
+        System.out.println("-".repeat(50));
+
+        r.ints()
+                .limit(10)
+                .forEach(System.out::println);
+
+        r.ints(0 , 10)
+                .limit(10)
+                .forEach(System.out::println);
+
+        System.out.println("-".repeat(50));
+        r.ints(10)
+                .forEach(System.out::println);
+
+        System.out.println("-".repeat(50));
+
+        long nanoTime = System.nanoTime();
+        Random pseudoRandom = new Random(nanoTime);
+        pseudoRandom.ints(10, 0 , 10)
+                .forEach(System.out::println);
 
 
     }
