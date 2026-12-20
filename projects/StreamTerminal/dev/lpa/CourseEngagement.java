@@ -2,6 +2,7 @@ package dev.lpa;
 
 import java.time.LocalDate;
 import java.time.Period;
+import java.util.Random;
 
 public class CourseEngagement {
 
@@ -15,6 +16,7 @@ public class CourseEngagement {
         this.course = course;
         this.enrollmentDate = this.lastActivityDate = enrollmentDate;
         this.engagementType = engagementType;
+        lastLecture = new Random().nextInt(0, course.lectureCount());
     }
 
     public String getCourseCode() {

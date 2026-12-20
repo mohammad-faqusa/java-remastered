@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=09ab7bc4d85b)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=00d383e73e0a)
 
-**78 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**79 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 3** · [269 Comprehensive Streams Challenge: Applying Advanced Techniques in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/269-comprehensive-streams-challenge-applying-advanced-techniques-in-java/note.md)
+**Continue with Day 3** · [270 Revisiting Essential Java Core API Functionalities: Math and java.time](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/270-revisiting-essential-java-core-api-functionalities-math-and-java-time/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -110,14 +110,14 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 1/43</summary>
+<summary>⭐ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 2/43</summary>
 
 **Course time** 7h 39m · **Estimated study time** 11h 19m–11h 59m
 
 **Practice with me** · Finish the word-frequency challenge. Before running it, predict the counts for an empty file and a line with mixed case and punctuation.
 
 - [x] [268 Transforming Data Structures: Using flatMap to Stream Map Elements in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/268-transforming-data-structures-using-flatmap-to-stream-map-elements-in-java/note.md) · 9:39
-- [ ] [269 Comprehensive Streams Challenge: Applying Advanced Techniques in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/269-comprehensive-streams-challenge-applying-advanced-techniques-in-java/note.md) · 11:46
+- [x] [269 Comprehensive Streams Challenge: Applying Advanced Techniques in Java](017-comprehensive-java-streams-operations-pipelines-and-sources/269-comprehensive-streams-challenge-applying-advanced-techniques-in-java/note.md) · 11:46
 - [ ] [270 Revisiting Essential Java Core API Functionalities: Math and java.time](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/270-revisiting-essential-java-core-api-functionalities-math-and-java-time/note.md) · 0:58
 - [ ] [271 Mastering the Java Math Class: Preventing Overflow and Underflow Errors](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/271-mastering-the-java-math-class-preventing-overflow-and-underflow-errors/note.md) · 8:19
 - [ ] [272 Comprehensive Guide to Random Number Generation: Math.random and Random](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/272-comprehensive-guide-to-random-number-generation-math-random-and-random/note.md) · 13:24
