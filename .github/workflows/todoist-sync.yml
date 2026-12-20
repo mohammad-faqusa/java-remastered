@@ -1,0 +1,41 @@
+name: Sync Java Progress to Todoist
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/todoist_sync.py
+      - scripts/test_todoist_sync.py
+      - .github/workflows/todoist-sync.yml
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Check matching tasks without completing them
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: java-todoist-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Test synchronization logic
+        run: python3 -m unittest discover -s scripts -p test_todoist_sync.py
+      - name: Synchronize Todoist
+        env:
+          TODOIST_API_TOKEN: ${{ secrets.TODOIST_API_TOKEN }}
+          TODOIST_PROJECT_IDS: ${{ secrets.TODOIST_PROJECT_IDS }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: python3 scripts/todoist_sync.py
