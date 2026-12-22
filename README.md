@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=db12c14f3c14)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=2ca802e6d5f8)
 
-**84 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**85 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 3** · [275 Mastering BigDecimal for Financial Applications: Precision and Scale in Java](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/275-mastering-bigdecimal-for-financial-applications-precision-and-scale-in-java/note.md)
+**Continue with Day 3** · [276 Advanced BigDecimal Operations: Controlling Rounding and Precision in Java](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/276-advanced-bigdecimal-operations-controlling-rounding-and-precision-in-java/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -110,7 +110,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 7/43</summary>
+<summary>⭐ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 8/43</summary>
 
 **Course time** 7h 39m · **Estimated study time** 11h 19m–11h 59m
 
@@ -123,7 +123,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [272 Comprehensive Guide to Random Number Generation: Math.random and Random](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/272-comprehensive-guide-to-random-number-generation-math-random-and-random/note.md) · 13:24
 - [x] [273 Java Dice Rolling Game: Implementing Randomization and User Input Challenge](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/273-java-dice-rolling-game-implementing-randomization-and-user-input-challenge/note.md) · 9:05
 - [x] [274 Advanced Dice Game: Implementing Scoring and Game Logic with Java Enums](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/274-advanced-dice-game-implementing-scoring-and-game-logic-with-java-enums/note.md) · 14:29
-- [ ] [275 Mastering BigDecimal for Financial Applications: Precision and Scale in Java](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/275-mastering-bigdecimal-for-financial-applications-precision-and-scale-in-java/note.md) · 10:39
+- [x] [275 Mastering BigDecimal for Financial Applications: Precision and Scale in Java](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/275-mastering-bigdecimal-for-financial-applications-precision-and-scale-in-java/note.md) · 10:39
 - [ ] [276 Advanced BigDecimal Operations: Controlling Rounding and Precision in Java](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/276-advanced-bigdecimal-operations-controlling-rounding-and-precision-in-java/note.md) · 13:47
 - [ ] [277 Comprehensive Introduction to Java Date and Time API (java.time package)](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/277-comprehensive-introduction-to-java-date-and-time-api-java-time-package/note.md) · 7:10
 - [ ] [278 Working with LocalDate in Java: Creation, Manipulation, and Comparison](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/278-working-with-localdate-in-java-creation-manipulation-and-comparison/note.md) · 12:06
