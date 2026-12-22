@@ -1,6 +1,8 @@
 package dev.lpa;
 
 import java.math.BigDecimal;
+import java.math.MathContext;
+import java.math.RoundingMode;
 import java.util.Arrays;
 
 public class Main {
@@ -31,10 +33,30 @@ public class Main {
 
         for (BigDecimal bd : bds) {
             System.out.println(bd + " " + bd.unscaledValue() + " " + bd.scale() + " " + bd.precision());
+            bd = bd.setScale(2, RoundingMode.FLOOR);
+            System.out.println(bd + " " + bd.unscaledValue() + " " + bd.scale() + " " + bd.precision());
+
         }
 
 
         // for big decimals , it is recommended to use string constructors
+
+        BigDecimal policyPayout = new BigDecimal("10000000");
+        System.out.println(policyPayout + " " + policyPayout.unscaledValue() + " " + policyPayout.scale() + " " + policyPayout.precision());
+
+
+         policyPayout = new BigDecimal("10000000.00");
+        System.out.println(policyPayout + " " + policyPayout.unscaledValue() + " " + policyPayout.scale() + " " + policyPayout.precision());
+
+        policyPayout = new BigDecimal("100e6");
+        System.out.println(policyPayout + " " + policyPayout.unscaledValue() + " " + policyPayout.scale() + " " + policyPayout.precision());
+
+
+        BigDecimal percentagedb = BigDecimal.ONE.divide(BigDecimal.valueOf(beneficiaries), new MathContext(60, RoundingMode.UP));
+        System.out.println(percentagedb);
+
+
+
 
     }
 }
