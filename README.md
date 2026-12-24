@@ -4,11 +4,11 @@ mastering java with tim
 <!-- study-roadmap:start -->
 ## Java in 14 days
 
-![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=1c020da9d705)
+![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=e31a86703bb3)
 
-**91 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
+**92 / 550 parts complete** · December 4–17, 2026 · 108h 39m of course material
 
-**Continue with Day 3** · [282 Mastering Java Time: Instant, ZonedDateTime, Duration, Period, ChronoUnit](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/282-mastering-java-time-instant-zoneddatetime-duration-period-chronounit/note.md)
+**Continue with Day 3** · [283 Introduction to Java Localization and the Locale Class: Concepts and Usage](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/283-introduction-to-java-localization-and-the-locale-class-concepts-and-usage/note.md)
 
 Open a day for its checklist. Pause at each challenge, solve it before the walkthrough, and test an edge case. Bring your code and the daily practice question to chat for hints and review.
 
@@ -110,7 +110,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 </details>
 
 <details>
-<summary>⭐ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 14/43</summary>
+<summary>⭐ <b>Day 3 · Time, patterns &amp; files</b> · Dec 06 · 15/43</summary>
 
 **Course time** 7h 39m · **Estimated study time** 11h 19m–11h 59m
 
@@ -130,7 +130,7 @@ Open a day for its checklist. Pause at each challenge, solve it before the walkt
 - [x] [279 Mastering LocalTime and LocalDateTime in Java: A Comprehensive Guide](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/279-mastering-localtime-and-localdatetime-in-java-a-comprehensive-guide/note.md) · 13:16
 - [x] [280 Understanding Instance, Period, Duration, and Time Zones in Java&#x27;s Time API](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/280-understanding-instance-period-duration-and-time-zones-in-javas-time-api/note.md) · 9:26
 - [x] [281 Exploring Java Time Zones: ZoneId, Zone Offset, and Daylight Savings Time](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/281-exploring-java-time-zones-zoneid-zone-offset-and-daylight-savings-time/note.md) · 10:55
-- [ ] [282 Mastering Java Time: Instant, ZonedDateTime, Duration, Period, ChronoUnit](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/282-mastering-java-time-instant-zoneddatetime-duration-period-chronounit/note.md) · 13:09
+- [x] [282 Mastering Java Time: Instant, ZonedDateTime, Duration, Period, ChronoUnit](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/282-mastering-java-time-instant-zoneddatetime-duration-period-chronounit/note.md) · 13:09
 - [ ] [283 Introduction to Java Localization and the Locale Class: Concepts and Usage](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/283-introduction-to-java-localization-and-the-locale-class-concepts-and-usage/note.md) · 8:33
 - [ ] [284 Applying Localization in Java: Formatting Dates, Numbers, and Currencies](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/284-applying-localization-in-java-formatting-dates-numbers-and-currencies/note.md) · 10:38
 - [ ] [285 DateTime &amp; Localization: Cross-Timezone Meeting Scheduler Challenge (10 Days)](018-java-core-fundamentals-math-randomization-bigdecimal-and-date-time/285-datetime-and-localization-cross-timezone-meeting-scheduler-challenge-10-days/note.md) · 14:29

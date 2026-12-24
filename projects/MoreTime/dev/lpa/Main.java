@@ -1,8 +1,12 @@
 package dev.lpa;
 
-import java.time.Instant;
-import java.time.ZoneId;
+import java.time.*;
+import java.time.format.DateTimeFormatter;
+import java.time.format.FormatStyle;
+import java.time.temporal.ChronoUnit;
+import java.time.temporal.TemporalAdjusters;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 import java.util.TimeZone;
 
@@ -38,7 +42,63 @@ public class Main {
         Instant instantNow = Instant.now();
         System.out.println(instantNow);
 
+        for (ZoneId z : List.of(
+                ZoneId.of("Australia/Sydney"),
+                ZoneId.of("Europe/Paris"),
+                ZoneId.of("America/New_York")
+        )) {
 
+            DateTimeFormatter zoneFormat = DateTimeFormatter.ofPattern("z:zzzz");
+            System.out.println(z);
+            System.out.println("\t" + instantNow.atZone(z).format(zoneFormat));
+            System.out.println("\t" + z.getRules().getDaylightSavings(instantNow));
+            System.out.println("\t" + z.getRules().isDaylightSavings(instantNow));
+
+        }
+
+        Instant dobInstant = Instant.parse("2020-01-01T08:01:00Z");
+        LocalDateTime dob = LocalDateTime.ofInstant(dobInstant, ZoneId.systemDefault());
+        System.out.println("Your ki'ds birthdate, LA time = " + dob.format(
+                DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM)
+        ));
+
+        ZonedDateTime dobSydney = ZonedDateTime.ofInstant(dobInstant,
+                ZoneId.of("Australia/Sydney"));
+        System.out.println("Your kid's birthdate, Sydney Time = " + dobSydney.format(
+                DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM)
+        ));
+
+        ZonedDateTime dobHere = dobSydney.withZoneSameInstant(ZoneId.systemDefault());
+        System.out.println("Your kid's birthdate, Here Time = " + dobHere.format(
+                DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM)
+        ));
+
+
+        ZonedDateTime firstOfMonth = ZonedDateTime.now()
+                .with(TemporalAdjusters.firstDayOfMonth());
+        System.out.println("First of Month " + firstOfMonth);
+
+        Period timePast = Period.between(LocalDate.EPOCH, dob.toLocalDate());
+        System.out.println(timePast);
+
+        Duration timeSince =
+                Duration.between(Instant.EPOCH, dob.toInstant(ZoneOffset.UTC));
+        System.out.println(timeSince);
+
+        LocalDateTime dob2 = dob.plusYears(2).plusMonths(4)
+                .plusDays(4).plusHours(12);
+
+
+        for (ChronoUnit u : ChronoUnit.values()) {
+            if(u.isSupportedBy(LocalDate.EPOCH)) {
+                long val = u.between(LocalDate.EPOCH, dob2.toLocalDate());
+                System.out.println(u + " past = " + val);
+            } else {
+                System.out.println(" --- not supported ");
+            }
+
+
+        }
 
     }
 }
