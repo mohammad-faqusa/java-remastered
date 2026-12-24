@@ -14,7 +14,7 @@
 <circle cx="218.00" cy="74.00" r="3" fill="#a1e68b"/>
 <circle cx="226.00" cy="74.00" r="3" fill="#a1e68b"/>
 <circle cx="234.00" cy="74.00" r="3" fill="#a1e68b"/>
-<defs><linearGradient id="progress-day-3" x1="0" x2="1"><stop offset="51.163%" stop-color="#a1e68b"/><stop offset="51.163%" stop-color="#72918c"/></linearGradient></defs>
+<defs><linearGradient id="progress-day-3" x1="0" x2="1"><stop offset="62.791%" stop-color="#a1e68b"/><stop offset="62.791%" stop-color="#72918c"/></linearGradient></defs>
 <circle cx="302.00" cy="74.00" r="3" fill="#a1e68b"/>
 <circle cx="310.00" cy="74.00" r="3" fill="url(#progress-day-3)"/>
 <circle cx="318.00" cy="74.00" r="3" fill="#72918c"/>
@@ -90,7 +90,7 @@
 <circle cx="268" cy="78" r="23" fill="#091e23"/>
 <circle cx="268" cy="74" r="23" fill="#ffc96c"/>
 <text x="268" y="81" text-anchor="middle" font-size="20" fill="#153337">3</text>
-<text x="268" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">13/43</text>
+<text x="268" y="116" text-anchor="middle" font-size="13" fill="#e0eee9">14/43</text>
 <circle cx="368" cy="78" r="23" fill="#091e23"/>
 <circle cx="368" cy="74" r="23" fill="#d2e1dd"/>
 <text x="368" y="81" text-anchor="middle" font-size="20" fill="#153337">4</text>
