@@ -2,7 +2,7 @@
 mastering java with tim
 
 <!-- study-roadmap:start -->
-## Java in 14 days  
+## Java in 14 days
 
 ![Two-week trail showing completed parts for each day](roadmap/trail.svg?v=2ea3dae39fff)
 
