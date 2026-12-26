@@ -28,4 +28,13 @@ public class EmployeeService {
         LocalTime endTime = employee.getDailyStartTime().plus(employee.getDailyWorkingLength());
         return endTime;
     }
+
+    public Instant calculateInterviewInstant(Employee employee) {
+
+        ZonedDateTime zonedDateTime = ZonedDateTime.of(employee.getLocalInterviewDateTime(),employee.getOfficeZone());
+
+        Instant exactInterviewTime = Instant.from(zonedDateTime);
+
+        return exactInterviewTime;
+    }
 }

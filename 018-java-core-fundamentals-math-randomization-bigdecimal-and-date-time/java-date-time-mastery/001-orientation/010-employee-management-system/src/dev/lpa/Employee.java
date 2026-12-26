@@ -44,4 +44,12 @@ public class Employee {
     Duration getDailyWorkingLength() {
         return dailyWorkingLength;
     }
+
+    LocalDateTime getLocalInterviewDateTime() {
+        return localInterviewDateTime;
+    }
+
+    ZoneId getOfficeZone() {
+        return officeZone;
+    }
 }
