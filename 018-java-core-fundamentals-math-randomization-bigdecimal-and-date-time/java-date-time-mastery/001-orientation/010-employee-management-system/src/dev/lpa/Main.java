@@ -1,6 +1,7 @@
 package dev.lpa;
 
 import java.time.*;
+import java.time.temporal.ChronoField;
 
 public class Main {
 
@@ -9,6 +10,18 @@ public class Main {
         testBerlinEmployee();
         testTokyoEmployee();
         System.out.println("All tests passed!");
+
+        LocalDate date = LocalDate.now();
+
+        for (ChronoField field : ChronoField.values()) {
+
+            if (date.isSupported(field)) {
+
+                System.out.printf("%-25s %d%n",
+                        field,
+                        date.getLong(field));
+            }
+        }
 
     }
 
