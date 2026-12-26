@@ -80,6 +80,8 @@ public class Employee extends Worker{
 ```
 
 ```java
+import dev.lpa.Employee;
+
 public class HourlyEmployee extends Employee {
 
     private double hourlyPayRate;
@@ -89,7 +91,7 @@ public class HourlyEmployee extends Employee {
         this.hourlyPayRate = hourlyPayRate;
     }
 
-    public void getDoublePay(){
+    public void getDoublePay() {
         hourlyPayRate *= 1.2;
     }
 }
@@ -97,6 +99,8 @@ public class HourlyEmployee extends Employee {
 ```
 
 ```java
+import dev.lpa.Employee;
+
 public class SalariedEmployee extends Employee {
 
     private double annualSalary;
@@ -108,7 +112,7 @@ public class SalariedEmployee extends Employee {
         this.isRetired = isRetired;
     }
 
-    public void retire(){
+    public void retire() {
         isRetired = true;
     }
 }

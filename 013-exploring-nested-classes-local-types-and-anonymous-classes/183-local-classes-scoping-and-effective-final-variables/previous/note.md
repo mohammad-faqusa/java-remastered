@@ -10,13 +10,16 @@
 ```java
 
 ```
-in main main method : 
+in main main method :
+
 ```java
+import dev.lpa.Employee;
+
 public class Main {
 
     public static void main(String[] args) {
-        addPigLatinName(employeeList); 
-        
+        addPigLatinName(employeeList);
+
     }
 }
 
@@ -24,7 +27,7 @@ public class Main {
 
     public static void addPigLatinName(List<? extends StoreEmployee> list) {
 
-        class DecoratedEmployee extends StoreEmployee implements Comparable<DecoratedEmployee>{
+        class DecoratedEmployee extends StoreEmployee implements Comparable<DecoratedEmployee> {
 
             private String pigLatinName;
             private Employee originalInstance;
@@ -36,19 +39,19 @@ public class Main {
 
             @Override
             public String toString() {
-                return originalInstance.toString() +  " " + pigLatinName;
+                return originalInstance.toString() + " " + pigLatinName;
             }
         }
 
         List<DecoratedEmployee> newList = new ArrayList<>(list.size());
 
-        for(var employee : list) {
+        for (var employee : list) {
             String name = employee.getName();
             String pigLatin = name.substring(1) + name.charAt(0) + "ay";
             newList.add(new DecoratedEmployee(pigLatin, employee));
         }
 
-        for(var decoratedEmployee : newList) {
+        for (var decoratedEmployee : newList) {
             System.out.println(decoratedEmployee);
         }
     }
