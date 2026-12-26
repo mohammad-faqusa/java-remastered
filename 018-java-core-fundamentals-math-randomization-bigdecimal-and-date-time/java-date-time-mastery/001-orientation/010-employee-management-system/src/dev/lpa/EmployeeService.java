@@ -19,7 +19,13 @@ public class EmployeeService {
 
     public LocalDate calculateContractEndDate(Employee employee) {
 
-        LocalDate endDate = employee.contractStartDate.plus(employee.contractLength);
+        LocalDate endDate = employee.getContractStartDate().plus(employee.getContractLength());
         return endDate;
+    }
+
+    public LocalTime calculateWorkEndTime(Employee employee) {
+
+        LocalTime endTime = employee.getDailyStartTime().plus(employee.getDailyWorkingLength());
+        return endTime;
     }
 }

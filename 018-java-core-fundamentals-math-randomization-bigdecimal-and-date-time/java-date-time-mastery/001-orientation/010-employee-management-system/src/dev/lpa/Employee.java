@@ -5,16 +5,16 @@ import java.time.*;
 public class Employee {
 
 
-    final String id;
-    final String name;
-    final LocalDate birthDate;
-    LocalTime dailyStartTime;
-    ZoneId officeZone;
-    final Instant registeredAt;
-    Duration dailyWorkingLength;
-    final LocalDate contractStartDate;
-    final Period contractLength;
-    LocalDateTime localInterviewDateTime;
+    private final String id;
+    private final String name;
+    private final LocalDate birthDate;
+    private LocalTime dailyStartTime;
+    private ZoneId officeZone;
+    private final Instant registeredAt;
+    private Duration dailyWorkingLength;
+    private final LocalDate contractStartDate;
+    private final Period contractLength;
+    private LocalDateTime localInterviewDateTime;
 
     public Employee(String id, String name, LocalDate birthDate, LocalTime dailyStartTime, ZoneId officeZone, Instant registeredAt, Duration dailyWorkingLength, LocalDate contractStartDate, Period contractLength, LocalDateTime localInterviewDateTime) {
         this.id = id;
@@ -27,5 +27,21 @@ public class Employee {
         this.contractStartDate = contractStartDate;
         this.contractLength = contractLength;
         this.localInterviewDateTime = localInterviewDateTime;
+    }
+
+    LocalDate getContractStartDate() {
+        return contractStartDate;
+    }
+
+    Period getContractLength() {
+        return contractLength;
+    }
+
+    LocalTime getDailyStartTime() {
+        return dailyStartTime;
+    }
+
+    Duration getDailyWorkingLength() {
+        return dailyWorkingLength;
     }
 }
