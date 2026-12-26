@@ -1,7 +1,6 @@
 import java.time.*;
 import java.time.temporal.ChronoField;
 import java.time.temporal.TemporalAccessor;
-import java.util.List;
 import java.util.Map;
 
 public class Main {
@@ -18,18 +17,40 @@ public class Main {
 
 
 
-        for (TemporalAccessor temporalAccessor : List.of(localDate, localTime, instant, localDateTime, zonedDateTime)) {
+//        for (TemporalAccessor temporalAccessor : List.of(localDate, localTime, instant, localDateTime, zonedDateTime)) {
+//
+//            Map<ChronoField, Long> supportedFields = inspector.inspect(temporalAccessor);
+//
+//            System.out.println(supportedFields);
+//
+//            for (ChronoField chronoField : supportedFields.keySet()) {
+//                System.out.println(chronoField + " supported to convert to int ? : " + inspector.canReadAsInt(temporalAccessor, chronoField));
+//            }
+//
+//        }
 
-            Map<ChronoField, Long> supportedFields = inspector.inspect(temporalAccessor);
+        Map<ChronoField, Long> fields =
+                inspector.inspect(LocalDate.of(1970, 1, 1));
 
-            System.out.println(supportedFields);
+        assert fields.get(ChronoField.EPOCH_DAY) == 0L;
 
-            for (ChronoField chronoField : supportedFields.keySet()) {
-                System.out.println(chronoField + " supported to convert to int ? : " + inspector.canReadAsInt(temporalAccessor, chronoField));
-            }
+        assert !fields.containsKey(ChronoField.HOUR_OF_DAY);
 
-        }
+        assert !inspector.canReadAsInt(
+                LocalDate.of(1970, 1, 1),
+                ChronoField.EPOCH_DAY
+        );
 
+
+        Clock clock = Clock.fixed(Instant.parse("2027-01-10T23:30:00Z"), ZoneOffset.UTC);
+
+        Instant instant1 = Instant.now(clock);
+
+        ZonedDateTime berlinZoneDateTime = instant1.atZone(ZoneId.of("Europe/Berlin"));
+
+        LocalDate berlinDate = berlinZoneDateTime.toLocalDate();
+
+//        LocalDate currentDate = LocalDate.from(instant1.now());
 
     }
 }
