@@ -39,33 +39,39 @@ public class Employee {
 }
 ```
 
-3. create employee comparator 
+3. create employee comparator
+
 ```java
-public class EmployeeComparator <T extends Employee>implements Comparator<Employee> {
-    
-    @Override 
+import dev.lpa.Employee;
+
+public class EmployeeComparator<T extends Employee> implements Comparator<Employee> {
+
+    @Override
     public int comapre(Employee o1, Employee o2) {
-        return o1.getName().compareTo(o2.getName()); 
+        return o1.getName().compareTo(o2.getName());
     }
 }
 ```
 
-4. in main method : 
+4. in main method :
+
 ```java
+import dev.lpa.Employee;
+
 public class Main {
 
     public static void main(String[] args) {
-        
+
         List<Employee> employees = new ArrayList<>(List.of(
-                new Employee(1001, "Raplph" , 2015), 
-                new Employee(1005, "Mohammad" , 2015), 
-                new Employee(1022, "Ahmad" , 2021), 
-                new Employee(1022, "Hammam" , 2023), 
-                new Employee(1022, "JIM" , 2013)
-        )) ; 
-        
-        var comparator = new EmloyeeComparator<>(); 
-        employee.sort(comparator); 
+                new Employee(1001, "Raplph", 2015),
+                new Employee(1005, "Mohammad", 2015),
+                new Employee(1022, "Ahmad", 2021),
+                new Employee(1022, "Hammam", 2023),
+                new Employee(1022, "JIM", 2013)
+        ));
+
+        var comparator = new EmloyeeComparator<>();
+        employee.sort(comparator);
     }
 }
 ```
@@ -114,19 +120,20 @@ public class Employee {
 }
 ```
 
-use in main method 
-
+use in main method
 
 ```java
+import dev.lpa.Employee;
+
 public class Main {
 
     public static void main(String[] args) {
-        
+
         // ....  
-        
+
 //        var comparator = new Employee.EmloyeeComparator<>(); 
 //        employee.sort(comparator); 
-        employee.sort(new Employee.EmployeeComparator("yearStarted")); 
+        employee.sort(new Employee.EmployeeComparator("yearStarted"));
     }
 }
 ```

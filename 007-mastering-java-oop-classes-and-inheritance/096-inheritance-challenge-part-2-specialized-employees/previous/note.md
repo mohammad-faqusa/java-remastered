@@ -1,5 +1,8 @@
 ## 94. Inheritance Challenge Part 2: Specialized Employees
+
 ```java
+import dev.lpa.Employee;
+
 public class HourlyEmployee extends Employee {
 
     private double hourlyPayRate;
@@ -9,19 +12,21 @@ public class HourlyEmployee extends Employee {
         this.hourlyPayRate = hourlyPayRate;
     }
 
-    public void getDoublePay(){
-        return 2 * collectPay(); 
+    public void getDoublePay() {
+        return 2 * collectPay();
     }
-    
-    @Override 
+
+    @Override
     public double collectPay() {
-        return 40 * hourlyPayRate; 
+        return 40 * hourlyPayRate;
     }
 }
 
 ```
 
 ```java
+import dev.lpa.Employee;
+
 public class SalariedEmployee extends Employee {
 
     private double annualSalary;
@@ -32,16 +37,16 @@ public class SalariedEmployee extends Employee {
         this.annualSalary = annualSalary;
         this.isRetired = isRetired;
     }
-    
-    @Override 
+
+    @Override
     public double collectPay() {
-        double payCheck = annualSalary / 26; 
+        double payCheck = annualSalary / 26;
         double adjustedPay = (isRetired) ? 0.9 * payCheck : payCheck;
-        
+
         return (int) adjustedPay;
     }
 
-    public void retire(){
+    public void retire() {
         terminate("12/12/2025");
         isRetired = true;
     }

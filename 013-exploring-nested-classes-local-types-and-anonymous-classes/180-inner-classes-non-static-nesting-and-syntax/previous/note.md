@@ -4,38 +4,41 @@
 * non static classes 
 
 ### the process 
-1. cereate new StoreEmployee class 
+1. cereate new StoreEmployee class
+
 ```java
+import dev.lpa.Employee;
+
 public class StoreEmployee extends Employee {
-    
-    private String store; 
-    
+
+    private String store;
+
     public StoreEmployee() {
-        
+
     }
 
     public StoreEmployee(int employeeId, String name, int yearStarted, String store) {
-        super(employeeId, name, yearStarted); 
-        this.store = store; 
+        super(employeeId, name, yearStarted);
+        this.store = store;
 
     }
-    
-    @Override 
+
+    @Override
     public String toString() {
-        return "%-8s%s".formatted(store, super.toString()); 
+        return "%-8s%s".formatted(store, super.toString());
     }
-    
+
     public class StoreComparator<T extends StoreEmployee> implements Comparator<StoreEmployee> {
-        
-        @Override 
+
+        @Override
         public int compare(StoreEmployee o1, StoreEmployee o2) {
-            int result = o1.store.compareTo(o2.store) ;
+            int result = o1.store.compareTo(o2.store);
             if (result == 0) {
                 return new Employee.EmployeeComparator<>(
                         "yearStarted"
-                ).compare(o1, o2); 
+                ).compare(o1, o2);
             }
-            return result; 
+            return result;
         }
     }
 }
