@@ -1,6 +1,7 @@
 package dev.lpa;
 
 import java.time.*;
+import java.time.format.DateTimeFormatter;
 
 public class EmployeeService {
 
@@ -31,10 +32,21 @@ public class EmployeeService {
 
     public Instant calculateInterviewInstant(Employee employee) {
 
-        ZonedDateTime zonedDateTime = ZonedDateTime.of(employee.getLocalInterviewDateTime(),employee.getOfficeZone());
+//        ZonedDateTime zonedDateTime = ZonedDateTime.of(employee.getLocalInterviewDateTime(),employee.getOfficeZone());
+        ZonedDateTime zonedDateTime = employee.getLocalInterviewDateTime().atZone(employee.getOfficeZone());
 
-        Instant exactInterviewTime = Instant.from(zonedDateTime);
+//        Instant exactInterviewTime = Instant.from(zonedDateTime);
+        Instant exactInterviewTime = zonedDateTime.toInstant();
 
         return exactInterviewTime;
+    }
+
+    public String formatRegistrationTime(Employee employee) {
+
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/uuuu HH:mm:ss");
+        ZonedDateTime zonedDateTimeRegistration = employee.getRegisteredAt().atZone(employee.getOfficeZone());
+        String formatted = zonedDateTimeRegistration.format(formatter);
+
+        return formatted;
     }
 }

@@ -52,4 +52,8 @@ public class Employee {
     ZoneId getOfficeZone() {
         return officeZone;
     }
+
+    Instant getRegisteredAt() {
+        return registeredAt;
+    }
 }
