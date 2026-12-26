@@ -4,9 +4,9 @@ A spiral curriculum for Java 17+: orientation, practical proficiency, advanced m
 
 ## Current checkpoint
 
-- First-pass theory: covered in guided conversation; practical understanding not yet assessed.
-- **Current task:** [Orientation assignment — Employee Management System](001-orientation/010-employee-management-system/exercises.md).
-- Next: Submit your implementation, receive a review, correct weaknesses, then begin iteration 2.
+- Orientation assessment passed (94/100): 10 learner assertions and 6 independent assertions passed. [Review](001-orientation/010-employee-management-system/review.md).
+- **Current task:** [Practical proficiency — Temporal Inspector](002-practical-proficiency/001-creation-and-extraction/exercises.md).
+- Next: Implement the generic inspector, check field support and numeric ranges, submit the tests, and review the result.
 
 ## How to study
 
@@ -18,20 +18,20 @@ Use the exercise requirements, not a prewritten solution. Future lesson folders 
 
 ### 001 — Orientation
 
-- [001 Temporal modeling](001-orientation/001-fundamental-concepts/note.md) — theory covered; assessment pending
-- [002 Local date and time](001-orientation/002-local-date-and-time/note.md) — theory covered; assessment pending
-- [003 Instant and timestamps](001-orientation/003-instant-and-timestamps/note.md) — theory covered; assessment pending
-- [004 Zones and offsets](001-orientation/004-zones-and-offsets/note.md) — theory covered; assessment pending
-- [005 Temporal amounts](001-orientation/005-temporal-amounts/note.md) — theory covered; assessment pending
-- [006 Formatting and parsing](001-orientation/006-formatting-and-parsing/note.md) — theory covered; assessment pending
-- [007 Temporal abstractions](001-orientation/007-temporal-abstractions/note.md) — theory covered; assessment pending
-- [008 Additional temporal types](001-orientation/008-additional-temporal-types/note.md) — theory covered; assessment pending
-- [009 Clocks and legacy API](001-orientation/009-clocks-and-legacy-api/note.md) — theory covered; assessment pending
-- [ ] [010 Employee Management System — assessment](001-orientation/010-employee-management-system/exercises.md)
+- [001 Temporal modeling](001-orientation/001-fundamental-concepts/note.md) — theory covered; orientation assessment passed
+- [002 Local date and time](001-orientation/002-local-date-and-time/note.md) — theory covered; orientation assessment passed
+- [003 Instant and timestamps](001-orientation/003-instant-and-timestamps/note.md) — theory covered; orientation assessment passed
+- [004 Zones and offsets](001-orientation/004-zones-and-offsets/note.md) — theory covered; orientation assessment passed
+- [005 Temporal amounts](001-orientation/005-temporal-amounts/note.md) — theory covered; orientation assessment passed
+- [006 Formatting and parsing](001-orientation/006-formatting-and-parsing/note.md) — theory covered; orientation assessment passed
+- [007 Temporal abstractions](001-orientation/007-temporal-abstractions/note.md) — theory covered; orientation assessment passed
+- [008 Additional temporal types](001-orientation/008-additional-temporal-types/note.md) — theory covered; orientation assessment passed
+- [009 Clocks and legacy API](001-orientation/009-clocks-and-legacy-api/note.md) — theory covered; orientation assessment passed
+- [x] [010 Employee Management System — assessment](001-orientation/010-employee-management-system/exercises.md)
 
 ### 002 — Practical proficiency
 
-- [001 Creation and extraction](002-practical-proficiency/001-creation-and-extraction/note.md) — upcoming
+- [001 Creation and extraction](002-practical-proficiency/001-creation-and-extraction/note.md) — in progress; [Temporal Inspector exercise](002-practical-proficiency/001-creation-and-extraction/exercises.md)
 - [002 Manipulation and comparison](002-practical-proficiency/002-manipulation-and-comparison/note.md) — upcoming
 - [003 Date and time conversions](002-practical-proficiency/003-date-time-conversions/note.md) — upcoming
 - [004 Date and time calculations](002-practical-proficiency/004-date-time-calculations/note.md) — upcoming
