@@ -1,6 +1,5 @@
 import java.time.temporal.ChronoField;
 import java.time.temporal.TemporalAccessor;
-import java.time.temporal.ValueRange;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
@@ -19,9 +18,9 @@ public class TemporalInspector {
     }
 
     public boolean canReadAsInt(TemporalAccessor temporal, ChronoField field){
-        ValueRange range = temporal.range(field);
 
-        return range.isIntValue();
+
+        return temporal.isSupported(field) && temporal.range(field).isIntValue();
     }
 
 }
