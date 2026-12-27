@@ -34,7 +34,7 @@ public class MainTemporalCalculator {
 
         assert calculator.add(LocalDate.of(2027, 1, 31), 1, ChronoUnit.MONTHS).equals(LocalDate.of(2027,2,28));
         assert calculator.subtract(LocalDate.of(2027, 1, 10), 5, ChronoUnit.DAYS).equals(LocalDate.of(2027,1,5));
-        assert calculator.add(LocalTime.of(23, 30), 2, ChronoUnit.DAYS).equals(LocalTime.of(1,30));
+        assert calculator.add(LocalTime.of(23, 30), 2, ChronoUnit.HOURS).equals(LocalTime.of(1,30));
 
 
         try {

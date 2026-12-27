@@ -36,3 +36,5 @@ Add your explanations, experiments and discovered mistakes here.
    because is supported test wether the temporal accessor can fit the field of chrono field, but not testing whether it fits to int. 
 3. Why can LocalDate.from(ZonedDateTime) succeed while LocalDate.from(Instant) fails?
    because the time zone is not specified. 
+
+### revision questions 
