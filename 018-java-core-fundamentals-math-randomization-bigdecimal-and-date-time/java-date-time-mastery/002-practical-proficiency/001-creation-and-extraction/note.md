@@ -14,6 +14,9 @@ Understand common factory methods and extract calendar/time information from com
 - `range(field)` returns a ValueRange. Its `isIntValue()` method indicates whether the full valid range is representable by an int.
 - Aligned calendar weeks count blocks of seven days from the first day of the relevant month or year; they need not be ISO calendar weeks.
 
+
+
+
 ## Status
 
 Theory introduced; [Temporal Inspector](exercises.md) is the independent practical assignment.
@@ -23,3 +26,13 @@ Theory introduced; [Temporal Inspector](exercises.md) is the independent practic
 Add your explanations, experiments and discovered mistakes here.
 
 [Back to curriculum](../../README.md)
+
+### Revision notes 
+
+### questions : 
+1. Why do we need getLong() when we already have get()?
+   because some values does not fit to int when using get
+2. Why is isSupported() alone insufficient to guarantee safe integer access?
+   because is supported test wether the temporal accessor can fit the field of chrono field, but not testing whether it fits to int. 
+3. Why can LocalDate.from(ZonedDateTime) succeed while LocalDate.from(Instant) fails?
+   because the time zone is not specified. 

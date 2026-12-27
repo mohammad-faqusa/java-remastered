@@ -16,18 +16,15 @@ public class Main {
         ZonedDateTime zonedDateTime = localDateTime.toInstant(ZoneOffset.UTC).atZone(ZoneId.of("Europe/Berlin"));
 
 
+        assert  localDate.isSupported(ChronoField.YEAR) : "does not support year";
+        assert !localDate.isSupported(ChronoField.HOUR_OF_DAY) : "invalid, supports hour of day";
+        assert localTime.isSupported(ChronoField.HOUR_OF_DAY) : "does not support hour of day!";
+        assert !localTime.isSupported(ChronoField.NANO_OF_DAY) : "invalid, local time supports nano of day";
+        assert !instant.isSupported(ChronoField.INSTANT_SECONDS) : "invalid, instant supports instant seconds";
+        assert instant.isSupported(ChronoField.NANO_OF_SECOND) : "invalid, instant does not support nano of seconds";
+
         
-//        for (TemporalAccessor temporalAccessor : List.of(localDate, localTime, instant, localDateTime, zonedDateTime)) {
-//
-//            Map<ChronoField, Long> supportedFields = inspector.inspect(temporalAccessor);
-//
-//            System.out.println(supportedFields);
-//
-//            for (ChronoField chronoField : supportedFields.keySet()) {
-//                System.out.println(chronoField + " supported to convert to int ? : " + inspector.canReadAsInt(temporalAccessor, chronoField));
-//            }
-//
-//        }
+
 
         Map<ChronoField, Long> fields =
                 inspector.inspect(LocalDate.of(1970, 1, 1));
@@ -65,5 +62,7 @@ public class Main {
         } catch (DateTimeException e) {
             System.out.println("Test passed");
         }
+
+
     }
 }
