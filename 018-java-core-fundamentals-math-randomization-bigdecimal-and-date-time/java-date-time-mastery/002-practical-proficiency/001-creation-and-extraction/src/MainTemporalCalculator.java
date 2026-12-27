@@ -2,6 +2,7 @@ import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.temporal.ChronoUnit;
+import java.time.temporal.UnsupportedTemporalTypeException;
 import java.util.List;
 
 public class MainTemporalCalculator {
@@ -29,8 +30,28 @@ public class MainTemporalCalculator {
         assert supportedInstant.contains(ChronoUnit.DAYS);
         assert !supportedInstant.contains(ChronoUnit.MONTHS);
 
-        System.out.println("succeed");
+        System.out.println("succeed supported units");
 
+        assert calculator.add(LocalDate.of(2027, 1, 31), 1, ChronoUnit.MONTHS).equals(LocalDate.of(2027,2,28));
+        assert calculator.subtract(LocalDate.of(2027, 1, 10), 5, ChronoUnit.DAYS).equals(LocalDate.of(2027,1,5));
+        assert calculator.add(LocalTime.of(23, 30), 2, ChronoUnit.DAYS).equals(LocalTime.of(1,30));
+
+
+        try {
+            calculator.add(localDate.now(), 5, ChronoUnit.HOURS);
+            throw new RuntimeException("could not throw the assertion exception ");
+        } catch (UnsupportedTemporalTypeException e) {
+            System.out.println("successfolly catched the assertion exception");
+        }
+
+        try {
+            calculator.add(instant.now(), 5, ChronoUnit.MONTHS);
+            throw new RuntimeException("could not throw the assertion exception ");
+        } catch (UnsupportedTemporalTypeException e) {
+            System.out.println("successfolly catched the assertion exception");
+        }
+
+        System.out.println("testing add and subtract untis succesd");
 
     }
 }
