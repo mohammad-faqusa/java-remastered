@@ -22,7 +22,7 @@ public class Main {
         assert  !inspector.canReadAsInt(localTime, ChronoField.NANO_OF_DAY);
         assert  !inspector.canReadAsInt(instant, ChronoField.INSTANT_SECONDS);
         assert  inspector.canReadAsInt(instant, ChronoField.NANO_OF_SECOND);
-        
+
 
 
         Map<ChronoField, Long> fields =
@@ -51,6 +51,8 @@ public class Main {
         assert berlinZoneDateTime.toLocalTime().equals(LocalTime.of(0,30)) : "not equal to 00:30 in berlin ";
 
         assert berlinZoneDateTime.toInstant().equals(instant1);
+
+
 
 
         try {

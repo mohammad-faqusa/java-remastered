@@ -1,0 +1,20 @@
+import java.time.temporal.ChronoUnit;
+import java.time.temporal.Temporal;
+import java.util.ArrayList;
+import java.util.List;
+
+public class TemporalCalculator {
+
+    public List<ChronoUnit> supportedUnits(Temporal temporal) {
+
+        List<ChronoUnit> supported = new ArrayList<>();
+
+        for (ChronoUnit value : ChronoUnit.values()) {
+            if(temporal.isSupported(value)) {
+                supported.add(value);
+            }
+        }
+
+        return  supported;
+    }
+}
