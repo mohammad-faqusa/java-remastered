@@ -19,7 +19,7 @@ Understand common factory methods and extract calendar/time information from com
 
 ## Status
 
-Theory introduced; [Temporal Inspector](exercises.md) is the independent practical assignment.
+Core assignment passed. See the [review](review.md) for verified results and remaining test/reporting polish.
 
 ## My notes and examples
 
