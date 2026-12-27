@@ -16,13 +16,12 @@ public class Main {
         ZonedDateTime zonedDateTime = localDateTime.toInstant(ZoneOffset.UTC).atZone(ZoneId.of("Europe/Berlin"));
 
 
-        assert  localDate.isSupported(ChronoField.YEAR) : "does not support year";
-        assert !localDate.isSupported(ChronoField.HOUR_OF_DAY) : "invalid, supports hour of day";
-        assert localTime.isSupported(ChronoField.HOUR_OF_DAY) : "does not support hour of day!";
-        assert !localTime.isSupported(ChronoField.NANO_OF_DAY) : "invalid, local time supports nano of day";
-        assert !instant.isSupported(ChronoField.INSTANT_SECONDS) : "invalid, instant supports instant seconds";
-        assert instant.isSupported(ChronoField.NANO_OF_SECOND) : "invalid, instant does not support nano of seconds";
-
+        assert  inspector.canReadAsInt(localDate, ChronoField.YEAR);
+        assert  !inspector.canReadAsInt(localDate, ChronoField.HOUR_OF_DAY);
+        assert  inspector.canReadAsInt(localTime, ChronoField.HOUR_OF_DAY);
+        assert  !inspector.canReadAsInt(localTime, ChronoField.NANO_OF_DAY);
+        assert  !inspector.canReadAsInt(instant, ChronoField.INSTANT_SECONDS);
+        assert  inspector.canReadAsInt(instant, ChronoField.NANO_OF_SECOND);
         
 
 
