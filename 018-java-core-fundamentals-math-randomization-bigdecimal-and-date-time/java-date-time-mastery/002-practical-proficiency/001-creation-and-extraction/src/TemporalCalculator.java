@@ -34,4 +34,14 @@ public class TemporalCalculator {
     }
 
 
+    public long distance(
+            Temporal start,
+            Temporal end,
+            TemporalUnit unit
+    ) {
+
+        return start.until(end, unit);
+    }
+
+
 }

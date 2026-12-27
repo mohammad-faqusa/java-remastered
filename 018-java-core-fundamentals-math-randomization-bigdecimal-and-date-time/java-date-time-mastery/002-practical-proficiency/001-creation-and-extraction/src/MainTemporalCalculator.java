@@ -38,14 +38,14 @@ public class MainTemporalCalculator {
 
 
         try {
-            calculator.add(localDate.now(), 5, ChronoUnit.HOURS);
+            calculator.add(LocalDate.now(), 5, ChronoUnit.HOURS);
             throw new RuntimeException("could not throw the assertion exception ");
         } catch (UnsupportedTemporalTypeException e) {
             System.out.println("successfolly catched the assertion exception");
         }
 
         try {
-            calculator.add(instant.now(), 5, ChronoUnit.MONTHS);
+            calculator.add(Instant.now(), 5, ChronoUnit.MONTHS);
             throw new RuntimeException("could not throw the assertion exception ");
         } catch (UnsupportedTemporalTypeException e) {
             System.out.println("successfolly catched the assertion exception");
@@ -53,5 +53,15 @@ public class MainTemporalCalculator {
 
         System.out.println("testing add and subtract untis succesd");
 
+
+
+        assert calculator.distance(LocalDate.of(2027, 1, 10), LocalDate.of(2027, 1, 25), ChronoUnit.DAYS) == 15;
+        assert calculator.distance(LocalDate.of(2027, 1, 10), LocalDate.of(2027, 1, 25), ChronoUnit.WEEKS) == 2;
+        assert calculator.distance(LocalDate.of(2027, 1, 25), LocalDate.of(2027, 1, 10), ChronoUnit.WEEKS) == -2;
+        assert calculator.distance(LocalDate.of(2027, 1, 31), LocalDate.of(2027, 2, 28), ChronoUnit.MONTHS) == 0;
+        assert calculator.distance(LocalTime.of(23, 30), LocalTime.of(1, 30), ChronoUnit.HOURS) == -22;
+
+
+        System.out.println("testing distance is succeed");
     }
 }
