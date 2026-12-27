@@ -5,8 +5,9 @@ A spiral curriculum for Java 17+: orientation, practical proficiency, advanced m
 ## Current checkpoint
 
 - Orientation assessment passed (94/100): 10 learner assertions and 6 independent assertions passed. [Review](001-orientation/010-employee-management-system/review.md).
-- **Current task:** [Practical proficiency — Temporal Inspector](002-practical-proficiency/001-creation-and-extraction/exercises.md).
-- Next: Implement the generic inspector, check field support and numeric ranges, submit the tests, and review the result.
+- Temporal Inspector passed: 12 learner assertions, 1 expected-exception test and 20 independent checks. [Review](002-practical-proficiency/001-creation-and-extraction/review.md).
+- **Current task:** [Practical proficiency — Temporal Calculator](002-practical-proficiency/002-manipulation-and-comparison/exercises.md).
+- Next: Implement Task 1 (supported units and arithmetic), submit for review, then measure complete units and test edge cases.
 
 ## How to study
 
@@ -31,8 +32,8 @@ Use the exercise requirements, not a prewritten solution. Future lesson folders 
 
 ### 002 — Practical proficiency
 
-- [001 Creation and extraction](002-practical-proficiency/001-creation-and-extraction/note.md) — in progress; [Temporal Inspector exercise](002-practical-proficiency/001-creation-and-extraction/exercises.md)
-- [002 Manipulation and comparison](002-practical-proficiency/002-manipulation-and-comparison/note.md) — upcoming
+- [x] [001 Creation and extraction](002-practical-proficiency/001-creation-and-extraction/note.md) — passed; [Temporal Inspector review](002-practical-proficiency/001-creation-and-extraction/review.md)
+- [002 Manipulation and comparison](002-practical-proficiency/002-manipulation-and-comparison/note.md) — in progress; [Temporal Calculator exercise](002-practical-proficiency/002-manipulation-and-comparison/exercises.md)
 - [003 Date and time conversions](002-practical-proficiency/003-date-time-conversions/note.md) — upcoming
 - [004 Date and time calculations](002-practical-proficiency/004-date-time-calculations/note.md) — upcoming
 - [005 Formatting and validation](002-practical-proficiency/005-formatting-and-validation/note.md) — upcoming
