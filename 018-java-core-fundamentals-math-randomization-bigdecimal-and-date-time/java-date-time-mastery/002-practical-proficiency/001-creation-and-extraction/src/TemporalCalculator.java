@@ -1,5 +1,6 @@
 import java.time.temporal.ChronoUnit;
 import java.time.temporal.Temporal;
+import java.time.temporal.TemporalField;
 import java.time.temporal.TemporalUnit;
 import java.util.ArrayList;
 import java.util.List;
@@ -43,5 +44,9 @@ public class TemporalCalculator {
         return start.until(end, unit);
     }
 
+    public Temporal replaceField(Temporal temporal, TemporalField field, long newValue) {
+
+        return temporal.with(field, newValue);
+    }
 
 }

@@ -1,6 +1,8 @@
+import java.time.DateTimeException;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalTime;
+import java.time.temporal.ChronoField;
 import java.time.temporal.ChronoUnit;
 import java.time.temporal.UnsupportedTemporalTypeException;
 import java.util.List;
@@ -63,5 +65,18 @@ public class MainTemporalCalculator {
 
 
         System.out.println("testing distance is succeed");
+
+        assert calculator.replaceField(LocalDate.of(2027, 1, 31), ChronoField.MONTH_OF_YEAR, 2).equals(LocalDate.of(2027, 2, 28));
+        assert calculator.replaceField(LocalDate.of(2028, 2, 29), ChronoField.YEAR, 2027).equals(LocalDate.of(2027, 2, 28));
+        assert calculator.replaceField(LocalTime.of(15, 30), ChronoField.HOUR_OF_DAY, 8).equals(LocalTime.of(8, 30));
+
+        try {
+
+            calculator.replaceField(LocalDate.of(2027, 2, 10), ChronoField.DAY_OF_MONTH, 29);
+
+            throw new RuntimeException("failed to get temporal exception");
+        } catch (DateTimeException e) {
+            System.out.println("succeed to get date time exception ");
+        }
     }
 }
