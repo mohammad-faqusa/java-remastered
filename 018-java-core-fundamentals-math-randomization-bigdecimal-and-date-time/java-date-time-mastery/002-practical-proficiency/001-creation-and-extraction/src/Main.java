@@ -13,10 +13,10 @@ public class Main {
         TemporalAccessor localTime = LocalTime.of(15, 30, 45);
         TemporalAccessor instant = Instant.ofEpochSecond(50);
         LocalDateTime localDateTime = LocalDateTime.parse("2027-01-10T23:30");
-        TemporalAccessor zonedDateTime = localDateTime.toInstant(ZoneOffset.UTC).atZone(ZoneId.of("Europe/Berlin"));
+        ZonedDateTime zonedDateTime = localDateTime.toInstant(ZoneOffset.UTC).atZone(ZoneId.of("Europe/Berlin"));
 
 
-
+        
 //        for (TemporalAccessor temporalAccessor : List.of(localDate, localTime, instant, localDateTime, zonedDateTime)) {
 //
 //            Map<ChronoField, Long> supportedFields = inspector.inspect(temporalAccessor);
@@ -48,9 +48,22 @@ public class Main {
 
         ZonedDateTime berlinZoneDateTime = instant1.atZone(ZoneId.of("Europe/Berlin"));
 
-        LocalDate berlinDate = berlinZoneDateTime.toLocalDate();
+        LocalDate berlinDate = LocalDate.from(berlinZoneDateTime);
 
-//        LocalDate currentDate = LocalDate.from(instant1.now());
+        assert berlinDate.equals(LocalDate.of(2027, 1, 11));
 
+        assert berlinZoneDateTime.toLocalTime().equals(LocalTime.of(0,30)) : "not equal to 00:30 in berlin ";
+
+        assert berlinZoneDateTime.toInstant().equals(instant1);
+
+
+        try {
+            LocalDate.from(instant1);
+
+            throw new AssertionError("Expected DateTimeException");
+
+        } catch (DateTimeException e) {
+            System.out.println("Test passed");
+        }
     }
 }
